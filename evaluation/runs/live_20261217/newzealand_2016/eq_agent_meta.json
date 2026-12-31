@@ -1,0 +1,361 @@
+{
+  "ran_at": "2026-12-30T10:06:39",
+  "elapsed_s": 198.2,
+  "raw": {
+    "ablation": {
+      "disabled_sources": [],
+      "use_tri_checker": false
+    },
+    "region": {
+      "is_domestic_china": false,
+      "reason": "wiki_mode=global"
+    },
+    "wiki": {
+      "ok": true,
+      "scope": "country_matched",
+      "source_title": "USGS ComCat (local)",
+      "text": "数据源：USGS ComCat（本地缓存）\n范围模式：country_matched\n2016-11-13 11:02:56 | M7.8 | 53 km NNE of Amberley, New Zealand\n2009-07-15 09:22:29 | M7.8 | 97 km WSW of Te Anau, New Zealand\n2000-11-17 21:01:56 | M7.8 | 138 km SSW of Kokopo, Papua New Guinea\n2000-11-16 07:42:16 | M7.8 | 135 km SE of Kokopo, Papua New Guinea\n1920-02-02 11:22:24 | M7.81 | 74 km SSW of Kokopo, Papua New Guinea\n1939-01-30 02:18:30 | M7.82 | 85 km S of Panguna, Papua New Guinea\n1935-09-20 01:46:43 | M7.83 | New Guinea, Papua New Guinea\n1995-08-16 10:27:28 | M7.7 | 155 km WNW of Panguna, Papua New Guinea",
+      "rows": [
+        {
+          "date": "2016-11-13 11:02:56",
+          "magnitude": 7.8,
+          "deaths": "—",
+          "location": "53 km NNE of Amberley, New Zealand",
+          "notes_excerpt": "mww · 深度 15.11km"
+        },
+        {
+          "date": "2009-07-15 09:22:29",
+          "magnitude": 7.8,
+          "deaths": "—",
+          "location": "97 km WSW of Te Anau, New Zealand",
+          "notes_excerpt": "mwc · 深度 12km"
+        },
+        {
+          "date": "2000-11-17 21:01:56",
+          "magnitude": 7.8,
+          "deaths": "—",
+          "location": "138 km SSW of Kokopo, Papua New Guinea",
+          "notes_excerpt": "mwc · 深度 33km"
+        },
+        {
+          "date": "2000-11-16 07:42:16",
+          "magnitude": 7.8,
+          "deaths": "—",
+          "location": "135 km SE of Kokopo, Papua New Guinea",
+          "notes_excerpt": "mwc · 深度 30km"
+        },
+        {
+          "date": "1920-02-02 11:22:24",
+          "magnitude": 7.81,
+          "deaths": "—",
+          "location": "74 km SSW of Kokopo, Papua New Guinea",
+          "notes_excerpt": "mw · 深度 35km"
+        },
+        {
+          "date": "1939-01-30 02:18:30",
+          "magnitude": 7.82,
+          "deaths": "—",
+          "location": "85 km S of Panguna, Papua New Guinea",
+          "notes_excerpt": "mw · 深度 35km"
+        },
+        {
+          "date": "1935-09-20 01:46:43",
+          "magnitude": 7.83,
+          "deaths": "—",
+          "location": "New Guinea, Papua New Guinea",
+          "notes_excerpt": "mw · 深度 30km"
+        },
+        {
+          "date": "1995-08-16 10:27:28",
+          "magnitude": 7.7,
+          "deaths": "—",
+          "location": "155 km WNW of Panguna, Papua New Guinea",
+          "notes_excerpt": "mw · 深度 30.1km"
+        }
+      ],
+      "llm_notes": null
+    },
+    "building": {
+      "ok": true,
+      "text": "OpenStreetMap 建筑要素（way/relation，center+tags）共 5472 个，查询圆半径内 building=* 标签占比见下。\nbuilding 标签 Top：yes 5341（97.61%），detached 54（0.99%），garage 18（0.33%），retail 14（0.26%），bungalow 14（0.26%），roof 6（0.11%），house 5（0.09%），toilets 3（0.05%），residential 3（0.05%），hangar 3（0.05%），terrace 2（0.04%），farm_auxiliary 2（0.04%）\nbuilding:material Top：canvas(3)\n含 building:levels 的要素 34 个，层数均值(近似) 1.35。\n说明：OSM 为众包数据，覆盖与标签完整度因地而异；宜与新闻报道中的破坏描述对照叙事一致性，而非直接等同工程调查。",
+      "n": 5472,
+      "counts": {
+        "yes": 5341,
+        "retail": 14,
+        "bungalow": 14,
+        "terrace": 2,
+        "toilets": 3,
+        "sports_centre": 1,
+        "residential": 3,
+        "detached": 54,
+        "apartments": 1,
+        "pavilion": 1,
+        "house": 5,
+        "public": 1,
+        "garage": 18,
+        "roof": 6,
+        "warehouse": 1,
+        "service": 1,
+        "farm_auxiliary": 2,
+        "hut": 1,
+        "hangar": 3
+      },
+      "percentages": {
+        "yes": 97.61,
+        "retail": 0.26,
+        "bungalow": 0.26,
+        "terrace": 0.04,
+        "toilets": 0.05,
+        "sports_centre": 0.02,
+        "residential": 0.05,
+        "detached": 0.99,
+        "apartments": 0.02,
+        "pavilion": 0.02,
+        "house": 0.09,
+        "public": 0.02,
+        "garage": 0.33,
+        "roof": 0.11,
+        "warehouse": 0.02,
+        "service": 0.02,
+        "farm_auxiliary": 0.04,
+        "hut": 0.02,
+        "hangar": 0.05
+      },
+      "building_tag_top": [
+        [
+          "yes",
+          5341
+        ],
+        [
+          "detached",
+          54
+        ],
+        [
+          "garage",
+          18
+        ],
+        [
+          "retail",
+          14
+        ],
+        [
+          "bungalow",
+          14
+        ],
+        [
+          "roof",
+          6
+        ],
+        [
+          "house",
+          5
+        ],
+        [
+          "toilets",
+          3
+        ],
+        [
+          "residential",
+          3
+        ],
+        [
+          "hangar",
+          3
+        ],
+        [
+          "terrace",
+          2
+        ],
+        [
+          "farm_auxiliary",
+          2
+        ],
+        [
+          "sports_centre",
+          1
+        ],
+        [
+          "apartments",
+          1
+        ],
+        [
+          "pavilion",
+          1
+        ],
+        [
+          "public",
+          1
+        ],
+        [
+          "warehouse",
+          1
+        ],
+        [
+          "service",
+          1
+        ],
+        [
+          "hut",
+          1
+        ]
+      ],
+      "building_material_top": [
+        [
+          "canvas",
+          3
+        ]
+      ],
+      "building_levels_tagged": 34,
+      "building_levels_mean": 1.3529411764705883,
+      "bbox": {
+        "south": -42.965225225225225,
+        "west": 172.74333788007874,
+        "north": -42.51477477477478,
+        "east": 173.35666211992128
+      },
+      "overpass_url": "https://overpass.openstreetmap.fr/api/interpreter",
+      "overpass_tried": [
+        {
+          "url": "https://overpass.openstreetmap.fr/api/interpreter",
+          "attempt": 0,
+          "ok": true
+        }
+      ],
+      "source": "openstreetmap_overpass",
+      "selected_source": "osm",
+      "local_fallback_note": "本地 CSV 无覆盖，已自动使用 OSM（半径 25.0 km）"
+    },
+    "news": {
+      "ok": true,
+      "text": "- 2016 Kaikōura earthquake [相关度 14]\n  # 2016 Kaikōura earthquake Earthquake in New Zealand - UTC time: 2016-11-13 11:02:56 - ISC event: 615035032 - USGS-ANSS: ComCat - Local date: 14 November 2016 - Local time: 00:02:56 NZDT - Duration: ~2 minutes - Magnitude: 7.8 Mw - Depth: 15.1 km (9.4 mi) - Epicentre: 42°44′13″S\n  https://en.wikipedia.org/wiki/2016_Kaik%C5%8Dura_earthquake\n- Extremely dangerous M7.8 earthquake hit near Christchurch, New Zealand - The Watchers [相关度 14]\n  # Extremely dangerous M7.8 earthquake hit near Christchurch, New Zealand From PTWC at 11:43 UTC: ``` PRELIMINARY EARTHQUAKE PARAMETERS --------------------------------- * MAGNITUDE 7.9 * ORIGIN TIME 1103 UTC NOV 13 2016 * COORDINATES 42.8 SOUTH 173.4 EAST * DEPTH 10 KM / 6 MILES\n  https://watchers.news/2016/11/13/christchurch-new-zealand-earthquake-november-13-2016\n- Magnitude 7.8 earthquake hits New Zealand - World Socialist Web Site [相关度 14]\n  # Magnitude 7.8 earthquake hits New Zealand Tsunami warnings were issued for the eastern seaboard and waves of up to 2 metres struck overnight. The fishing and tourism township of Kaikoura was the worst affected, with water and sewage systems down. State Highway 1, which connects\n  https://www.wsws.org/en/articles/2016/11/15/nzqu-n15.html\n- New Zealand struck by magnitude 7.8 earthquake, damage reported - Artemis.bm [相关度 10]\n  A tsunami warning went into effect shortly after the earthquake and reports state that a tidal gauge at Kaikoura 181km north of Christchurch measured a wave as high as 2.5m. There are currently no reports of coastal damage, but it remains early in New Zealand’s morning. The tsuna\n  https://www.artemis.bm/news/new-zealand-struck-by-magnitude-7-8-earthquake-damage-reported\n- Asian Disaster Reduction Center（ADRC） [相关度 9]\n  # New Zealand: Earthquake: 2016/11/13 Country Information on DRR ## Related Links Report/Articles BBC News Asia 2016/11/13 A powerful magnitude-7.8 earthquake has struck north-east of Christchurch, New Zealand (South Island), killing at least two people on 13 Nov. 2016. A tsun\n  https://www.adrc.asia/view_disaster_en.php?NationCode=&Lang=en&Key=2152\n- Powerful aftershocks, some as high as magnitude-6.5, strike New Zealand after original M7.8 earthquake: AIR [相关度 9]\n  # Powerful aftershocks, some as high as magnitude-6.5, strike New Zealand after original M7.8 earthquake: AIR The M7.8 quake was felt from Christchurch on South Island to Wellington and as far as Auckland on North Island. The U.S. Geological Survey reported that during the first\n  https://canadianunderwriter.ca/news/claims/powerful-aftershocks-some-as-high-as-magnitude-6-5-strike-new-zealand-after-original-m7-8-earthquake-air\n- New Zealand earthquake: Tsunami hits after magnitude-7.8 quake strikes near Christchurch - ABC News [相关度 6]\n  # New Zealand earthquake: Tsunami hits after magnitude-7.8 quake strikes near Christchurch A powerful earthquake and hundreds of strong aftershocks have rocked New Zealand, killing at least two people and prompting a tsunami warning that sent thousands fleeing to higher ground. #\n  https://www.abc.net.au/news/2016-11-13/new-zealand-earthquake-hits-near-christchurch-generating-tsunami/8021922\n- At Least 2 Dead in 7.8-Magnitude New Zealand Earthquake; Tsunami Waves Hit Eastern Shore | KTLA [相关度 5]\n  A series of powerful earthquakes jolted New Zealand’s South Island Monday, triggering a tsunami and sending aftershocks across the country that left at least two dead, officials said. Glass and rubble covers the footpath on Wakefield Street after an earthquake on November 14, 20\n  https://ktla.com/news/nationworld/7-8-magnitude-earthquake-rocks-new-zealand-tsunami-waves-hit-eastern-shore",
+      "raw": {
+        "query": "新西兰南岛凯库拉附近 M7.8 earthquake 2016 Kaikoura New Zealand earthquake M7.8 tsunami casualties",
+        "follow_up_questions": null,
+        "answer": null,
+        "images": [],
+        "results": [
+          {
+            "url": "https://en.wikipedia.org/wiki/2016_Kaik%C5%8Dura_earthquake",
+            "title": "2016 Kaikōura earthquake",
+            "content": "# 2016 Kaikōura earthquake\nEarthquake in New Zealand\n- UTC time: 2016-11-13 11:02:56\n- ISC event: 615035032\n- USGS-ANSS: ComCat\n- Local date: 14 November 2016\n- Local time: 00:02:56 NZDT\n- Duration: ~2 minutes\n- Magnitude: 7.8 Mw\n- Depth: 15.1 km (9.4 mi)\n- Epicentre: 42°44′13″S 173°03′14″E﻿ / ﻿42.737°S 173.054°E; 15 km (9.3 mi) north-east of Culverden\n- Type: Oblique-slip\n- Areas affected: New Zealand\n- Total damage: US$1.62 billion (insurance loss)\n- Max. intensity: MMI IX (Violent)\n- Peak acceleration: 3.23 g\n- Tsunami: Up to 7 m (23 ft) in Goose Bay\n- Landslides: Yes\n- Aftershocks: >20,200 (as of 22 November 2017)\n- Casualties: 2 dead; 57 injured [...] \nMap of Kaikōura earthquakes\n\nUSGS ShakeMap for the event\n\nThe 2016 Kaikōura earthquake was a Mw 7.8 earthquake in the South Island of New Zealand that occurred two minutes after midnight on 14 November 2016 NZDT (11:02 on 13 November UTC). Ruptures occurred on multiple faults and the earthquake has been described as the \"most complex earthquake ever studied\". It has been subsequently modelled as having a megathrust component set off by an adjacent rupture on the Humps Fault. It was the second largest earthquake in New Zealand since European settlement. [...] \n## Tsunami\nA tsunami estimated at five metres high struck the north-facing Little Pigeon Bay on Banks Peninsula. The bay contained only one building, an unoccupied holiday house that was pushed off its foundations and heavily damaged. In neighbouring Pigeon Bay, the tsunami was observed at about 2 am but caused no damage. In general, tsunami damage along the Kaikōura coast was minor because it happened at mid to low tide, beaches in the area are steep and much of the coastline had been lifted up during the earthquake.",
+            "score": 0.80084777,
+            "raw_content": null,
+            "id": "a011aa-00",
+            "_relevance_score": 14
+          },
+          {
+            "url": "https://watchers.news/2016/11/13/christchurch-new-zealand-earthquake-november-13-2016",
+            "title": "Extremely dangerous M7.8 earthquake hit near Christchurch, New Zealand - The Watchers",
+            "content": "# Extremely dangerous M7.8 earthquake hit near Christchurch, New Zealand\nFrom PTWC at 11:43 UTC:\n```\nPRELIMINARY EARTHQUAKE PARAMETERS --------------------------------- * MAGNITUDE 7.9 * ORIGIN TIME 1103 UTC NOV 13 2016 * COORDINATES 42.8 SOUTH 173.4 EAST * DEPTH 10 KM / 6 MILES * LOCATION SOUTH ISLAND OF NEW ZEALAND EVALUATION ---------- * AN EARTHQUAKE WITH A PRELIMINARY MAGNITUDE OF 7.9 OCCURRED IN SOUTH ISLAND, NEW ZEALAND AT 1103 UTC ON SUNDAY NOVEMBER 13 2016. * A DRAWDOWN OF 2.5 METERS WAS OBSERVED AT KAIKOURA TIDE STATION. RECOMMENDED ACTIONS ------------------- A DAMAGING LOCAL TSUNAMI MIGHT HAVE OCCURRED. APPROPRIATE ACTIONS SHOULD BE TAKEN TO PROTECT LIVES AND PROPERTY. TSUNAMI OBSERVATIONS -------------------- * THE FOLLOWING ARE TSUNAMI WAVE OBSERVATIONS FROM COASTAL AND/OR DEEP-OCEAN SEA LEVEL GAUGES AT THE INDICATED LOCATIONS. THE MAXIMUM TSUNAMI [...] HEIGHT IS MEASURED WITH RESPECT TO THE NORMAL TIDE LEVEL. GAUGE TIME OF MAXIMUM WAVE COORDINATES MEASURE TSUNAMI PERIOD GAUGE LOCATION LAT LON (UTC) HEIGHT (MIN) ------------------------------------------------------------- KAIKOURA NZ 42.4S 173.7E 1103 2.49M/ 8.2FT 96 [...] \n## Estimated population exposure to earthquake shaking\n> #PorSiNoLoViste | Sismo de M7.8 sacudió la Isla Sur de Nueva Zelanda; se registró tsunami c/olas +3 m.  \n> Vía @nzheraldpic.twitter.com/N0ApM9Pyyo\n> \n> — SkyAlert (@SkyAlertMx) November 13, 2016\n\n\"The sky went blue as the Earthquake hit – this is known to be due to an electric charge due to the plates shifting – incredible! Wellington has suffered damage and power outages,\" Wellington LIVE posted on their Facebook page.\n\n## Updates\n\n### 17:44 UTC\n\nAt least 2 deaths have been reported. One heart attack and one killed in a building collapse.\n\nMarlborough Civil Defence says there are reports of a train trapped just north of Kaikoura.\n\nMarlborough Port is closed. This will affect all Cook Straight ferries.",
+            "score": 0.6666362063252833,
+            "raw_content": null,
+            "id": "b236f2-10",
+            "_relevance_score": 14
+          },
+          {
+            "url": "https://www.wsws.org/en/articles/2016/11/15/nzqu-n15.html",
+            "title": "Magnitude 7.8 earthquake hits New Zealand - World Socialist Web Site",
+            "score": 0.6579285284771403,
+            "content": "# Magnitude 7.8 earthquake hits New Zealand\nTsunami warnings were issued for the eastern seaboard and waves of up to 2 metres struck overnight. The fishing and tourism township of Kaikoura was the worst affected, with water and sewage systems down. State Highway 1, which connects the town with Christchurch and the inter-island ferry terminal in Picton, has been cut in both directions. Military helicopters were mobilised to assess damage around the town. A landslip temporarily blocked the nearby Clarence River, which, when breached, caused a large wall of water to rush downstream. [...] Emergency services confirmed one death at an historic homestead in Kaikoura. Relatives of the family reported having trouble contacting emergency services due to congested phone lines and power cuts. A second person died of a heart attack at a property in Mt Lyford. The navy ship HMNZS Canterbury is being sent to evacuate 1,100 stranded tourists from Kaikoura on Wednesday, while the Chinese government chartered a helicopter to get Chinese nationals out of the stricken town. [...] Visiting Kaikoura on Monday, Key tried to strike an encouraging note. “I know from the Christchurch earthquakes how much it undermines people’s confidence, but I want to reassure people that there will be support there,” he said. Key said the cost of the quake is expected “run into billions of dollars,” but claimed New Zealand is in “great shape” to meet any costs from the quakes.",
+            "raw_content": null,
+            "id": "9fb59d-12",
+            "_relevance_score": 14
+          },
+          {
+            "url": "https://www.artemis.bm/news/new-zealand-struck-by-magnitude-7-8-earthquake-damage-reported",
+            "title": "New Zealand struck by magnitude 7.8 earthquake, damage reported - Artemis.bm",
+            "score": 0.6677215854162624,
+            "content": "A tsunami warning went into effect shortly after the earthquake and reports state that a tidal gauge at Kaikoura 181km north of Christchurch measured a wave as high as 2.5m. There are currently no reports of coastal damage, but it remains early in New Zealand’s morning. The tsunami warnings were subsequently lifted for the rest of the coast.\n\nThe USGS’ PAGER (Prompt Assessment of Global Earthquakes for Response) tool estimates that a 34% chance of an economic loss in the range of $100m to $1 billion, and a 32% chance of a loss from $1 billion to $10 billion. [...] > New Zealand’s South Island Rocked by M7.8 Quake\n> \n> BOSTON, Nov. 13, 2016 – According to catastrophe modeling firm AIR Worldwide, a powerful magnitude earthquake struck a relatively sparsely populated area of New Zealand’s South Island just after midnight, local time, about 93 km north northeast of Christchurch, a city still recovering from a pair of earthquakes in late 2010 and early 2011. New Zealand’s GeoNet has estimated the magnitude at 7.5. The US Geological Survey (USGS) initially estimated the magnitude at 7.4 but later revised it to 7.8.\n> [...] \n> Shaking was felt as far away as the nation’s capital, Wellington, at the southern end of the North Island and 215 km (133 mi) from the epicenter. Photos in Wellington show broken shopfront windows and residents gathered on the streets after fleeing their homes.\n> \n> Communications with towns closer to the epicenter have been difficult, but aerial images show a tunnel along the coastal highway to Kaikoura covered by a landslide. Other photos show large cracks in roads, goods knocked off shelfs, and broken glass. Images show some structural damage and considerable damage to contents.\n> \n> Schools and businesses throughout the country are closed Monday so that buildings can be assessed for safety.\n>",
+            "raw_content": null,
+            "id": "d5db74-09",
+            "_relevance_score": 10
+          },
+          {
+            "url": "https://www.adrc.asia/view_disaster_en.php?NationCode=&Lang=en&Key=2152",
+            "title": "Asian Disaster Reduction Center（ADRC）",
+            "content": "# New Zealand: Earthquake: 2016/11/13 Country Information on DRR\n## Related Links\nReport/Articles\n\nBBC News Asia 2016/11/13  \nA powerful magnitude-7.8 earthquake has struck north-east of Christchurch, New Zealand (South Island), killing at least two people on 13 Nov. 2016. A tsunami arrived about two hours later.\n\nMinistry of Civil Defence & Emergency Management, New Zealand  \nUpdate of Kaikoura earthquake\n\nGeographycal Data\n\nUSGS Earthquake Hazard Program  \nOverview of Earthquake (Information of Origin, Shake Map, etc.)",
+            "score": 0.645519536006449,
+            "raw_content": null,
+            "id": "ce96a9-13",
+            "_relevance_score": 9
+          },
+          {
+            "url": "https://canadianunderwriter.ca/news/claims/powerful-aftershocks-some-as-high-as-magnitude-6-5-strike-new-zealand-after-original-m7-8-earthquake-air",
+            "title": "Powerful aftershocks, some as high as magnitude-6.5, strike New Zealand after original M7.8 earthquake: AIR",
+            "content": "# Powerful aftershocks, some as high as magnitude-6.5, strike New Zealand after original M7.8 earthquake: AIR\nThe M7.8 quake was felt from Christchurch on South Island to Wellington and as far as Auckland on North Island. The U.S. Geological Survey reported that during the first nine hours after the initial quake, 25 M4.5 to M6.5 aftershocks occurred, extending 160 km northeast from the epicenter. The numerous aftershocks have been distributed from the northern part of South Island, notably near Seddon and Kaikoura, to Paraparaumu and Wellington on North Island, which have experienced M4.9 temblors. Many seismologists expect aftershocks to continue for a few months, with some temblors as strong as M5.0, AIR reported.\n\nRelated: At least two dead in 7.8-magnitude New Zealand quake, widespread damage reported [...] On South Island, the coastal town of Kaikoura has been cut off from the rest of the islands by road-blocking landslides; helicopters and a navy ship have been pressed into rescue service to evacuate as many as 1,000 residents and tourists.\n\n> HMAS Darwin is on the way to help people in #Kaikoura stranded after the #NZearthquake #yourADF #workingnavy pic.twitter.com/Qw1u7pX5QX\n>\n> — Ray Griggs (@RayGriggs\\_) November 15, 2016",
+            "score": 0.6392226841537374,
+            "raw_content": null,
+            "id": "8a44a1-15",
+            "_relevance_score": 9
+          },
+          {
+            "url": "https://www.abc.net.au/news/2016-11-13/new-zealand-earthquake-hits-near-christchurch-generating-tsunami/8021922",
+            "title": "New Zealand earthquake: Tsunami hits after magnitude-7.8 quake strikes near Christchurch - ABC News",
+            "score": 0.7160696051793476,
+            "content": "# New Zealand earthquake: Tsunami hits after magnitude-7.8 quake strikes near Christchurch\nA powerful earthquake and hundreds of strong aftershocks have rocked New Zealand, killing at least two people and prompting a tsunami warning that sent thousands fleeing to higher ground.\n## Key points:\n- Magnitude-7.8 quake struck 90 kilometres north-east of Christchurch\n- Two people found dead in coastal town of Kaikoura and Mt Lyford ski resort\n- Road, rail links close after land slippages and cracking [...] \n\"On the very best information we have at the moment, we think it's only likely to be two,\" Mr Key said.\n\n\"But of course there are isolated parts of the country which we don't have perfect eyes on, so we can't be 100 per cent sure.\"\n\nNew Zealand's Geonet measured the first quake at magnitude 7.5, while the US Geological Survey put it at 7.8.\n\nMr Key said officials had decided not to declare a national emergency because the nation's regions were able to adequately cope with the situation.\n\nPolice said one person died in the small coastal town of Kaikoura and another in Mt Lyford, a nearby ski resort.\n\nThere were also reports that several people had suffered minor injuries in Kaikoura, police spokeswoman Rachel Purdom said. [...] Mr Key was travelling to Kaikoura by helicopter on Monday afternoon.\n\nThe Prime Minister said waves of about 2 metres hit the coast but the tsunami threat had since been downgraded to coastal warnings.\n\nMarlborough District Council said in a statement that police were working to rescue travellers stranded to the immediate north and south of Kaikoura.\n\n\"It's understood the occupants of at least half a dozen campervans to the north of Kaikoura are due to be airlifted to the Ward Welfare Centre,\" the statement said.\n\n\"Those stranded to the south of the town will be airlifted further south.\"",
+            "raw_content": null,
+            "id": "20de90-05",
+            "_relevance_score": 6
+          },
+          {
+            "url": "https://ktla.com/news/nationworld/7-8-magnitude-earthquake-rocks-new-zealand-tsunami-waves-hit-eastern-shore",
+            "title": "At Least 2 Dead in 7.8-Magnitude New Zealand Earthquake; Tsunami Waves Hit Eastern Shore | KTLA",
+            "content": "A series of powerful earthquakes jolted New Zealand’s South Island Monday, triggering a tsunami and sending aftershocks across the country that left at least two dead, officials said.\n\nGlass and rubble covers the footpath on Wakefield Street after an earthquake on November 14, 2016 in Wellington, New Zealand. (Credit: Hagen Hopkins/Getty Images)\n\nThe first event, a 7.8-magnitude quake, struck just after midnight Monday near the coastal community of Kaikoura, some 55 miles northeast of the city of Christchurch, the US Geological Survey reported.\n\nIt triggered waves of 8 feet above usual tide levels, the highest he has seen in his 38 years in New Zealand, Philip Duncan of Weather Watch New Zealand said. [...] An initial tsunami warning was lifted but temblors continued Monday afternoon. A 6.2-magnitude quake struck around 1:30 p.m. local time some 25 miles west-southwest of Kaikoura, further north of Christchurch.\n\nPrime Minister John Key posted a short video to YouTube after surveying the damage.\n\n“It’s hard to see how those roads, neither north nor south, will be opened very easily,” he said.\n\n“In the short term what we’re trying to do is make sure that the people of Kaikoura and the likes have food, water, help and backup.\n\n“I’d say it’s billions of dollars worth of money that we have to spend here but we’re focused on what we’re doing and we’ll keep up the good work.” [...] New Zealand is a South Pacific nation of islands, the two largest being the North and South islands, which are home to most of the population. Aftershocks from South Island reverberated all the way to Wellington, the country’s capital on the North Island, where residents were told to stay indoors Monday.\n\nThe New Zealand Defense Force posted aerial images of a huge landslide in the northern part of the South Island, which blocked the road from Christchurch to Kaikoura.\n\n“It is clear from the photos taken by our personnel that the major route from Christchurch to Kaikoura is impassable, Air Commodore Darryn Webb, Acting Commander Joint Forces New Zealand, said.\n\n“So is the road from Kaikoura to Hanmer Springs and the one from Blenheim to Kaikoura,”",
+            "score": 0.7635426942009067,
+            "raw_content": null,
+            "id": "06adfe-01",
+            "_relevance_score": 5
+          }
+        ],
+        "response_time": 3.81,
+        "request_id": "916123d8-da8a-49f3-8a59-06467d2adabe"
+      },
+      "query_used": "新西兰南岛凯库拉附近 M7.8 earthquake 2016 Kaikoura New Zealand earthquake M7.8 tsunami casualties",
+      "topic": "general",
+      "relevance_note": "（已按事件相关度过滤：16 → 8 条）",
+      "filtered_count": 8,
+      "raw_count": 16,
+      "china_domestic": false
+    },
+    "pager": {
+      "ok": true,
+      "text": "USGS/PAGER（官方快速评估）摘录：M 7.8 - 53 km NNE of Amberley, New Zealand（M7.8，2016-11-13T11:02:56Z）\n- PAGER 警报等级（alertlevel）：orange\n说明：PAGER 为快速估计，可能随模型与数据更新而变化；适合作为新闻叙事与背景约束的官方基准之一。",
+      "event": {
+        "title": "M 7.8 - 53 km NNE of Amberley, New Zealand",
+        "place": "53 km NNE of Amberley, New Zealand",
+        "time_utc": "2016-11-13T11:02:56Z",
+        "magnitude": 7.8,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us1000778i",
+        "detail_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us1000778i&format=geojson"
+      },
+      "pager": {
+        "alertlevel": "orange",
+        "estimated_fatalities": null,
+        "estimated_economic_losses": null,
+        "exposures": null,
+        "source": "usgs_pager_product"
+      },
+      "has_pager": true,
+      "query": {
+        "format": "geojson",
+        "latitude": -42.74,
+        "longitude": 173.05,
+        "maxradiuskm": 150.0,
+        "starttime": "2016-11-12T00:00:00Z",
+        "endtime": "2016-11-16T23:59:59Z",
+        "orderby": "magnitude",
+        "limit": 25,
+        "minmagnitude": 7.3
+      },
+      "source": "usgs_event_api",
+      "domestic_china": false
+    },
+    "tri": {
+      "ok": false,
+      "disabled": true,
+      "ablation": "tri_checker",
+      "text": "消融条件：未执行三方对齐与置信度评估。",
+      "error": "ablation_disabled"
+    }
+  }
+}

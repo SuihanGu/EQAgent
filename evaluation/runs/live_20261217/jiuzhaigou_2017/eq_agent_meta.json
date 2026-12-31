@@ -1,0 +1,59 @@
+{
+  "ran_at": "2026-12-17T14:24:04",
+  "elapsed_s": 65.07,
+  "raw": {
+    "region": {
+      "is_domestic_china": true,
+      "reason": "坐标位于中国范围"
+    },
+    "wiki": {
+      "ok": true,
+      "scope": "province_empty",
+      "source_title": null,
+      "row_count": 0,
+      "error": null
+    },
+    "building": {
+      "ok": true,
+      "selected_source": "local",
+      "n": 0,
+      "element_count": null,
+      "error": null,
+      "note": "国内事件：本地 CSV 无覆盖（已跳过 OSM 回退）；震区可能为人口稀疏/荒漠，宜按低暴露研判。"
+    },
+    "news": {
+      "ok": true,
+      "query_used": "四川九寨沟 7.0级地震 M7.0 中国地震台网 CENC 2017年8月8日 四川九寨沟 M7.0 地震",
+      "topic": "general",
+      "relevance_note": "（已按事件相关度过滤：16 → 8 条）",
+      "result_count": 8,
+      "error": null
+    },
+    "pager": {
+      "ok": true,
+      "has_pager": false,
+      "alertlevel": null,
+      "domestic_china": true,
+      "has_cenc_baseline": true,
+      "usgs_id": null,
+      "error": null
+    },
+    "tri": {
+      "ok": true,
+      "parsed": {
+        "physical_consistency": "相容",
+        "historical_consistency": "待核对（省内无历史锚点，不可与其他省份震例直接对比）",
+        "official_consistency": "相容（实时报道与 CENC/国内官方通稿一致）",
+        "conflicts_or_alerts": "",
+        "realtime_report_credibility_0_100": 95,
+        "confidence_0_100": 90,
+        "rationale": "历史震例参数显示省内无相近震级锚点，与实时报道数量级相容。实时报道与CENC/新华社/应急管理部通稿内容一致，故官方一致性判断为一致。综合以上信息，实时报道可信度为95%，整体信心度为90%。\n【后处理修正】official_consistency: 国内事件以 CENC 为准；historical_consistency: 按维基锚点语境重写；scores: 国内有 CENC 通稿与报道，置信度下限"
+      },
+      "postprocess_fixes": [
+        "official_consistency: 国内事件以 CENC 为准",
+        "historical_consistency: 按维基锚点语境重写",
+        "scores: 国内有 CENC 通稿与报道，置信度下限"
+      ]
+    }
+  }
+}

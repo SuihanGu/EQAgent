@@ -1,0 +1,495 @@
+{
+  "ran_at": "2026-12-30T10:10:27",
+  "elapsed_s": 242.09,
+  "raw": {
+    "ablation": {
+      "disabled_sources": [],
+      "use_tri_checker": false
+    },
+    "region": {
+      "is_domestic_china": false,
+      "reason": "wiki_mode=global"
+    },
+    "wiki": {
+      "ok": true,
+      "scope": "country_matched",
+      "source_title": "USGS ComCat (local)",
+      "text": "数据源：USGS ComCat（本地缓存）\n范围模式：country_matched\n2019-11-26 02:54:12 | M6.4 | 15 km WSW of Mamurras, Albania\n1960-05-26 05:10:16 | M6.22 | 11 km SSW of Maliq, Albania\n1911-02-18 21:35:13 | M6.6 | 17 km NNW of Bilisht, Albania\n1905-08-04 05:08:57 | M6.19 | 4 km ESE of Rrëshen, Albania\n1920-11-26 08:51:07 | M6.18 | 3 km SE of Tepelenë, Albania\n1959-09-01 11:37:45 | M6.16 | 9 km E of Lushnjë, Albania\n1962-03-18 15:30:34 | M6.13 | 4 km N of Patos, Albania\n1959-10-07 08:30:45 | M5.98 | 5 km N of Banaj, Albania",
+      "rows": [
+        {
+          "date": "2019-11-26 02:54:12",
+          "magnitude": 6.4,
+          "deaths": "—",
+          "location": "15 km WSW of Mamurras, Albania",
+          "notes_excerpt": "mww · 深度 22km"
+        },
+        {
+          "date": "1960-05-26 05:10:16",
+          "magnitude": 6.22,
+          "deaths": "—",
+          "location": "11 km SSW of Maliq, Albania",
+          "notes_excerpt": "mw · 深度 20km"
+        },
+        {
+          "date": "1911-02-18 21:35:13",
+          "magnitude": 6.6,
+          "deaths": "—",
+          "location": "17 km NNW of Bilisht, Albania",
+          "notes_excerpt": "mw · 深度 15km"
+        },
+        {
+          "date": "1905-08-04 05:08:57",
+          "magnitude": 6.19,
+          "deaths": "—",
+          "location": "4 km ESE of Rrëshen, Albania",
+          "notes_excerpt": "mw · 深度 15km"
+        },
+        {
+          "date": "1920-11-26 08:51:07",
+          "magnitude": 6.18,
+          "deaths": "—",
+          "location": "3 km SE of Tepelenë, Albania",
+          "notes_excerpt": "mw · 深度 15km"
+        },
+        {
+          "date": "1959-09-01 11:37:45",
+          "magnitude": 6.16,
+          "deaths": "—",
+          "location": "9 km E of Lushnjë, Albania",
+          "notes_excerpt": "mw · 深度 20km"
+        },
+        {
+          "date": "1962-03-18 15:30:34",
+          "magnitude": 6.13,
+          "deaths": "—",
+          "location": "4 km N of Patos, Albania",
+          "notes_excerpt": "mw · 深度 26.4km"
+        },
+        {
+          "date": "1959-10-07 08:30:45",
+          "magnitude": 5.98,
+          "deaths": "—",
+          "location": "5 km N of Banaj, Albania",
+          "notes_excerpt": "mw · 深度 20km"
+        }
+      ],
+      "llm_notes": null
+    },
+    "building": {
+      "ok": true,
+      "text": "OpenStreetMap 建筑要素（way/relation，center+tags）共 146438 个，查询圆半径内 building=* 标签占比见下。\nbuilding 标签 Top：yes 137062（93.6%），house 2891（1.97%），apartments 2595（1.77%），residential 588（0.4%），commercial 525（0.36%），greenhouse 482（0.33%），roof 416（0.28%），industrial 275（0.19%），retail 256（0.17%），construction 241（0.16%），school 238（0.16%），detached 147（0.1%）\nbuilding:material Top：metal(36)，plaster(28)，glass(7)，stone(7)，wood(1)，???(1)，brick(1)，concrete/glass(1)\n含 building:levels 的要素 2973 个，层数均值(近似) 4.70。\n说明：OSM 为众包数据，覆盖与标签完整度因地而异；宜与新闻报道中的破坏描述对照叙事一致性，而非直接等同工程调查。",
+      "n": 146438,
+      "counts": {
+        "yes": 137062,
+        "detached": 147,
+        "apartments": 2595,
+        "roof": 416,
+        "hotel": 66,
+        "school": 238,
+        "commercial": 525,
+        "industrial": 275,
+        "manufacture": 1,
+        "warehouse": 78,
+        "tower": 4,
+        "public": 7,
+        "mosque": 19,
+        "residential": 588,
+        "train_station": 7,
+        "university": 71,
+        "stadium": 6,
+        "office": 33,
+        "hospital": 61,
+        "retail": 256,
+        "service": 42,
+        "house": 2891,
+        "construction": 241,
+        "cathedral": 3,
+        "government": 3,
+        "church": 13,
+        "chapel": 1,
+        "hangar": 5,
+        "transportation": 6,
+        "religious": 1,
+        "ruins": 62,
+        "hostel": 1,
+        "dormitory": 20,
+        "no": 3,
+        "shed": 9,
+        "hut": 20,
+        "kindergarten": 42,
+        "terrace": 2,
+        "barn": 1,
+        "greenhouse": 482,
+        "semidetached_house": 2,
+        "store": 1,
+        "garage": 23,
+        "college": 4,
+        "silo": 11,
+        "shrine": 2,
+        "garages": 5,
+        "farm_auxiliary": 2,
+        "storage_tank": 56,
+        "gasometer": 1,
+        "container": 1,
+        "cafe": 1,
+        "transformer_tower": 5,
+        "toilets": 1,
+        "stable": 1,
+        "bungalow": 1,
+        "civic": 1,
+        "farm": 1,
+        "grandstand": 3,
+        "parking": 1,
+        "fire_station": 3,
+        "bridge": 3,
+        "bunker": 2,
+        "supermarket": 1,
+        "yes;chapel": 1,
+        "factory": 1,
+        "museum": 1
+      },
+      "percentages": {
+        "yes": 93.6,
+        "detached": 0.1,
+        "apartments": 1.77,
+        "roof": 0.28,
+        "hotel": 0.05,
+        "school": 0.16,
+        "commercial": 0.36,
+        "industrial": 0.19,
+        "manufacture": 0.0,
+        "warehouse": 0.05,
+        "tower": 0.0,
+        "public": 0.0,
+        "mosque": 0.01,
+        "residential": 0.4,
+        "train_station": 0.0,
+        "university": 0.05,
+        "stadium": 0.0,
+        "office": 0.02,
+        "hospital": 0.04,
+        "retail": 0.17,
+        "service": 0.03,
+        "house": 1.97,
+        "construction": 0.16,
+        "cathedral": 0.0,
+        "government": 0.0,
+        "church": 0.01,
+        "chapel": 0.0,
+        "hangar": 0.0,
+        "transportation": 0.0,
+        "religious": 0.0,
+        "ruins": 0.04,
+        "hostel": 0.0,
+        "dormitory": 0.01,
+        "no": 0.0,
+        "shed": 0.01,
+        "hut": 0.01,
+        "kindergarten": 0.03,
+        "terrace": 0.0,
+        "barn": 0.0,
+        "greenhouse": 0.33,
+        "semidetached_house": 0.0,
+        "store": 0.0,
+        "garage": 0.02,
+        "college": 0.0,
+        "silo": 0.01,
+        "shrine": 0.0,
+        "garages": 0.0,
+        "farm_auxiliary": 0.0,
+        "storage_tank": 0.04,
+        "gasometer": 0.0,
+        "container": 0.0,
+        "cafe": 0.0,
+        "transformer_tower": 0.0,
+        "toilets": 0.0,
+        "stable": 0.0,
+        "bungalow": 0.0,
+        "civic": 0.0,
+        "farm": 0.0,
+        "grandstand": 0.0,
+        "parking": 0.0,
+        "fire_station": 0.0,
+        "bridge": 0.0,
+        "bunker": 0.0,
+        "supermarket": 0.0,
+        "yes;chapel": 0.0,
+        "factory": 0.0,
+        "museum": 0.0
+      },
+      "building_tag_top": [
+        [
+          "yes",
+          137062
+        ],
+        [
+          "house",
+          2891
+        ],
+        [
+          "apartments",
+          2595
+        ],
+        [
+          "residential",
+          588
+        ],
+        [
+          "commercial",
+          525
+        ],
+        [
+          "greenhouse",
+          482
+        ],
+        [
+          "roof",
+          416
+        ],
+        [
+          "industrial",
+          275
+        ],
+        [
+          "retail",
+          256
+        ],
+        [
+          "construction",
+          241
+        ],
+        [
+          "school",
+          238
+        ],
+        [
+          "detached",
+          147
+        ],
+        [
+          "warehouse",
+          78
+        ],
+        [
+          "university",
+          71
+        ],
+        [
+          "hotel",
+          66
+        ],
+        [
+          "ruins",
+          62
+        ],
+        [
+          "hospital",
+          61
+        ],
+        [
+          "storage_tank",
+          56
+        ],
+        [
+          "service",
+          42
+        ],
+        [
+          "kindergarten",
+          42
+        ]
+      ],
+      "building_material_top": [
+        [
+          "metal",
+          36
+        ],
+        [
+          "plaster",
+          28
+        ],
+        [
+          "glass",
+          7
+        ],
+        [
+          "stone",
+          7
+        ],
+        [
+          "wood",
+          1
+        ],
+        [
+          "???",
+          1
+        ],
+        [
+          "brick",
+          1
+        ],
+        [
+          "concrete/glass",
+          1
+        ]
+      ],
+      "building_levels_tagged": 2973,
+      "building_levels_mean": 4.697611839892365,
+      "bbox": {
+        "south": 41.284774774774775,
+        "west": 19.229234539996654,
+        "north": 41.73522522522522,
+        "east": 19.83076546000335
+      },
+      "overpass_url": "https://overpass-api.de/api/interpreter",
+      "overpass_tried": [
+        {
+          "url": "https://overpass.openstreetmap.fr/api/interpreter",
+          "attempt": 0,
+          "ok": false,
+          "error": "HTTPSConnectionPool(host='overpass.openstreetmap.fr', port=443): Max retries exceeded with url: /api/interpreter (Caused by ConnectTimeoutError(<HTTPSConnection(host='overpass.openstreetmap.fr', port=443) at 0x1a08da75c70>, 'Connection to overpass.openstreetmap.fr timed out. (connect timeout=240)'))"
+        },
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "attempt": 0,
+          "ok": true
+        }
+      ],
+      "source": "openstreetmap_overpass",
+      "selected_source": "osm",
+      "local_fallback_note": "本地 CSV 无覆盖，已自动使用 OSM（半径 25.0 km）"
+    },
+    "news": {
+      "ok": true,
+      "text": "- 46 dead after M6.4 quake in Albania which experts say ‘likely’ struck on a blind fault - The Watchers [相关度 13]\n  # 46 dead after M6.4 quake in Albania which experts say ‘likely’ struck on a blind fault Image credit: temblor.net At least 46 people were killed and more than 650 others injured after a very strong M6.4 earthquake hit Albania, the strongest in 40 years, on November 26, 2019. Ho\n  https://watchers.news/2019/11/27/29-dead-after-m6-4-quake-in-albania-which-experts-say-likely-struck-on-blind-fault\n- Albanian Prime Minister’s future daughter-in-law among dozens dead in earthquake | CNN [相关度 13]\n  # The Albanian Prime Minister’s future daughter-in-law is among dozens killed in earthquake ### CNN values your feedback An emotional crowd gathers near a collapsed building in Durres on Tuesday. The future daughter-in-law of Albanian Prime Minister Edi Rama was among dozens of\n  https://www.cnn.com/2019/11/28/europe/albania-earthquake-prime-minister-daughter-in-law-intl/index.html\n- Albania earthquake death toll rises to 40 | Earthquakes News | Al Jazeera [相关度 13]\n  caret-right News|Earthquakes # Albania earthquake death toll rises to 40 Defence ministry says 10 more victims found, lifting death toll to 40 as foreign experts help clear away debris. Save Share Albania earthquake death toll rises to 40 on social media share-nodes Share\n  https://www.aljazeera.com/news/2019/11/28/albania-earthquake-death-toll-rises-to-40\n- AlbACa – 2019 M6.4 Albanian Earthquake Aftershock Campaign: GFZ [相关度 9]\n  On 26th of November 2019 an Mw 6.4 earthquake ruptured near the port town of Durres, only 25 km from Tirana, the capital of Albania. The earthquake caused major damage and killed 51 people, making it the deadliest earthquake in 2019 worldwide. The mainshock was relatively deep (~\n  https://www.gfz.de/en/section/lithosphere-dynamics/projects/albaca-2019-m64-albanian-earthquake-aftershock-campaign\n- M 6.4 earthquake struck Albania: 51 people dead | Geoengineer.org [相关度 9]\n  # M 6.4 earthquake struck Albania: 51 people dead img A M 6.4 earthquake struck Albania on November 26, 2019, causing 51 fatalities, numerous injuries and infrastructure damage. The shock was the strongest that Albania has experienced in 40 years and its epicenter was located n\n  https://www.geoengineer.org/news/m-64-earthquake-struck-albania-51-people-dead\n- Breaking: A powerful magnitude 6.4 earthquake has hit Albania tonight! One of the strongest in the country's history! » Severe Weather Europe [相关度 9]\n  A powerful magnitude 6.4 earthquake occurred tonight, November 26th, at around 2:54 UTC time near the coastal city of Durres, Albania. The epicenter of the earthquake was around 35km NW of the capital city Tirana. The reports so far indicate many collapsed and severely damaged b\n  https://www.severe-weather.eu/recent-events/26-november-earthquake-albania-fa\n- Nine people dead and 600 others injured as Albania hit with strongest earthquake in decades [相关度 9]\n  Irish News Politics World News Climate Crisis Housing Cost of Living Road Safety Courts Ukraine Gaza FactCheck Temperature Check Inside the Newsroom The Journal Investigates Daft.ie Property Allianz Home The 42 Sport TG4 Entertainment Domino's Best of the Box The Explainer A\n  https://www.thejournal.ie/albania-earthquake-deaths-4906376-Nov2019\n- Earthquake Report: Albania - Jay Patton online [相关度 9]\n  A couple days ago there was a deadly earthquake along the coast of Albania near the cities of Durrës and Mamurras. This M 6.4 earthquake caused many deaths and significant damage to buildings. The west coast of Albania is a convergent plate boundary and there is a fold and thrus\n  https://earthjay.com?p=9130",
+      "raw": {
+        "query": "阿尔巴尼亚都拉斯附近 M6.4 earthquake 2019 Albania Durres earthquake M6.4 tsunami casualties",
+        "follow_up_questions": null,
+        "answer": null,
+        "images": [],
+        "results": [
+          {
+            "url": "https://watchers.news/2019/11/27/29-dead-after-m6-4-quake-in-albania-which-experts-say-likely-struck-on-blind-fault",
+            "title": "46 dead after M6.4 quake in Albania which experts say ‘likely’ struck on a blind fault - The Watchers",
+            "score": 0.7429195053871326,
+            "content": "# 46 dead after M6.4 quake in Albania which experts say ‘likely’ struck on a blind fault\nImage credit: temblor.net\n\nAt least 46 people were killed and more than 650 others injured after a very strong M6.4 earthquake hit Albania, the strongest in 40 years, on November 26, 2019. Hours after, 300 aftershocks had been registered and a day after, another tremor was registered by USGS as M5.3 on November 27 at around 14:45 UTC. Experts stated in a detailed analysis that the quake most probably struck on a blind thrust fault.\n\nThe latest quake struck 19 km (12 miles) southwest of Mamurras, near the coastal city of Durres, badly hit by the first devastation.\n\nAmong the 46 fatalities were three children and nine women. A day of national mourning has been proclaimed on November 27 in memory of the victims. [...] At least 13 bodies were retrieved from the rubble in some portions of Durazzo, while a victim was found in Kurbin. Officials said roughly 20 people were still missing.\n\nThe main shock, followed by over 300 aftershocks felt throughout the Balkans, had an epicenter between Shijak and Durres, not far from the coast. The tremors were also felt in the capital city of Tirana, causing people to panic.\n\n\"I felt inside an apocalyptic film,\" said resident Antonio Imperiale, an Italian who settled in Albania.\n\nIn the village of Thumana, at least five fatalities were reported, as well as damages in buildings and establishments. [...] The shaking from the M6.4 was almost strengthened in the \"weak, unconsolidated basins and coastal estuaries surrounding the epicenter.\"\n\nImage credit: temblor.net\n\nTemblor’s STAMP model \"shows amplification factors of 4-5 over the shaking that was experienced at bedrock sites, such as at the epicenter itself.\"\n\nWater-saturated coastal plains compounded the weak soil, which is vulnerable to liquefaction– eventually turning it to quicksand that causes establishments to sink or tilt. Sandblows and eruptions of artesian water usually happen along with shaking in such areas, aggravating the damage.\n\nStein and Sevilgen said emergency responders, geologists, and seismologists will undoubtedly learn more about the earthquake in the following days.",
+            "raw_content": null,
+            "id": "07713f-01",
+            "_relevance_score": 13
+          },
+          {
+            "url": "https://www.cnn.com/2019/11/28/europe/albania-earthquake-prime-minister-daughter-in-law-intl/index.html",
+            "title": "Albanian Prime Minister’s future daughter-in-law among dozens dead in earthquake | CNN",
+            "score": 0.6716626375927162,
+            "content": "# The Albanian Prime Minister’s future daughter-in-law is among dozens killed in earthquake\n### CNN values your feedback\n\nAn emotional crowd gathers near a collapsed building in Durres on Tuesday.\n\nThe future daughter-in-law of Albanian Prime Minister Edi Rama was among dozens of people killed when an earthquake struck the country Tuesday, Rama’s office has confirmed.\n\nKristi Reçi, the fiancée of the Albanian Prime Minister’s son Gregor Rama, died in the quake with her parents and brother.\n\nGregor Rama had earlier posted a story on Instagram, in which he wrote that “among the many victims of this tragedy is also the closest person to me, along with her brother, mom and dad,” adding the group “were found under the rubble.” [...] Crews search for survivors in the rubble of a building in Durres on November 26.\nAlbanian Prime Minister Edi Rama visits areas affected by the earthquake on November 26.\nA doorframe remains standing amid the rubble of a collapsed building in Thumane.\nPeople grieve at the site of the disaster in Durres.\nSoldiers and rescue workers carry an injured man who was found in the debris of a collapsed building in Thumane.\nEmergency personnel work at the site of a damaged building in Thumane.\nFamily members gather at the site of a collapsed building in Thumane.\nEmergency workers clear debris from the site of a building that collapsed in Thumane.\nRescuers carry the body of a 5-year old girl from the wreckage of a building in Thumane. [...] Residents gather in Tirana after the quake struck.\n\n##### In photos: Deadly earthquake strikes Albania\n\nAt least 40 people died in the 6.4 magnitude earthquake, which hit the port city of Durres, about 36 kilometers (22 miles) from the country’s capital Tirana, on Tuesday morning. It is the strongest quake to hit the European nation in 40 years.\n\nHundreds were also injured in the incident and several are still missing, with recovery operations ongoing.\n\nThe region was still seeing aftershocks on Thursday morning, with a 5.0 and a 4.8 magnitude quake recorded, according to Albanian Ministry of Defence spokeswoman Albana Agastra.\n\nCNN’s Sharon Braithwaite contributed reporting",
+            "raw_content": null,
+            "id": "0d7f2e-07",
+            "_relevance_score": 13
+          },
+          {
+            "url": "https://www.aljazeera.com/news/2019/11/28/albania-earthquake-death-toll-rises-to-40",
+            "title": "Albania earthquake death toll rises to 40 | Earthquakes News | Al Jazeera",
+            "score": 0.6360570146090838,
+            "content": "caret-right\n\nNews|Earthquakes\n\n# Albania earthquake death toll rises to 40\n\nDefence ministry says 10 more victims found, lifting death toll to 40 as foreign experts help clear away debris.\n\nSave\n\nShare Albania earthquake death toll rises to 40 on social media\n\nshare-nodes\n\nShare\n\nfacebookxwhatsapp-strokecopylink\n\ngoogleAdd Al Jazeera on Googleinfo\n\n6.4-magnitude earthquake hit Albania\n\nSoldiers and civilians carry a dead body on a stretcher as they conduct search and rescue operation at a damaged building after a magnitude 6.4 earthquake hit Albania's Durres city on November 26, 2019 \\[Olsi Shehu/Anadolu]\n\nBy AFP\n\nPublished On 28 Nov 201928 Nov 2019 [...] \n\nThe death toll from the most powerful earthquake to strike Albania in decades rose to 40 on Thursday, after 10 more bodies were pulled from the rubble overnight, the defence ministry said.\n\nThe magnitude 6.4 earthquake rattled the Balkan state before dawn on Tuesday, levelling buildings and trapping bodies underneath the wreckage in towns near the Adriatic coast.\n\n“Ten more victims were found during the night, bringing the number of dead to 40,” the ministry said in a statement.\n\nWith the help of experts flown in from across Europe, rescuers have been working tirelessly to clear away the debris of collapsed apartments and hotels in the coastal city of Durres and the town of Thumane, the two areas hardest hit by the earthquake.",
+            "raw_content": null,
+            "id": "a74c88-13",
+            "_relevance_score": 13
+          },
+          {
+            "url": "https://www.gfz.de/en/section/lithosphere-dynamics/projects/albaca-2019-m64-albanian-earthquake-aftershock-campaign",
+            "title": "AlbACa – 2019 M6.4 Albanian Earthquake Aftershock Campaign: GFZ",
+            "content": "On 26th of November 2019 an Mw 6.4 earthquake ruptured near the port town of Durres, only 25 km from Tirana, the capital of Albania. The earthquake caused major damage and killed 51 people, making it the deadliest earthquake in 2019 worldwide. The mainshock was relatively deep (~25 km) and of thrust type. In December 2019, a Hazard and Risk team (HART) from GFZ Helmholtz Centre of Geosciences, Karslruhe Institute of Technology (KIT) in cooperation with the Institute of Geosciences, Energy, Water and Environment (IGEO) of the Polytechnic University of Tirana, Albania installed a 30-station seismic network in the epicentral region to record aftershocks. Stations were equipped with short-period (1 Hz or 4.5 Hz) 3-component seismometers and CUBE data loggers recording continuously 100 sps.",
+            "score": 0.7512834,
+            "raw_content": null,
+            "id": "6cf83f-00",
+            "_relevance_score": 9
+          },
+          {
+            "url": "https://www.geoengineer.org/news/m-64-earthquake-struck-albania-51-people-dead",
+            "title": "M 6.4 earthquake struck Albania: 51 people dead | Geoengineer.org",
+            "content": "# M 6.4 earthquake struck Albania: 51 people dead\nimg\n\nA M 6.4 earthquake struck Albania on November 26, 2019, causing 51 fatalities, numerous injuries and infrastructure damage.\n\nThe shock was the strongest that Albania has experienced in 40 years and its epicenter was located near the port of Durres, about 30 kilometers northwest of Tirana, the capital city of the country.\n\nAccording to the USGS, the tremblor occurred on a shallow or steeply dipping thrust fault near the convergent boundary of the Africa and Eurasia plates. In the zone where the incident happened, the plate of Africa is converging with the plate of Eurasia at about 73mm annually. [...] Search and rescue operations immediately began in the affected areas. Military crews and emergency teams were deployed while neighboring countries, including Greece and Italy, sent additional teams to provide extra help. Many buildings suffered severe damage and others collapsed. On the same day of the incident, rescue teams pulled out at least 45 people from the rubble. In the cities of Durres, Lezhe and Tirana schools were closed after the quake.\n\nAccording to the Prime minister Edi Rama, the rescue operation officially ended on November 20. In total, 51 people were reported dead and 2000 were injured. Moreover, 4000 more were left homeless and most of them are currently accommodated in shelters provided by hotels. [...] Regarding the infrastructure damage, 900 buildings in Durres and 1,465 more in Tirana were severely damage.\n\nThe government announced that the affected families will receive a $9,000 financial aid while special pensions and scholarships will be provided for the elderly and children, respectively.\n\nThe building industry in Albania has been blamed to be corrupted as constructions are sometimes of low quality and suffer critical damage during earthquakes. According to officials, if violations are currently found in the damaged infrastructure, those responsible will be sentenced to 7-15 years in prison.\n\nGovernment and private initiatives have raised an amount of $16.55 million to help the affected people.\n\nSources:  CNN,  NYtimes,  USGS,  Independent",
+            "score": 0.719740065524135,
+            "raw_content": null,
+            "id": "532be6-02",
+            "_relevance_score": 9
+          },
+          {
+            "url": "https://www.severe-weather.eu/recent-events/26-november-earthquake-albania-fa",
+            "title": "Breaking: A powerful magnitude 6.4 earthquake has hit Albania tonight! One of the strongest in the country's history! » Severe Weather Europe",
+            "score": 0.7006855694104881,
+            "content": "A powerful magnitude 6.4 earthquake occurred tonight, November 26th, at around 2:54 UTC time near the coastal city of Durres, Albania.\n\nThe epicenter of the earthquake was around 35km NW of the capital city Tirana. The reports so far indicate many collapsed and severely damaged buildings. One person has died, by current reports, and around 50 have so far been rushed to the hospital. The image below from Google maps shows the range of the strongest felt intensity. Firefighters and army personnel are helping residents under the rubble.\n\n3423-1\n\nThe magnitude 6.4 earthquake was relatively shallow, at around 15km, which makes the earthquake more severe, since the energy released by the earthquake is closer to the surface. Albania lies in a region of frequent seismicity. [...] ddcv-1\n\nMany aftershocks were detected so far, including a magnitude 5.4 earthquake, around 6:08 UTC this morning. The epicenter was out in the Adriatic sea, but the shaking was still felt in the coastal areas. The image below shows the intensity and epicenter of the 5.4 magnitude aftershock.\n\n656-1\n\n> Live from Albania now.  \n> 6.4 Richter #seismos #σεισμος #terremoto #Albania #Durres #Tirana #Δυρραχιο #Τιρανα #Αλβανια  \n> 🙏🙏🙏#PrayforAlbania pic.twitter.com/khOEbLe3Bc\n> \n> — Elizana Xhameta (@elizanaxhameta) November 26, 2019\n\n> Four killed and more than 150 injured from the #earthquake with 6.4 magnitude that hit #Albania pic.twitter.com/GWxv4FK7rL\n> \n> — D. Tahiri (@IamDenis\\_Tahiri) November 26, 2019 [...] > #earthquake in #Durres  \n> First reported damages! #Albania pic.twitter.com/6jS3Nb0Xiv\n> \n> — Klaudja Karabolli (@KKarabolli) November 26, 2019\n\n> Powerful #earthquake with a magnitude of 6.4 hit #Albania at 3:54am causing several buildings to collapse. pic.twitter.com/jG7Im62RbK\n> \n> — IntoAlbania (@intoalbania) November 26, 2019\n\n> Massive damages#Albania #Earthquake pic.twitter.com/0BXKW7ExDJ\n> \n> — euriglius (@euriglius) November 26, 2019\n\nWe will keep you updated on any important further development. While you wait for more updates, make sure to check out our latest winter forecast:\n\n#### WINTER 2019/2020 FINAL MODEL FORECAST\n\nWINTER 2019/2020 FINAL MODEL FORECAST\n\nInterested in our calendar? We are proud to present and promote the best weather photographers in Europe – see details:",
+            "raw_content": null,
+            "id": "7f8470-03",
+            "_relevance_score": 9
+          },
+          {
+            "url": "https://www.thejournal.ie/albania-earthquake-deaths-4906376-Nov2019",
+            "title": "Nine people dead and 600 others injured as Albania hit with strongest earthquake in decades",
+            "score": 0.6805092088392947,
+            "content": "Irish News Politics World News Climate Crisis Housing Cost of Living Road Safety Courts Ukraine Gaza\n\nFactCheck Temperature Check Inside the Newsroom The Journal Investigates\n\nDaft.ie Property Allianz Home The 42 Sport TG4 Entertainment Domino's Best of the Box\n\nThe Explainer\n\nA deep dive into one big news story \n\nThe 42FM\n\nSport meets news, current affairs, society & pop culture\n\nSign in to  \n have your say\n\nOr create a free account to join the discussion\n\nAdvertisement\n\nMore Stories\n\nRescuers searching for victims following the earthquake in Thumane, Albania AP/PA Images\n\nEarthquake\n\n# Nine people dead and 600 others injured as Albania hit with strongest earthquake in decades\n\nThe worst damage appeared to be around the coastal town of Durres.\n\n10.38am, 26 Nov 2019\n\n10.3k\n\n9 [...] \n\nShare options\n\nCopy link\n\nEmail  Facebook  X\n\nNINE PEOPLE HAVE died and some 600 were injured in Albania after the strongest earthquake in decades rocked the Balkan country this morning.\n\nThe epicentre of the 6.4 magnitude quake was about 34 kilometres northwest of the capital Tirana, at a depth of 10km, according to the European-Mediterranean Seismological Centre.\n\nThe quake struck at 3.54am local time (2.54am Irish time).\n\nThe worst damage appeared to be around the coastal town of Durres.\n\nThe quake was the strongest to hit this region since 1926, Albanian seismologist Rrapo Ormeni told local television. [...] Four bodies, including that of a young girl, were pulled from ruins in the port city, where a hotel collapsed and other buildings were badly damaged, the defence ministry said.\n\nThree more bodies were found in rubble in the nearby town of Thumane.\n\nIn the nearby town of Kurbin, a man in his 50s died after jumping from his building in panic, while another perished in a car accident after the earthquake tore open parts of the road, it said.\n\nAdvertisement\n\nThe health ministry meanwhile said that more than 600 people received first aid in hospitals.\n\nIn Thumane, around a dozen rescuers used an excavator to dig through a mountain of debris in search of possible victims.\n\nAt least 150 people with injuries have sought first aid in Tirana and Durres.",
+            "raw_content": null,
+            "id": "bae484-06",
+            "_relevance_score": 9
+          },
+          {
+            "url": "https://earthjay.com?p=9130",
+            "title": "Earthquake Report: Albania - Jay Patton online",
+            "content": "A couple days ago there was a deadly earthquake along the coast of Albania near the cities of Durrës and Mamurras. This M 6.4 earthquake caused many deaths and significant damage to buildings.\n\nThe west coast of Albania is a convergent plate boundary and there is a fold and thrust belt (thrust faults and folds formed due to the compression from plate convergence). Here, the Adria plate is diving beneath the Pelagonia (Eurasia) plate to form the Adriatic collision zone. The convergence here forms the Hellenides mountains. However, much of the tectonics in the region is currently extensional. [...] \n# Social Media\n> A friend in Durrës posted photos of 5th century Byzantine era castle walls after the M6.4 #earthquake. These walls were extensively repaired in 1273 after an earthquake, and now… rescue and recovery are underway again.\n> \n> Before 📸 Gerhard Përgega, after 📸 Darin Markwardt. pic.twitter.com/rWkcNjzltp\n> \n> — Dr. Kasey Aderhold (@kaseyaderhold) November 26, 2019\n\n> The building shakes in #Shëngjin following the 6.4 magnitude earthquake that struck #Albania. So far, 13 residents have been killed and 600 others injured. – @LastQuake pic.twitter.com/kdWBzLq4IS\n> \n> — Xhildinho Z (@xhildinho) November 26, 2019 [...] > 🔴#ALBANIA🇦🇱: A drone captures a video from the heights of the massive destruction caused by the earthquake in the city of #Thumanë, in the district of #Krujë. Stay safe.  \n> Video: @IgliLime.#EQVT,#tërmet,#terremoto,#earthquake,#PrayForAlbania,#AlbaniaEarthquake,#EarthquakeAlbania. pic.twitter.com/pNURbExTkk\n> \n> — American Earthquakes 🌋🌊🌎 (@earthquakevt) November 26, 2019\n\n> 3D view of the co-seismic deformation from the Mw6.4 Durres, Albania #earthquake. #Sentinel1 interferogram overlay and ALOS GDSM elevation. Ifg processed w/DIAPASON at @esa\\_gep. Each color fringe represents ~2.8cm of surface displacement relative to the satellite. pic.twitter.com/OMpaB7ky5J\n> \n> — Sotiris Valkaniotis (@SotisValkan) November 27, 2019",
+            "score": 0.6581120991961547,
+            "raw_content": null,
+            "id": "122cf1-08",
+            "_relevance_score": 9
+          }
+        ],
+        "response_time": 4.41,
+        "request_id": "8bfdeb34-eb68-4457-aae6-18302b208d29"
+      },
+      "query_used": "阿尔巴尼亚都拉斯附近 M6.4 earthquake 2019 Albania Durres earthquake M6.4 tsunami casualties",
+      "topic": "general",
+      "relevance_note": "（已按事件相关度过滤：16 → 8 条）",
+      "filtered_count": 8,
+      "raw_count": 16,
+      "china_domestic": false
+    },
+    "pager": {
+      "ok": true,
+      "text": "USGS/PAGER（官方快速评估）摘录：M 6.4 - 15 km WSW of Mamurras, Albania（M6.4，2019-11-26T02:54:12Z）\n- PAGER 警报等级（alertlevel）：orange\n说明：PAGER 为快速估计，可能随模型与数据更新而变化；适合作为新闻叙事与背景约束的官方基准之一。",
+      "event": {
+        "title": "M 6.4 - 15 km WSW of Mamurras, Albania",
+        "place": "15 km WSW of Mamurras, Albania",
+        "time_utc": "2019-11-26T02:54:12Z",
+        "magnitude": 6.4,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us70006d0m",
+        "detail_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us70006d0m&format=geojson"
+      },
+      "pager": {
+        "alertlevel": "orange",
+        "estimated_fatalities": null,
+        "estimated_economic_losses": null,
+        "exposures": null,
+        "source": "usgs_pager_product"
+      },
+      "has_pager": true,
+      "query": {
+        "format": "geojson",
+        "latitude": 41.51,
+        "longitude": 19.53,
+        "maxradiuskm": 150.0,
+        "starttime": "2019-11-25T00:00:00Z",
+        "endtime": "2019-11-28T23:59:59Z",
+        "orderby": "magnitude",
+        "limit": 25,
+        "minmagnitude": 5.9
+      },
+      "source": "usgs_event_api",
+      "domestic_china": false
+    },
+    "tri": {
+      "ok": false,
+      "disabled": true,
+      "ablation": "tri_checker",
+      "text": "消融条件：未执行三方对齐与置信度评估。",
+      "error": "ablation_disabled"
+    }
+  }
+}

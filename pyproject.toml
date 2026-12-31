@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "eq-agent"
+version = "0.2.0"
+description = "EQ-Agent：多源证据地震灾情研判流水线（维基历史锚点 / 建筑脆弱性 / 实时新闻 / 官方基准 / 对齐校验）"
+requires-python = ">=3.10"
+dependencies = [
+    "crewai>=0.86.0",
+    "crewai-tools>=0.33.0",
+    "tavily-python>=0.5.0",
+    "ddgs>=9.0.0",
+    "duckduckgo-search>=6.3.0",
+    "openai>=1.40.0",
+    "pandas>=2.0.0",
+    "geopy>=2.4.0",
+    "lxml>=5.0.0",
+    "requests>=2.31.0",
+    "python-dotenv>=1.0.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0.0"]
+viz = ["matplotlib>=3.8", "graphviz>=0.20", "weasyprint>=60"]
+
+[tool.setuptools.packages.find]
+include = ["eq_agent*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

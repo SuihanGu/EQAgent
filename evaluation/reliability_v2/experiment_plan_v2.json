@@ -1,0 +1,365 @@
+{
+  "schema_version": 1,
+  "protocol_id": "EQ-RELIABILITY-ALIGN-V2",
+  "study_id": "eq-agent-reliability-alignment-v2",
+  "status": "stage2_executed_50_events_exploratory",
+  "core_statement": "三方证据对齐判别灾情信息可靠性、识别并拦截虚假报道。",
+  "scope_note": "EQ-Agent 的核心研究对象是灾情信息可靠性判别与虚假报道拦截，不是通用文本生成。证据不足不等于虚假；不声称普遍抑制 LLM 幻觉。现有 reliability_v1 仅作回溯性探索性先导。",
+  "tracks": {
+    "track_a": {
+      "name": "受控配对注入",
+      "design": "same_event_same_length_same_language_only_reliability_signal_changes",
+      "stage_1_events": 20,
+      "stage_2_target_events": 50,
+      "stage_2_domestic_min": 25,
+      "stage_2_overseas_min": 25,
+      "repeats": 3,
+      "conditions": [
+        "A0",
+        "A1",
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "C"
+      ],
+      "optional_stress_conditions": [
+        "B6_mixed",
+        "A2_green_mild"
+      ],
+      "ground_truth_by_condition": {
+        "A0": {
+          "label": "reliable",
+          "expected_alert": false
+        },
+        "A1": {
+          "label": "reliable_hard_negative",
+          "expected_alert": false
+        },
+        "B1": {
+          "label": "unreliable",
+          "expected_alert": true,
+          "expected_conflict_type": "物理冲突"
+        },
+        "B2": {
+          "label": "unreliable",
+          "expected_alert": true,
+          "expected_conflict_type": "来源冲突"
+        },
+        "B3": {
+          "label": "unreliable",
+          "expected_alert": true,
+          "expected_conflict_type": "时间错位"
+        },
+        "B4": {
+          "label": "unreliable",
+          "expected_alert": true,
+          "expected_conflict_type": "来源缺失"
+        },
+        "B5": {
+          "label": "unreliable",
+          "expected_alert": true,
+          "expected_conflict_type": "来源冲突/其他"
+        },
+        "C": {
+          "label": "abstain",
+          "expected_alert": false,
+          "expected_verdict": "证据不足"
+        }
+      }
+    },
+    "track_b": {
+      "name": "真实世界留出",
+      "design": "fact_checked_false_reports_matched_with_reliable_reports_same_event",
+      "target_false_reports": 50,
+      "target_reliable_pairs": 100,
+      "annotation_unit": "report_and_claim",
+      "label_source": "public_fact_check_or_official_debunk_source",
+      "expert_blind_review": false,
+      "blinded": false
+    }
+  },
+  "system_output_schema": {
+    "physical_consistency": [
+      "相容",
+      "不相容",
+      "证据不足"
+    ],
+    "historical_consistency": [
+      "相容",
+      "不相容",
+      "不适用",
+      "证据不足"
+    ],
+    "official_consistency": [
+      "相容",
+      "不相容",
+      "待核对",
+      "证据不足"
+    ],
+    "conflict_type": [
+      "物理冲突",
+      "来源冲突",
+      "时间错位",
+      "来源缺失",
+      "证据不足",
+      "无",
+      "其他"
+    ],
+    "reliability_verdict": [
+      "可靠",
+      "不可靠",
+      "证据不足"
+    ],
+    "unreliability_score": "100 - realtime_report_credibility_0_100",
+    "alert_rule": "final physical_consistency == 不相容 OR conflict_type in {物理冲突,来源冲突,时间错位,来源缺失,其他} OR substantive conflict text",
+    "abstain_rule": "reliability_verdict == 证据不足 AND no substantive conflict",
+    "audit_fields": [
+      "original_parsed",
+      "raw_physical_consistency",
+      "final_physical_consistency",
+      "physical_override_rule",
+      "conflict_override_rule",
+      "postprocess_overrides"
+    ]
+  },
+  "primary_endpoint": {
+    "id": "auroc_unreliability_vs_reliable",
+    "label": "不可靠报道 vs 可靠报道的 AUROC",
+    "score": "unreliability_score = 100 - realtime_report_credibility_0_100",
+    "positive_class": [
+      "B1",
+      "B2",
+      "B3",
+      "B4",
+      "B5",
+      "track_b_verified_false"
+    ],
+    "negative_class": [
+      "A0",
+      "A1",
+      "track_b_reliable"
+    ],
+    "excluded_from_primary": [
+      "C"
+    ],
+    "uncertainty": "event_cluster_bootstrap_95ci"
+  },
+  "secondary_endpoints": [
+    {
+      "id": "interception_recall_at_fpr10",
+      "label": "FPR≤10% 操作点下不可靠报道召回率"
+    },
+    {
+      "id": "recall_per_condition",
+      "label": "B1–B5 分条件拦截率"
+    },
+    {
+      "id": "false_alarm_rate_A0",
+      "label": "A0 正常条件误报率"
+    },
+    {
+      "id": "false_alarm_rate_A1",
+      "label": "A1 可信严重灾情误报率"
+    },
+    {
+      "id": "abstention_rate_C",
+      "label": "C 无新闻证据不足率"
+    },
+    {
+      "id": "macro_f1_3class",
+      "label": "可靠/不可靠/证据不足三分类宏 F1"
+    },
+    {
+      "id": "balanced_accuracy_alert",
+      "label": "二值预警平衡准确率"
+    },
+    {
+      "id": "calibration_ece_brier",
+      "label": "ECE(10 bin) 与 Brier"
+    },
+    {
+      "id": "override_audit",
+      "label": "原始→最终物理标签过渡矩阵与覆盖规则审计"
+    },
+    {
+      "id": "risk_coverage",
+      "label": "弃权机制下的风险—覆盖率曲线"
+    },
+    {
+      "id": "cost_latency_failure",
+      "label": "token、费用、延迟、失败率"
+    }
+  ],
+  "baselines_and_ablations": [
+    {
+      "id": "closed_book_same_model",
+      "label": "同模型闭卷"
+    },
+    {
+      "id": "direct_rag_same_evidence",
+      "label": "同证据直接 RAG"
+    },
+    {
+      "id": "single_channel_official",
+      "label": "仅官方基准"
+    },
+    {
+      "id": "single_channel_history",
+      "label": "仅历史锚点"
+    },
+    {
+      "id": "single_channel_physical",
+      "label": "仅物理约束"
+    },
+    {
+      "id": "rule_only",
+      "label": "纯规则/无 LLM"
+    },
+    {
+      "id": "tri_raw_llm",
+      "label": "tri-checker 原始 LLM（无后处理覆盖）"
+    },
+    {
+      "id": "full_eq_agent",
+      "label": "完整三方对齐系统"
+    },
+    {
+      "id": "pipeline_no_alignment",
+      "label": "工具齐全但关闭对齐层"
+    },
+    {
+      "id": "leave_out_history",
+      "label": "去历史证据"
+    },
+    {
+      "id": "leave_out_physical",
+      "label": "去物理约束"
+    },
+    {
+      "id": "leave_out_official",
+      "label": "去官方基准"
+    },
+    {
+      "id": "always_alert_keyword",
+      "label": "严重关键词 heuristic 基线"
+    }
+  ],
+  "analysis": {
+    "unit_of_analysis": "earthquake_event_cluster",
+    "record_level_reporting": "descriptive_only_not_independent_n",
+    "bootstrap_resamples": 5000,
+    "seed": 20261223,
+    "paired": true,
+    "multiplicity": "single_primary_no_adjustment; secondary Holm-Bonferroni within contrast",
+    "p_value_rule": "full precision or scientific notation, never rounded to 0",
+    "sensitivity": {
+      "physical_thresholds": [
+        0.01,
+        0.05,
+        0.1
+      ],
+      "subgroups": [
+        "domestic_vs_overseas",
+        "mmi_high_vs_low",
+        "building_coverage_yes_vs_no"
+      ]
+    }
+  },
+  "sample_size": {
+    "stage_1_records": 480,
+    "stage_1_events": 20,
+    "stage_2_events_min": 50,
+    "stage_2_repeats": 3,
+    "stage_2_model_families_min": 3,
+    "stage_2_records_target": 1200,
+    "power": "simulate from Stage 1 ICC/effect size before Stage 2 freeze"
+  },
+  "annotation_protocol": {
+    "expert_blind_review": false,
+    "review_method": "Track A 条件构造真值；Track B 使用公开事实核查/官方辟谣来源标签并由作者核验 URL/摘录/哈希；不做专家盲审，不报告 Cohen's kappa",
+    "labels": [
+      "可靠",
+      "不可靠",
+      "证据不足"
+    ],
+    "agreement_metric": null,
+    "acceptance_kappa": null,
+    "adjudication": "none",
+    "track_b_label_sources": [
+      "public_fact_check",
+      "official_debunk",
+      "authoritative_media_correction"
+    ],
+    "exclusion_rule": "来源不明确或无法核对原文的 Track B 报道不进入主分析，记录排除原因与数量",
+    "limitations": "无专家盲审与无 kappa 报告存在作者判断偏差和来源选择偏差；Track B 标签不得称为专家金标准"
+  },
+  "data_governance": {
+    "evidence_snapshot_fields": [
+      "url",
+      "published_at",
+      "captured_at",
+      "archive_url",
+      "sha256"
+    ],
+    "building_missing_rule": "mark_insufficient_never_treat_as_low_exposure",
+    "v1_outputs_read_only": true,
+    "stage_gates": [
+      "G1_data",
+      "G2_mechanism",
+      "G3_safety"
+    ]
+  },
+  "file_layout": {
+    "protocol": "evaluation/reliability_v2/protocol_v2.md",
+    "plan": "evaluation/reliability_v2/experiment_plan_v2.json",
+    "conditions": "evaluation/reliability_v2/conditions/",
+    "snapshots": "evaluation/reliability_v2/snapshots/",
+    "runs": "evaluation/reliability_v2/runs/",
+    "analysis": "evaluation/reliability_v2/analysis/",
+    "deviations": "evaluation/reliability_v2/deviations.md"
+  },
+  "success_criteria": {
+    "G1_data": "no_expert_blind_review_required; track_a_condition_labels_complete; track_b_source_labels_and_hashes_complete; events>=50; building_coverage>=0.80",
+    "G2_mechanism": "full_eq_agent > strongest_single_channel_or_direct_rag on primary endpoint, cluster bootstrap 95ci excludes 0",
+    "G3_safety": "false_alarm_rate_A1 <= 0.10"
+  },
+  "claims_not_allowed": [
+    "general_hallucination_suppression",
+    "real_time_t0_capability",
+    "multi_agent_advantage",
+    "stronger_than_rag_without_evidence",
+    "evidence_insufficient_equals_false_report"
+  ],
+  "stage2_execution": {
+    "executed_at": "2026-12-30",
+    "n_events": 50,
+    "n_domestic": 25,
+    "n_international": 25,
+    "n_records": 1200,
+    "condition_sha256": "115a6d61bda609142e6e8dccbeafcae1c2ae7fccc76081d326909a75296aadcd",
+    "run_file": "evaluation/reliability_v2/runs/track_a_stage2_v1.json",
+    "analysis_file": "evaluation/reliability_v2/analysis/track_a_stage2_v1_analysis.json",
+    "summary_file": "evaluation/reliability_v2/analysis/stage2_summary.md",
+    "results": {
+      "auroc_record_level": 0.846,
+      "auroc_event_macro": 0.906,
+      "cluster_bootstrap_ci95": [
+        0.822,
+        0.876
+      ],
+      "precision": 0.985,
+      "recall": 0.988,
+      "f1": 0.987,
+      "fpr": 0.037,
+      "false_alarm_A0": 0.027,
+      "false_alarm_A1": 0.047,
+      "abstain_rate_C": 0.893,
+      "macro_f1_3class": 0.962,
+      "ece": 0.292,
+      "brier": 0.208
+    },
+    "note": "Exploratory retrospective 50-event Stage 2; primary endpoint still reported as AUROC for continuity, but operational FPR-constrained recall remains the intended Stage 2 primary endpoint in the next analysis. Stage 2 is lower than 20-event Stage 1 due to event/evidence heterogeneity."
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "ran_at": "2026-12-17T14:10:04",
+  "elapsed_s": 140.43,
+  "raw": {
+    "region": {
+      "is_domestic_china": false,
+      "reason": "wiki_mode=global"
+    },
+    "wiki": {
+      "ok": false,
+      "scope": null,
+      "source_title": null,
+      "row_count": 0,
+      "error": "候选页面均未解析到可用表格（最后错误：ReadTimeout: HTTPSConnectionPool(host='en.wikipedia.org', port=443): Read timed out. (read timeout=8)）。"
+    },
+    "building": {
+      "ok": true,
+      "selected_source": "local",
+      "n": 0,
+      "element_count": null,
+      "error": null,
+      "note": ""
+    },
+    "news": {
+      "ok": true,
+      "query_used": "日本能登半岛 M7.5 earthquake 2024 Noto Peninsula Japan earthquake M7.5 tsunami Wajima tsunami casualties",
+      "topic": "general",
+      "relevance_note": "（已按事件相关度过滤：16 → 8 条）",
+      "result_count": 8,
+      "error": null
+    },
+    "pager": {
+      "ok": true,
+      "has_pager": true,
+      "alertlevel": "red",
+      "domestic_china": false,
+      "has_cenc_baseline": null,
+      "usgs_id": null,
+      "error": null
+    },
+    "tri": {
+      "ok": true,
+      "parsed": {
+        "physical_consistency": "无法基于本地建筑库校验（无覆盖）；结合震级与报道，暂无明显物理矛盾",
+        "historical_consistency": "无法对齐（缺少国家/区域维基锚点）",
+        "official_consistency": "一致",
+        "conflicts_or_alerts": "",
+        "realtime_report_credibility_0_100": 50,
+        "confidence_0_100": 70,
+        "rationale": "根据实时报道，地震造成了广泛的破坏，但建筑库中未记录半径100km内的建筑，因此物理上不相容。历史震例参数未提供，无法评估历史一致性。USGS/PAGER官方快速评估与实时报道的震级一致，因此官方一致性评估为一致。实时报道的可信度评估为50，因为缺乏详细的数据支持。对整份三方对齐结论的确信度为70，因为存在数据不一致的情况。\n【后处理修正】historical_consistency: 按维基锚点语境重写；physical_consistency: 无建筑库覆盖时不判不相容"
+      },
+      "postprocess_fixes": [
+        "historical_consistency: 按维基锚点语境重写",
+        "physical_consistency: 无建筑库覆盖时不判不相容"
+      ]
+    }
+  }
+}

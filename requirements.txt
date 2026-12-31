@@ -1,0 +1,20 @@
+# 智能体框架
+crewai>=0.86.0
+crewai-tools>=0.33.0
+
+# 搜索（Tavily 优先；DuckDuckGo 备选，不依赖 API Key）
+tavily-python>=0.5.0
+duckduckgo-search>=6.3.0
+ddgs>=9.0.0
+
+# 智谱 AI：CrewAI/LiteLLM 通过 OpenAI 兼容接口调用时依赖 openai
+openai>=1.40.0
+
+# 地理与数据
+pandas>=2.0.0
+geopy>=2.4.0
+lxml>=5.0.0
+requests>=2.31.0
+
+# 环境变量
+python-dotenv>=1.0.0

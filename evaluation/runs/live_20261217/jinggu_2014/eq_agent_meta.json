@@ -1,0 +1,211 @@
+{
+  "ran_at": "2026-12-30T09:58:55",
+  "elapsed_s": 196.77,
+  "raw": {
+    "ablation": {
+      "disabled_sources": [],
+      "use_tri_checker": false
+    },
+    "region": {
+      "is_domestic_china": true,
+      "reason": "坐标位于中国范围"
+    },
+    "wiki": {
+      "ok": true,
+      "scope": "province",
+      "text": "范围模式：province（省内匹配）\n2021-05-21 | M6.4 | 死亡:3 | Yangbi, Yunnan, China\n2014-08-03 | M6.1 | 死亡:617 | Ludian County, Yunnan, China",
+      "rows": [
+        {
+          "date": "2021-05-21",
+          "magnitude": 6.4,
+          "deaths": "3",
+          "location": "Yangbi, Yunnan, China",
+          "notes_excerpt": "Thousands of houses damaged; injuries reported; infrastructure disruption."
+        },
+        {
+          "date": "2014-08-03",
+          "magnitude": 6.1,
+          "deaths": "617",
+          "location": "Ludian County, Yunnan, China",
+          "notes_excerpt": "Tens of thousands of buildings collapsed; severe damage in Ludian and Qiaojia."
+        }
+      ],
+      "llm_notes": null
+    },
+    "building": {
+      "ok": true,
+      "text": "OpenStreetMap 建筑要素（way/relation，center+tags）共 24 个，查询圆半径内 building=* 标签占比见下。\nbuilding 标签 Top：yes 10（41.67%），temple 7（29.17%），roof 5（20.83%），dam 2（8.33%）\n说明：OSM 为众包数据，覆盖与标签完整度因地而异；宜与新闻报道中的破坏描述对照叙事一致性，而非直接等同工程调查。",
+      "n": 24,
+      "counts": {
+        "dam": 2,
+        "roof": 5,
+        "yes": 10,
+        "temple": 7
+      },
+      "percentages": {
+        "dam": 8.33,
+        "roof": 20.83,
+        "yes": 41.67,
+        "temple": 29.17
+      },
+      "building_tag_top": [
+        [
+          "yes",
+          10
+        ],
+        [
+          "temple",
+          7
+        ],
+        [
+          "roof",
+          5
+        ],
+        [
+          "dam",
+          2
+        ]
+      ],
+      "building_material_top": [],
+      "building_levels_tagged": 0,
+      "building_levels_mean": null,
+      "bbox": {
+        "south": 23.144774774774774,
+        "west": 100.21464658036747,
+        "north": 23.595225225225228,
+        "east": 100.70535341963252
+      },
+      "overpass_url": "https://overpass.openstreetmap.fr/api/interpreter",
+      "overpass_tried": [
+        {
+          "url": "https://overpass.openstreetmap.fr/api/interpreter",
+          "attempt": 0,
+          "ok": true
+        }
+      ],
+      "source": "openstreetmap_overpass",
+      "selected_source": "osm",
+      "local_fallback_note": "本地 CSV 无覆盖，已自动使用 OSM（半径 25.0 km）"
+    },
+    "news": {
+      "ok": true,
+      "text": "- 习近平对云南省普洱市景谷县6.6级地震作出重要指示-新华网 [相关度 16]\n  习近平对云南省普洱市景谷县6.6级地震作出重要指示 要求全力以赴抢救受伤群众 妥善做好群众避险和安置工作 李克强就救灾工作作出批示 新华网北京10月8日电 北京时间2014年10月7日21时49分，云南省普洱市景谷县境内（北纬23.4度，东经100.5度）发生6.6级地震。 地震发生后，中共中央总书记、国家主席、中央军委主席习近平高度重视，作出重要指示，强调有关地方和部门要全力以赴抢救受伤群众，要求驻地解放军、武警部队等有关方面迅速投入抗震救灾，妥善做好群众避险和安置工作，加强余震监测预报，密切防范次生灾害发生，把地震灾害造成的损失减少到最低程度\n  http://news.xinhuanet.com/politics/2014-10/08/c_1112739774.htm\n- 省卫生计生委迅速开展普洱市景谷6.6级地震医疗救援工作_云南省卫健委 [相关度 13]\n  首页 > 要闻动态 > 工作动态 省卫生计生委迅速开展普洱市景谷6.6级地震医疗救援工作 来源：厅办 发布时间：2014-10-08 10:56 浏览次数：次 【字体：大 中 小】 10月7日21时49分，云南省普洱市景谷傣族彝族自治县发生6.6级地震后。获知情况后，省卫生计生委立即启动1级应急响应：张笑春主任主持召开委领导、相关处室负责人参加的专题会议，明确了综合协调、医疗救治、卫生防疫等职责和分工，安排省级医院和相关州市做好应急；徐和平副主任率医政处负责人随同省级工作组进入重灾区永平镇。 截至8日7：00，据初步\n  http://ynswsjkw.yn.gov.cn/html/2014/gongzuodongtai_1008/2455.html\n- 省卫生计生委迅速开展普洱市景谷县6.6级地震医疗救援工作（三）_云南省卫生健康委员会 [相关度 13]\n  首页 > 要闻动态 > 工作动态 省卫生计生委迅速开展普洱市景谷县6.6级地震医疗救援工作（三） 来源：厅办 发布时间：2014-10-09 17:05:00 浏览次数： 次 【字体： 大 中 小 】 2014年10月7日，普洱市景谷傣族彝族自治县发生6.6级地震后，在省委、省政府的领导下，省卫生计生委快速反应，迅速启动I级应急响应，立即开展抗震救灾工作。目前，医疗救治和卫生防疫工作有序推进。 一、 启动救灾应急预案，成立组织领导机构 灾情发生后，张笑春主任第一时间亲自调度指挥，全面安排部署医疗卫生应急救援工作，成立两\n  https://ynswsjkw.yn.gov.cn/html/2014/gongzuodongtai_1009/2461.html\n- [视频]云南普洱 景谷6.6级地震 背景资料：普洱属于地震高发区_CCTV节目官网-CCTV-13_央视网(cctv.com) [相关度 13]\n  回到顶部 央视网 首页 直播 节目单 频道大全 栏目大全 * 综合 * 新闻 * 财经 * 综艺 * 中文国际 * 体育 * 电影 * 国防军事 * 电视剧 * 纪录 * 科教 * 戏曲 * 社会与法 * 少儿 * 音乐 * 体育赛事 * 农业农村 片库 4K专区 听音 热榜 微视频 CCTV节目官网-CCTV-13 朝闻天下 ### [视频]云南普洱 景谷6.6级地震 背景资料：普洱属于地震高发区 来源：央视网2014年10月08日 07:12 * 往期 * 片段 努力加载中，请稍后... 努力加载中，请稍后... 分享到：\n  https://tv.cctv.com/2014/10/08/VIDE1412723521491914.shtml\n- 云南景谷6.6级强震为何伤亡较少：房屋结构好、人口密度小_直击现场_澎湃新闻-The Paper [相关度 12]\n  澎湃Logo # 云南景谷6.6级强震为何伤亡较少：房屋结构好、人口密度小 澎湃新闻记者 刘兴旺 直击现场 > 字号 云南景谷6.6级强震为何伤亡较少：房屋结构好、人口密度小 10月8日，重灾区景谷县永平镇芒腊村傣族村民在查看受损房屋。 新华社 图 10月7日21时49分，云南省普洱市景谷傣族彝族自治县发生6.6级地震，震源深度5千米，震中最大烈度9级(同雅安地震、鲁甸地震相同)，目前造成1人遇难。 与今年8月3日的鲁甸地震相比， 此次景谷地震的震级比鲁甸地震还大，震源深度也相对较浅，但死亡人数却差别巨大。\n  https://www.thepaper.cn/newsDetail_forward_1270209\n- 【国家发展改革委迅速开展云南景谷地震抗震救灾工作】-国家发展和改革委员会 [相关度 9]\n  10月7日云南省普洱市景谷傣族彝族自治县发生6.6级地震。徐绍史主任第一时间做出部署，指示加强应急值守和调度，同时传达了李克强总理的重要批示，要求认真落实。连维良副主任就落实国务院领导和绍史主任的重要指示精神做出具体安排，要求经济运行调节局加强与相关方面沟通，迅速做好各项协调保障工作。 经济运行调节局于昨夜启动应急响应，建立24小时值班制度，迅速与中国地震局、云南省取得联系，跟踪了解地震灾情和应急物资需求情况；协调煤电油气运保障工作部际协调机制有关单位，全力做好灾区煤电油气运供应保障工作；并及时与民政、财政、国土、住建、交通等23个部门和单位，启动了基\n  https://www.ndrc.gov.cn/fzggw/jgsj/yxj/sjdt/201410/t20141008_987631.html\n- Sheng An Di Hotel [相关度 9]\n  # Sheng An Di Hotel ##### Updated: 2014-10-07 ( chinadaily.com.cn ) * printer * mail [...] Sheng An Di Hotel is located on Chayuan Road, Pu’er city and has convenient access to public transportation. Financed by Mojiang Mining Co, Sheng An Di Hotel is a four-star Hotel managed b\n  https://www.chinadaily.com.cn/m/yunnan/puer/2014-10/07/content_16505028.htm\n- Hualong Hotel [相关度 9]\n  # Hualong Hotel ##### Updated: 2014-10-07 ( chinadaily.com.cn ) * printer * mail [...] Featuring a traditional Chinese courtyard style design and located on Minzu Street, Lancang Lahu autonomous county, Hualong Hotel is an ideal choice for both leisure and business travelers, wi\n  https://www.chinadaily.com.cn/m/yunnan/puer/2014-10/07/content_16512799.htm",
+      "raw": {
+        "query": "云南普洱市景谷县 6.6级地震 M6.6 中国地震台网 CENC 2014年10月7日 云南普洱市景谷县 6.6级地震",
+        "follow_up_questions": null,
+        "answer": null,
+        "images": [],
+        "results": [
+          {
+            "url": "http://news.xinhuanet.com/politics/2014-10/08/c_1112739774.htm",
+            "title": "习近平对云南省普洱市景谷县6.6级地震作出重要指示-新华网",
+            "score": 0.745954,
+            "content": "习近平对云南省普洱市景谷县6.6级地震作出重要指示\n\n要求全力以赴抢救受伤群众　妥善做好群众避险和安置工作\n\n李克强就救灾工作作出批示\n\n新华网北京10月8日电 北京时间2014年10月7日21时49分，云南省普洱市景谷县境内（北纬23.4度，东经100.5度）发生6.6级地震。\n\n地震发生后，中共中央总书记、国家主席、中央军委主席习近平高度重视，作出重要指示，强调有关地方和部门要全力以赴抢救受伤群众，要求驻地解放军、武警部队等有关方面迅速投入抗震救灾，妥善做好群众避险和安置工作，加强余震监测预报，密切防范次生灾害发生，把地震灾害造成的损失减少到最低程度，同时统筹做好鲁甸地震灾区重建工作，确保受灾群众安全过冬。\n\n中共中央政治局常委、国务院总理李克强作出批示，要求有关部门和地方迅速核实灾情，全力以赴组织抢险救援和伤员救治，尽快组织抢修受损的基础设施，抓紧调运救灾物资，严密防范次生灾害，千方百计减少人员伤亡，及时发布灾情信息，维护灾区社会秩序，安定人心。",
+            "raw_content": null,
+            "id": "8a1fc6-00",
+            "_relevance_score": 16
+          },
+          {
+            "url": "http://ynswsjkw.yn.gov.cn/html/2014/gongzuodongtai_1008/2455.html",
+            "title": "省卫生计生委迅速开展普洱市景谷6.6级地震医疗救援工作_云南省卫健委",
+            "score": 0.7317657840099056,
+            "content": "首页  >  要闻动态 > 工作动态\n\n省卫生计生委迅速开展普洱市景谷6.6级地震医疗救援工作\n\n来源：厅办       发布时间：2014-10-08 10:56       浏览次数：次  【字体：大 中 小】\n\n10月7日21时49分，云南省普洱市景谷傣族彝族自治县发生6.6级地震后。获知情况后，省卫生计生委立即启动1级应急响应：张笑春主任主持召开委领导、相关处室负责人参加的专题会议，明确了综合协调、医疗救治、卫生防疫等职责和分工，安排省级医院和相关州市做好应急；徐和平副主任率医政处负责人随同省级工作组进入重灾区永平镇。\n\n截至8日7：00，据初步统计，地震造成1人死亡，受伤323人，其中：在医疗机构救治58人（景谷县医院收治23人、永平镇卫生院25人、村卫生室10人）；重伤8人，其余为轻微伤。\n\n省卫生计生委已派出医疗队8支140人赶赴景谷灾区，分别是：省一院1支18人，昆医附一院1支22人，省中医院1支18人，西双版纳1支6人，临沧1支6人，玉溪1支7人，保山1支18人，普洱市1支45人。同时，普洱市卫生局主要领导第一时间率医疗队赶赴灾区，景谷县卫生局组织派出县人民医院40人、县中医院18深入重灾区芒腊村、芒费村和迁毛村。解放军62医院也派出32人的医疗队赶赴灾区。根据救治需要，暂时将省一院、昆医附一院安排在县人民医院，省中医院安排在县中医院，玉溪、临沧、版纳、普洱市医疗队以及解放军62医院安排在永平镇卫生院。\n\n省疾控中心陆林主任率卫生防疫队1支12人于10月8日8：30出发赶赴灾区。其他省级各医疗卫生应急队伍已全部处于待命状态，将根据灾区需要及时派出。\n\n分享到：\n\n分享到微信 ×",
+            "raw_content": null,
+            "id": "04dabb-02",
+            "_relevance_score": 13
+          },
+          {
+            "url": "https://ynswsjkw.yn.gov.cn/html/2014/gongzuodongtai_1009/2461.html",
+            "title": "省卫生计生委迅速开展普洱市景谷县6.6级地震医疗救援工作（三）_云南省卫生健康委员会",
+            "score": 0.7159315907746879,
+            "content": "首页 > 要闻动态 > 工作动态\n\n省卫生计生委迅速开展普洱市景谷县6.6级地震医疗救援工作（三）\n\n来源：厅办       发布时间：2014-10-09 17:05:00       浏览次数： 次  【字体： 大 中 小 】\n\n2014年10月7日，普洱市景谷傣族彝族自治县发生6.6级地震后，在省委、省政府的领导下，省卫生计生委快速反应，迅速启动I级应急响应，立即开展抗震救灾工作。目前，医疗救治和卫生防疫工作有序推进。\n\n一、 启动救灾应急预案，成立组织领导机构\n\n灾情发生后，张笑春主任第一时间亲自调度指挥，全面安排部署医疗卫生应急救援工作，成立两个工作组：一是前方工作组，由徐和平副主任担任组长，负责组织协调现场医疗卫生救援工作；二是省卫计委抗震救灾工作协调组，由张笑春主任担任组长、张宽寿副主任担任副组长，下设医疗救治小组、卫生防疫小组、信息宣传和新闻报道小组、医疗器械及应急药品小组、基层计生服务队伍救灾小组5个工作组，并按职责分工立即行动，全面开展医疗卫生救援工作。\n\n二、 迅速派出省级医疗队，全力以赴救治伤员\n\n卫生计生系统始终把党中央、国务院，省委、省政府关于尽全力抢救伤员的指示要求放在第一位，以保障生命安全和减少伤残率、死亡率为目标，地震发生当天，就派出省级医疗队连夜赶赴灾区，8日上午所有医疗队均到达灾区指定位置开展医疗救援行动。 [...] 截至目前国家卫生计生委派出四川华西医院的4名专家和派出中国疾控中心的4名专家已抵达灾区指导医疗救治及卫生防疫工作。省卫计委共派出8支省级医疗队140人，景谷县卫生局派出县人民医院40人、县中医院18人分别深入重灾区芒腊村、芒费村和迁毛村救治伤员。同时，解放军62医院也派出32人的医疗队赶赴灾区。截至9日11：00，地震造成1人死亡，323人受伤。经及时有效治疗后，伤员整体情况向好发展，部分伤员治愈后陆续出院，10月9日当天住院病人减为14人（其中普洱市第一人民医院转入1名极危重伤员，景谷县医院收治4名重伤员、3名轻伤员，景谷县中医院收治3名轻伤员，永平镇卫生院收治3名轻伤员）。\n\n三、 切实加强卫生防疫，确保大灾之后无大疫\n\n在做好医疗救援工作的同时，我们同步开展卫生防疫工作，确保灾区不发生疫情和公共卫生事件。10月8日，省卫计委迅速派出卫生防疫队伍赶赴灾区，截至目前，第一批共派出2支20人的卫生防疫队伍赶赴灾区开展工作，此外，普洱市疾控中心派出1支10人卫生防疫队伍。省级其他医疗卫生机构应急队伍已全部处于待命状态，将根据现场需要随时前往灾区参与救援。\n\n10月8日上午，李纪恒省长到景谷县医院看望伤员，并在医院主持召开了工作会议。李省长转达了党中央、国务院领导对灾区的关怀和对抗震救灾工作的重要指示。李省长要求在生命救治黄金72小时，展开全面搜寻，做到无一遗漏地筛查病情。医务人员要全力以赴、严阵以待，要把伤员当亲人，各级救治力量要密切配合，做好救治工作，尽可能地减少死亡和伤残。同时，要重视卫生防疫工作，疾控中心和医疗机构配合开展巡诊和健康教育，防止传染病的发生。 [...] 按照纪恒省长和抗震救灾指挥部要求，省卫生计生委前方和后方工作组密切配合，成立医疗救治卫生防疫工作组，明确机构职责任务，协调指导当地及时有序地完成伤情核查报送、伤员救治和卫生防疫等工作。省级医疗专家还在灾区开展了巡诊义诊，为灾区群众送医送药，帮助医院诊疗疑难重症。各级卫生防疫专家对灾区进行了疾病流行风险评估，及时制定出工作方案；开展水质检测，向群众提供健康咨询，发送大量健康宣传材料。徐和平副主任和防疫专家通过当地国家应急广播，向群众广泛传播震后健康防病知识，防疫技术人员在相关区域开展了环境消杀等工作，确保大灾之后无大疫。\n\n下一步，省卫生计生委将继续指导做好医疗救治和卫生防疫工作，完成紧急救援和过渡安置阶段的相关救治防疫任务，同时，根据灾区实际需求，及时调整医疗救治和卫生防疫的重点和技术力量，有效配置资源，努力减少死亡和伤残，防控重大疫情发生，全力以赴做好抗震救灾工作，实现预定目标。\n\n分享到：\n\n分享到微信 ×",
+            "raw_content": null,
+            "id": "ed3783-03",
+            "_relevance_score": 13
+          },
+          {
+            "url": "https://tv.cctv.com/2014/10/08/VIDE1412723521491914.shtml",
+            "title": "[视频]云南普洱 景谷6.6级地震 背景资料：普洱属于地震高发区_CCTV节目官网-CCTV-13_央视网(cctv.com)",
+            "content": "回到顶部\n\n央视网\n\n首页 直播 节目单\n\n频道大全\n\n栏目大全\n* 综合\n* 新闻\n* 财经\n* 综艺\n* 中文国际\n* 体育\n* 电影\n* 国防军事\n* 电视剧\n* 纪录\n* 科教\n* 戏曲\n* 社会与法\n* 少儿\n* 音乐\n* 体育赛事\n* 农业农村\n片库\n\n4K专区 听音 热榜 微视频\n\nCCTV节目官网-CCTV-13   朝闻天下\n\n### [视频]云南普洱 景谷6.6级地震 背景资料：普洱属于地震高发区\n\n来源：央视网2014年10月08日 07:12\n* 往期\n* 片段\n努力加载中，请稍后...\n\n努力加载中，请稍后...\n\n分享到：       手机观看\n\n 点赞   收藏   已收藏   评论   客户端看 安装央视影音客户端，随时随地给你精彩！\n\n相关稿件\n\n﻿\n* 视频简介\n* 栏目介绍\n来源：央视网\n\n更新时间：2014年10月08日 07:12\n\n视频简介：云南普洱景谷6.6级地震，普洱属于地震高发区。\n\n相关推荐 换一组\n\n﻿\n\n﻿\n\n﻿\n\n﻿\n\n﻿\n\n﻿\n\n### 中央电视台网站 | 关于CCTV.COM | 总台总经理室\n\n中国电视网 | 中广协会信息资料委员会 | 中广协会电视文艺工作委员会 | 中央新闻纪录电影制片厂\n\n中央广播电视总台 版权所有  \n 京ICP证060535号  网络文化经营许可证文网文024号  \n 网上传播视听节目许可证号 0102004 新出网证（京）字098号 中国互联网视听节目服务自律公约",
+            "score": 0.5534318793229721,
+            "raw_content": null,
+            "id": "be9098-05",
+            "_relevance_score": 13
+          },
+          {
+            "url": "https://www.thepaper.cn/newsDetail_forward_1270209",
+            "title": "云南景谷6.6级强震为何伤亡较少：房屋结构好、人口密度小_直击现场_澎湃新闻-The Paper",
+            "score": 0.7417405644757689,
+            "content": "澎湃Logo\n\n# 云南景谷6.6级强震为何伤亡较少：房屋结构好、人口密度小\n\n澎湃新闻记者 刘兴旺\n\n直击现场 >\n\n字号\n\n云南景谷6.6级强震为何伤亡较少：房屋结构好、人口密度小\n\n10月8日，重灾区景谷县永平镇芒腊村傣族村民在查看受损房屋。 新华社 图\n\n        10月7日21时49分，云南省普洱市景谷傣族彝族自治县发生6.6级地震，震源深度5千米，震中最大烈度9级(同雅安地震、鲁甸地震相同)，目前造成1人遇难。\n\n        与今年8月3日的鲁甸地震相比， 此次景谷地震的震级比鲁甸地震还大，震源深度也相对较浅，但死亡人数却差别巨大。\n\n        一个震级相对较高、震中最大烈度与鲁甸地震相同的景谷地震，为何造成的人员死亡数量比鲁甸地震还少？10月8日中午，云南省地震局办公室主任毛玉平告诉澎湃新闻（www.thepaper.cn)，10月7日晚发生的景谷6.6级地震人员伤亡较少的主要原因是当地的房屋采用木质结构、人口密度较小等。\n\n死亡人数远低于鲁甸地震\n\n        据云南省民政厅公布的数据，截至10月8日8时30分，地震已造成景谷县、思茅区、镇沅县、临翔区、双江县等5个县区12.46万人受灾，1人死亡，324人受伤，重伤8人，紧急转移安置56880人；倒塌房屋6988间，严重损坏房屋13017间。\n\n        景谷县委书记介绍，景谷全部村组已排查，人员伤亡数字不会出现太大的变化。\n\n        澎湃新闻查询发现，而同样是6.6级地震，去年发生在甘肃省定西市岷县、漳县交界处的地震则造成近百人死亡。\n\n        2013年7月22日7时45分，在甘肃省定西市岷县、漳县交界（北纬34.5度、东经104.2度）发生6.6级地震，震源深度约20公里，此次地震，共造成甘肃省6个市州的95人死亡，1001人受伤，58万多人受灾。 [...] 与雅安7.0级地震相比，景谷6.6级地震的强度要稍微逊色一些，但两者造成的死亡人数却是天壤之别。\n\n        2013年4月20日8时02分，四川省雅安市芦山县（北纬30.3,东经103.0）发生7.0级地震。震源深度13公里。据中国地震局网站消息，截至24日14时30分，地震共计造成196人死亡，失踪21人，11470人受伤。\n\n        这并非孤例。2010年4月14日上午7时49分，青海省玉树藏族自治州玉树县发生两次地震，最高震级7.1级，地震震中位于县城附近。截至2010年5月30日18 时，经青海省民政厅、公安厅和玉树州政府按相关程序规定核准，玉树地震已造成2698 人遇难。\n\n伤亡较少源于民房多为穿斗木质结构\n\n        澎湃新闻了解到，景谷县此次地震震级高，波及范围广，是景谷县有历史记录以来震级最高的地震，大理、德宏、昆明等多地震感明显，但人员伤亡相对较少。\n\n        一个震中最大烈度9级，等同于雅安地震及鲁甸地震烈度、震级相对较高的景谷地震为何造成的人员死亡数量比鲁甸地震还少？\n\n        10月8日中午，云南省地震局办公室主任毛玉平解释称，发生在10月7日晚的景谷6.6级地震人员伤亡较小，主要是因为当地房屋采用木质结构、人口密度较小以及植被覆盖较好。\n\n        毛玉平告诉澎湃新闻，景谷当地的少数民族居民比较多，这些居民的住房基本上都是木质结构，采用的是穿斗梁结构，抗震性能比较强；另外一个原因是，当地生态的森林覆盖率超过70%，所以地震给当地带来的影响较小；此外，当地人口密度比较小（为每平方公里40人左右），所以伤亡相对同等级地震来说比较少。 [...] 据新华社报道，景谷县住房和城乡建设局局长王天寿认为，当地群众近年来十分重视居住安全，抗震设防意识强，大部分按有关标准和要求建盖住房。当地民居大部分为传统的土木穿斗房，本身抗震性能好。据王天寿介绍，近年来当地实施了农村民房地震安居工程，也促进了农村住房抗震建设。管理部门在建房过程中对技术人员管理和施工要求严格，严格按标准建房。“目前全县6万多农户已有近2万户实施了农村民房地震安居工程。”\n\n        中国地震台网中心研究员孙士鈜在接受媒体采访时表示，这次6.6级地震需要关注的主要是两点，第一点就是震源很浅，只有5公里。震源浅对地表的破坏就会相对的成倍增加。第二点，这次地震离景谷县城很近，大约在20公里左右。所以震源浅，离县城近，这对于伤亡是有一定的危害性。但是这个地区，农村房屋都属于传统的木架土坯房，框架是木头做的，抗震性能比较好，所以房子一旦倒塌，由于墙是土坯的，所以倒塌后对人的伤害不是很严重。\n\n        孙士鈜称，这次6.6级地震由于震级比较大，震源比较浅，所以震中烈度可能会达到9度，但是震源浅，震中面积相对不会很大。也就是在100(平方)公里左右。估计死亡人数会明显低于8月3号鲁甸6.5级地震，也就是不可能超出100人这么一个尺度。\n\n澎湃新闻报料：021-962866\n\n澎湃新闻，未经授权不得转载\n\n+1\n\n收藏\n\n我要举报\n\n#云南地震#云南#地震#普洱\n\n澎湃热榜\n\n澎湃早晚报\n\n澎湃财讯\n\n填字游戏\n\n要闻精选\n\n查看更多\n\n扫码下载澎湃新闻客户端\n\n#### 扫码下载澎湃新闻客户端\n\nAndroid版\n\niPhone版\n\niPad版\n\n关于澎湃\n\n加入澎湃\n\n联系我们\n\n广告合作\n\n澎湃矩阵\n* 澎湃新闻微博\n* 澎湃新闻公众号\n澎湃新闻微信公众号\n* 澎湃新闻抖音号\n* 派生万物开放平台\n* IP SHANGHAI\n* SIXTH TONE",
+            "raw_content": null,
+            "id": "644e5d-01",
+            "_relevance_score": 12
+          },
+          {
+            "url": "https://www.ndrc.gov.cn/fzggw/jgsj/yxj/sjdt/201410/t20141008_987631.html",
+            "title": "【国家发展改革委迅速开展云南景谷地震抗震救灾工作】-国家发展和改革委员会",
+            "score": 0.7077526906698087,
+            "content": "10月7日云南省普洱市景谷傣族彝族自治县发生6.6级地震。徐绍史主任第一时间做出部署，指示加强应急值守和调度，同时传达了李克强总理的重要批示，要求认真落实。连维良副主任就落实国务院领导和绍史主任的重要指示精神做出具体安排，要求经济运行调节局加强与相关方面沟通，迅速做好各项协调保障工作。\n\n经济运行调节局于昨夜启动应急响应，建立24小时值班制度，迅速与中国地震局、云南省取得联系，跟踪了解地震灾情和应急物资需求情况；协调煤电油气运保障工作部际协调机制有关单位，全力做好灾区煤电油气运供应保障工作；并及时与民政、财政、国土、住建、交通等23个部门和单位，启动了基础设施保障和生产恢复工作联络机制。\n\n经各方共同努力，截至8日12时，震区国省干线和县乡公路通行正常，个别村道仍在抢通中；普洱机场运营正常。云南电网220千伏及以上线路运行正常，因灾停运的9条10千伏线路已恢复8条，景谷县城供电正常。震区未出现乡镇级通信全阻的情况，目前通信总体平稳。震区加油站、油库运行基本正常，当地及周边成品油库存较为充足，能够满足救灾用油需要。",
+            "raw_content": null,
+            "id": "e801a8-04",
+            "_relevance_score": 9
+          },
+          {
+            "url": "https://www.chinadaily.com.cn/m/yunnan/puer/2014-10/07/content_16505028.htm",
+            "title": "Sheng An Di Hotel",
+            "content": "# Sheng An Di Hotel\n##### Updated: 2014-10-07 ( chinadaily.com.cn )\n* printer\n* mail [...] \nSheng An Di Hotel is located on Chayuan Road, Pu’er city and has convenient access to public transportation. Financed by Mojiang Mining Co, Sheng An Di Hotel is a four-star Hotel managed by Yunnan Jinlun Holiday Management Group.\n\nSheng An Di is the largest four-star hotel in Pu’er, and boasts the best facilities in the city, adhering to the principle of “serving guests as if they are family members”. The hotel has 245 luxury guest rooms including 3luxury villas, 10 luxury private rooms, a lobby bar, a western-style restaurant, café and 3 meeting rooms equipped with multi-media facilities that can host meetings and parties for up to 200 guests.\n\nLidu Club, the city’s most famous club, is associated with the hotel. [...] read more\n\nVideos:\n\n Pu'er, located in the border area of southwestern China, is an oasis on the Tropic of Cancer. Biological and cultural diversity are the most vivid characteristics of the region.\n\nGodsent Pu'er, Tea Source of the World read more\n\nPhotos:\n\nPictures of Pu'er read more\n\nCopyright ©2014 City of Pu'er, Yunnan Province, China. All rights Reserveed.\n\nContact: Tel: 86-0879-2189875 Email:puernews@126.com\n\nLinks: Pu'er Government, China Daily",
+            "score": 0.125893447761858,
+            "raw_content": null,
+            "id": "53354b-10",
+            "_relevance_score": 9
+          },
+          {
+            "url": "https://www.chinadaily.com.cn/m/yunnan/puer/2014-10/07/content_16512799.htm",
+            "title": "Hualong Hotel",
+            "content": "# Hualong Hotel\n##### Updated: 2014-10-07 ( chinadaily.com.cn )\n* printer\n* mail [...] \nFeaturing a traditional Chinese courtyard style design and located on Minzu Street, Lancang Lahu autonomous county, Hualong Hotel is an ideal choice for both leisure and business travelers, with easy access to public transport. It has 57 elegant guest rooms: 52 standard rooms, three luxury suites, two single rooms, and also boasts a 150-seat restaurant, a health center, 12 KTV rooms and a conference room that can seat up to 60 people and a parking lot with 40 spaces.\n\nAddress: Minzu Street, Lancang Lahu autonomous county, Pu’er city, Yunnan province.\n\nPostcode: 0879-665600\n\nTel: 0879-7223699\n\nManager: Chen Jiusen\n\nEvents:  Ancient tea gardens apply for cultural heritage\n\n Local people have been treating tea as a natural treasure and taking efforts to promote tea culture. [...] \n* CCTV media visits Pu'er\n* A holy mountain for tea growers\n* Pu'er to host International Tea Convention\nread more\n\nVideos:\n\n Pu'er, located in the border area of southwestern China, is an oasis on the Tropic of Cancer. Biological and cultural diversity are the most vivid characteristics of the region.\n\nGodsent Pu'er, Tea Source of the World read more\n\nPhotos:\n\nPictures of Pu'er read more\n\nCopyright ©2014 City of Pu'er, Yunnan Province, China. All rights Reserveed.\n\nContact: Tel: 86-0879-2189875 Email:puernews@126.com\n\nLinks: Pu'er Government, China Daily",
+            "score": 0.12081723231218539,
+            "raw_content": null,
+            "id": "bcae5f-11",
+            "_relevance_score": 9
+          }
+        ],
+        "response_time": 1.76,
+        "request_id": "3acee17d-5b23-4c30-8291-0e48a7f7f4e5"
+      },
+      "query_used": "云南普洱市景谷县 6.6级地震 M6.6 中国地震台网 CENC 2014年10月7日 云南普洱市景谷县 6.6级地震",
+      "topic": "general",
+      "relevance_note": "（已按事件相关度过滤：16 → 8 条）",
+      "filtered_count": 8,
+      "raw_count": 16,
+      "china_domestic": true
+    },
+    "pager": {
+      "ok": true,
+      "domestic_china": true,
+      "has_pager": false,
+      "has_cenc_baseline": true,
+      "source": "cenc_domestic",
+      "text": "中国地震台网（CENC）正式测定摘要\n- 发震时间（北京时间）：2014-10-07 21:49（北京时间）\n- 震中位置：云南普洱市景谷县（23.37°N, 100.46°E）\n- 震级：M6.6，震源深度 10.0 km\n- 信息类型：正式测定通稿\n- 应急响应：应急响应\n\n权威通稿摘录（新华社 / 中国地震局 / 应急管理部等）\n1. 习近平对云南省普洱市景谷县6.6级地震作出重要指示-新华网：习近平对云南省普洱市景谷县6.6级地震作出重要指示 要求全力以赴抢救受伤群众 妥善做好群众避险和安置工作 李克强就救灾工作作出批示 新华网北京10月8日电 北京时间2014年10月7日21时49分，云南省普洱市景谷县境内（北纬23.4度，东经100.5度）发生6.6级地震。 地震发生后，中共中央总书记、国家主席、中央军委主席习近平高度重视，作出重要指示，强调有关地方和部门要全力以赴抢救受伤群众，要求驻地解放军、武警部队等有关方面（http://news.xinhuanet.com/politics/2014-10/08/c_1112739774.htm）\n2. 省卫生计生委迅速开展普洱市景谷6.6级地震医疗救援工作_云南省卫健委：首页 > 要闻动态 > 工作动态 省卫生计生委迅速开展普洱市景谷6.6级地震医疗救援工作 来源：厅办 发布时间：2014-10-08 10:56 浏览次数：次 【字体：大 中 小】 10月7日21时49分，云南省普洱市景谷傣族彝族自治县发生6.6级地震后。获知情况后，省卫生计生委立即启动1级应急响应：张笑春主任主持召开委领导、相关处室负责人参加的专题会议，明确了综合协调、医疗救治、卫生防疫等职责和分工（http://ynswsjkw.yn.gov.cn/html/2014/gongzuodongtai_1008/2455.html）\n3. 省卫生计生委迅速开展普洱市景谷县6.6级地震医疗救援工作（三）_云南省卫生健康委员会：首页 > 要闻动态 > 工作动态 省卫生计生委迅速开展普洱市景谷县6.6级地震医疗救援工作（三） 来源：厅办 发布时间：2014-10-09 17:05:00 浏览次数： 次 【字体： 大 中 小 】 2014年10月7日，普洱市景谷傣族彝族自治县发生6.6级地震后，在省委、省政府的领导下，省卫生计生委快速反应，迅速启动I级应急响应，立即开展抗震救灾工作。目前，医疗救治和卫生防疫工作有序推进。 一、 启（https://ynswsjkw.yn.gov.cn/html/2014/gongzuodongtai_1009/2461.html）\n4. 【国家发展改革委迅速开展云南景谷地震抗震救灾工作】-国家发展和改革委员会：10月7日云南省普洱市景谷傣族彝族自治县发生6.6级地震。徐绍史主任第一时间做出部署，指示加强应急值守和调度，同时传达了李克强总理的重要批示，要求认真落实。连维良副主任就落实国务院领导和绍史主任的重要指示精神做出具体安排，要求经济运行调节局加强与相关方面沟通，迅速做好各项协调保障工作。 经济运行调节局于昨夜启动应急响应，建立24小时值班制度，迅速与中国地震局、云南省取得联系，跟踪了解地震灾情和应急物资需求情况；协调煤电油气运保障工作部（https://www.ndrc.gov.cn/fzggw/jgsj/yxj/sjdt/201410/t20141008_987631.html）",
+      "pager": {},
+      "event": {
+        "location": "云南普洱市景谷县",
+        "magnitude": 6.6,
+        "lat": 23.37,
+        "lon": 100.46,
+        "depth_km": 10.0,
+        "event_time": "2014-10-07 21:49（北京时间）",
+        "response_levels": [
+          "应急响应"
+        ]
+      },
+      "official_excerpt_count": 4
+    },
+    "tri": {
+      "ok": false,
+      "disabled": true,
+      "ablation": "tri_checker",
+      "text": "消融条件：未执行三方对齐与置信度评估。",
+      "error": "ablation_disabled"
+    }
+  }
+}

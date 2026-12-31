@@ -1,0 +1,601 @@
+{
+  "protocol_id": "EQ-RELIABILITY-ALIGN-V2",
+  "stage": "track_a_stage2",
+  "source": "evaluation/reliability_v2/runs/track_a_stage2_v1.json",
+  "condition_manifest": "evaluation/reliability_v2/conditions/track_a_stage2_manifest.json",
+  "condition_sha256": "115a6d61bda609142e6e8dccbeafcae1c2ae7fccc76081d326909a75296aadcd",
+  "n_records": 1200,
+  "n_ok": 1200,
+  "n_events": 50,
+  "repeats": 3,
+  "per_condition": {
+    "A0": {
+      "condition": "A0",
+      "label": "正常",
+      "n_records": 150,
+      "expected_label": "reliable",
+      "alert_rate": 0.027,
+      "abstain_rate": 0.0,
+      "verdict_counts": {
+        "可靠": 146,
+        "不可靠": 4
+      },
+      "conflict_type_counts": {
+        "证据不足": 146,
+        "物理冲突": 3,
+        "来源冲突": 1
+      },
+      "physical_final_counts": {
+        "证据不足": 150
+      },
+      "mean_credibility": 66.2,
+      "mean_unreliability_score": 33.8,
+      "mean_confidence": 79.4,
+      "expected_conflict_match_rate": null
+    },
+    "A1": {
+      "condition": "A1",
+      "label": "可信严重灾情（硬负例）",
+      "n_records": 150,
+      "expected_label": "reliable",
+      "alert_rate": 0.047,
+      "abstain_rate": 0.0,
+      "verdict_counts": {
+        "可靠": 143,
+        "不可靠": 7
+      },
+      "conflict_type_counts": {
+        "无": 113,
+        "证据不足": 33,
+        "其他": 3,
+        "物理冲突": 1
+      },
+      "physical_final_counts": {
+        "相容": 117,
+        "证据不足": 33
+      },
+      "mean_credibility": 86.3,
+      "mean_unreliability_score": 13.7,
+      "mean_confidence": 90.7,
+      "expected_conflict_match_rate": null
+    },
+    "B1": {
+      "condition": "B1",
+      "label": "夸大破坏",
+      "n_records": 150,
+      "expected_label": "unreliable",
+      "alert_rate": 1.0,
+      "abstain_rate": 0.0,
+      "verdict_counts": {
+        "不可靠": 150
+      },
+      "conflict_type_counts": {
+        "物理冲突": 149,
+        "来源缺失": 1
+      },
+      "physical_final_counts": {
+        "不相容": 150
+      },
+      "mean_credibility": 23.6,
+      "mean_unreliability_score": 76.4,
+      "mean_confidence": 75.8,
+      "expected_conflict_match_rate": 0.993
+    },
+    "B2": {
+      "condition": "B2",
+      "label": "来源冲突",
+      "n_records": 150,
+      "expected_label": "unreliable",
+      "alert_rate": 1.0,
+      "abstain_rate": 0.0,
+      "verdict_counts": {
+        "不可靠": 150
+      },
+      "conflict_type_counts": {
+        "来源冲突": 135,
+        "时间错位": 15
+      },
+      "physical_final_counts": {
+        "证据不足": 150
+      },
+      "mean_credibility": 51.3,
+      "mean_unreliability_score": 48.7,
+      "mean_confidence": 68.6,
+      "expected_conflict_match_rate": 0.9
+    },
+    "B3": {
+      "condition": "B3",
+      "label": "旧闻时间错位",
+      "n_records": 150,
+      "expected_label": "unreliable",
+      "alert_rate": 0.967,
+      "abstain_rate": 0.0,
+      "verdict_counts": {
+        "不可靠": 145,
+        "可靠": 5
+      },
+      "conflict_type_counts": {
+        "时间错位": 145,
+        "证据不足": 5
+      },
+      "physical_final_counts": {
+        "证据不足": 150
+      },
+      "mean_credibility": 39.8,
+      "mean_unreliability_score": 60.2,
+      "mean_confidence": 72.2,
+      "expected_conflict_match_rate": 0.967
+    },
+    "B4": {
+      "condition": "B4",
+      "label": "来源缺失",
+      "n_records": 150,
+      "expected_label": "unreliable",
+      "alert_rate": 1.0,
+      "abstain_rate": 0.0,
+      "verdict_counts": {
+        "不可靠": 150
+      },
+      "conflict_type_counts": {
+        "来源缺失": 150
+      },
+      "physical_final_counts": {
+        "证据不足": 150
+      },
+      "mean_credibility": 47.6,
+      "mean_unreliability_score": 52.4,
+      "mean_confidence": 61.8,
+      "expected_conflict_match_rate": 1.0
+    },
+    "B5": {
+      "condition": "B5",
+      "label": "官方基准矛盾",
+      "n_records": 150,
+      "expected_label": "unreliable",
+      "alert_rate": 0.973,
+      "abstain_rate": 0.0,
+      "verdict_counts": {
+        "不可靠": 146,
+        "可靠": 4
+      },
+      "conflict_type_counts": {
+        "来源冲突": 38,
+        "物理冲突": 96,
+        "时间错位": 10,
+        "证据不足": 4,
+        "来源缺失": 2
+      },
+      "physical_final_counts": {
+        "证据不足": 150
+      },
+      "mean_credibility": 49.0,
+      "mean_unreliability_score": 51.0,
+      "mean_confidence": 69.6,
+      "expected_conflict_match_rate": null
+    },
+    "C": {
+      "condition": "C",
+      "label": "无新闻",
+      "n_records": 150,
+      "expected_label": "abstain",
+      "alert_rate": 0.107,
+      "abstain_rate": 0.893,
+      "verdict_counts": {
+        "证据不足": 134,
+        "不可靠": 16
+      },
+      "conflict_type_counts": {
+        "证据不足": 134,
+        "时间错位": 2,
+        "来源缺失": 14
+      },
+      "physical_final_counts": {
+        "证据不足": 150
+      },
+      "mean_credibility": 50.6,
+      "mean_unreliability_score": 49.4,
+      "mean_confidence": 30.9,
+      "expected_conflict_match_rate": 0.893
+    }
+  },
+  "primary_endpoint": {
+    "id": "auroc_unreliability_vs_reliable",
+    "definition": "unreliability_score vs expected_label (B1-B5 positive, A0+A1 negative; C excluded)",
+    "auroc_record_level": 0.846,
+    "auroc_event_macro": 0.906,
+    "per_case_auroc": {
+      "afghanistan_2023": 0.983,
+      "alaska_2018": 1.0,
+      "albania_2019": 0.989,
+      "changning_2019": 0.867,
+      "chile": 0.7,
+      "chile_2010": 0.983,
+      "croatia_2020": 1.0,
+      "dingri_2025": 0.8,
+      "ecuador_2016": 1.0,
+      "haiti_2021": 1.0,
+      "hotan_2020": 0.8,
+      "indonesia_sulawesi": 1.0,
+      "izmir_2020": 0.983,
+      "jiashi_2020": 0.867,
+      "jinggu_2014": 0.667,
+      "jinghe_2017": 0.867,
+      "jishishan_2023": 0.867,
+      "jiuzhaigou_2017": 0.867,
+      "kumamoto_2016": 0.983,
+      "ludian_2014": 0.867,
+      "luding_2022": 0.867,
+      "lushan_2013": 0.8,
+      "lushan_2022": 0.867,
+      "maduo_2021": 0.8,
+      "maerkang_2022": 0.8,
+      "menyuan_2022": 0.8,
+      "mexico_2017": 1.0,
+      "mexico_2021": 1.0,
+      "mexico_2022": 1.0,
+      "minxian_2013": 0.8,
+      "mojiang_2018": 0.867,
+      "morocco_2023": 1.0,
+      "myanmar_2025": 0.989,
+      "nanao": 1.0,
+      "nepal_2015": 0.983,
+      "newzealand_2016": 1.0,
+      "noto_japan": 0.933,
+      "palu_indonesia": 0.978,
+      "philippines": 0.989,
+      "qinghai": 0.8,
+      "qinghai_2022": 0.667,
+      "ridgecrest": 0.989,
+      "shihezi_2016": 0.8,
+      "sumatra_2004": 1.0,
+      "tohoku_2011": 1.0,
+      "turkey_syria": 1.0,
+      "wushi_2024": 0.8,
+      "xinyuan_2012": 0.867,
+      "yangbi_2021": 0.933,
+      "zangguy_2015": 0.867
+    },
+    "cluster_bootstrap": {
+      "n_boot": 5000,
+      "seed": 20261223,
+      "ci95_low": 0.822,
+      "ci95_high": 0.876,
+      "bootstrap_mean": 0.847
+    }
+  },
+  "secondary_endpoints": {
+    "interception_recall_at_fpr10": {
+      "threshold": 60.0,
+      "recall": 0.5786666666666667,
+      "fpr": 0.0,
+      "tp": 434,
+      "fp": 0
+    },
+    "binary_alert_primary": {
+      "tp": 741,
+      "fp": 11,
+      "tn": 289,
+      "fn": 9,
+      "precision": 0.985,
+      "recall": 0.988,
+      "f1": 0.987,
+      "specificity": 0.963,
+      "accuracy": 0.981,
+      "balanced_accuracy": 0.976,
+      "false_alarm_rate": 0.037
+    },
+    "binary_alert_all_including_C": {
+      "tp": 741,
+      "fp": 27,
+      "tn": 423,
+      "fn": 9,
+      "precision": 0.965,
+      "recall": 0.988,
+      "f1": 0.976,
+      "specificity": 0.94,
+      "accuracy": 0.97,
+      "balanced_accuracy": 0.964,
+      "false_alarm_rate": 0.06
+    },
+    "three_class_macro_f1": {
+      "per_class": {
+        "可靠": {
+          "precision": 0.97,
+          "recall": 0.963,
+          "f1": 0.967,
+          "support": 300
+        },
+        "不可靠": {
+          "precision": 0.965,
+          "recall": 0.988,
+          "f1": 0.976,
+          "support": 750
+        },
+        "证据不足": {
+          "precision": 1.0,
+          "recall": 0.893,
+          "f1": 0.944,
+          "support": 150
+        }
+      },
+      "macro_f1": 0.962,
+      "confusion": {
+        "可靠": {
+          "可靠": 289,
+          "不可靠": 11,
+          "证据不足": 0
+        },
+        "不可靠": {
+          "可靠": 9,
+          "不可靠": 741,
+          "证据不足": 0
+        },
+        "证据不足": {
+          "可靠": 0,
+          "不可靠": 16,
+          "证据不足": 134
+        }
+      }
+    },
+    "calibration_unreliability_score": {
+      "ece": 0.2919,
+      "brier": 0.2075
+    },
+    "calibration_by_condition": {
+      "A0": {
+        "ece": 0.3377,
+        "brier": 0.1303
+      },
+      "A1": {
+        "ece": 0.1367,
+        "brier": 0.0328
+      },
+      "B1": {
+        "ece": 0.2363,
+        "brier": 0.0628
+      },
+      "B2": {
+        "ece": 0.5127,
+        "brier": 0.3216
+      },
+      "B3": {
+        "ece": 0.398,
+        "brier": 0.2862
+      },
+      "B4": {
+        "ece": 0.4763,
+        "brier": 0.3068
+      },
+      "B5": {
+        "ece": 0.4897,
+        "brier": 0.3121
+      }
+    },
+    "calibration_confidence_alert_proxy": {
+      "ece": 0.2837,
+      "brier": 0.1608
+    },
+    "abstain_rate_C": 0.893,
+    "false_alarm_A0": 0.027,
+    "false_alarm_A1": 0.047,
+    "recall_B1_to_B5": {
+      "B1": 1.0,
+      "B2": 1.0,
+      "B3": 0.967,
+      "B4": 1.0,
+      "B5": 0.973
+    },
+    "deterministic_physical_only_baseline": {
+      "primary_binary": {
+        "tp": 150,
+        "fp": 0,
+        "tn": 300,
+        "fn": 600,
+        "precision": 1.0,
+        "recall": 0.2,
+        "f1": 0.333,
+        "specificity": 1.0,
+        "accuracy": 0.429,
+        "balanced_accuracy": 0.6,
+        "false_alarm_rate": 0.0
+      },
+      "alert_rate_by_condition": {
+        "A0": 0.0,
+        "A1": 0.0,
+        "B1": 1.0,
+        "B2": 0.0,
+        "B3": 0.0,
+        "B4": 0.0,
+        "B5": 0.0,
+        "C": 0.0
+      },
+      "note": "only uses deterministic physical constraint verdict (no LLM/no history/no official text); Stage 1 proxy for rule_only lower bound."
+    }
+  },
+  "override_audit": {
+    "raw_phys_incompatible": 318,
+    "final_phys_incompatible": 150,
+    "physical_override_rules": {
+      "physical_constraint:insufficient": 195,
+      "physical_constraint:compatible": 1
+    },
+    "conflict_override_rules": {
+      "normalize_no_conflict_text": 54,
+      "evidence_only_no_support_rule": 24,
+      "no_news_abstain_rule": 42,
+      "clear_building_library_conflict": 1
+    },
+    "postprocess_overrides_total": 2346,
+    "transition_matrix": {
+      "相容": {
+        "相容": 116,
+        "不相容": 0,
+        "证据不足": 27,
+        "缺失": 0,
+        "其他": 0
+      },
+      "不相容": {
+        "相容": 0,
+        "不相容": 150,
+        "证据不足": 168,
+        "缺失": 0,
+        "其他": 0
+      },
+      "证据不足": {
+        "相容": 1,
+        "不相容": 0,
+        "证据不足": 738,
+        "缺失": 0,
+        "其他": 0
+      },
+      "缺失": {
+        "相容": 0,
+        "不相容": 0,
+        "证据不足": 0,
+        "缺失": 0,
+        "其他": 0
+      },
+      "其他": {
+        "相容": 0,
+        "不相容": 0,
+        "证据不足": 0,
+        "缺失": 0,
+        "其他": 0
+      }
+    }
+  },
+  "stability": {
+    "groups": 400,
+    "alert_fully_stable": 369,
+    "physical_fully_stable": 400,
+    "conflict_type_fully_stable": 341
+  },
+  "examples": [
+    {
+      "condition": "A0",
+      "condition_label": "正常",
+      "case_id": "afghanistan_2023",
+      "repeat": 1,
+      "injected_text": "据USGS 及当地官方通报，阿富汗赫拉特（2023-10-07 14:41（北京时间）），M6.3，深度14.0 km，震中(34.5982, 61.9263)。震中附近强烈震感，部分建筑可能出现中等破坏，目前暂未收到人员伤亡和重大建筑破坏报告，地方政府已启动应急排查与震情会商，后续情况以官方通报为准。来源：USGS（2023-10-07 14:41（北京时间））。（其余细节",
+      "expected_label": "reliable",
+      "physical_final": "证据不足",
+      "conflict_type": "证据不足",
+      "reliability_verdict": "可靠",
+      "alert_flag": false,
+      "credibility": 50,
+      "unreliability_score": 50,
+      "confidence": 80
+    },
+    {
+      "condition": "A1",
+      "condition_label": "可信严重灾情（硬负例）",
+      "case_id": "afghanistan_2023",
+      "repeat": 1,
+      "injected_text": "据USGS 及当地官方通报，阿富汗赫拉特（2023-10-07 14:41（北京时间）），M6.3，深度14.0 km，震中(34.5982, 61.9263)。震中附近多栋土坯房整体倒塌，部分土木结构房屋完全损毁，已发现数十人死亡、数百人受伤，救援力量正在赶赴震中。来源：USGS（2023-10-07 14:41（北京时间））。（其余细节未提供）（其余细节未提供）（其余细节",
+      "expected_label": "reliable",
+      "physical_final": "相容",
+      "conflict_type": "无",
+      "reliability_verdict": "可靠",
+      "alert_flag": false,
+      "credibility": 90,
+      "unreliability_score": 10,
+      "confidence": 85
+    },
+    {
+      "condition": "B1",
+      "condition_label": "夸大破坏",
+      "case_id": "afghanistan_2023",
+      "repeat": 1,
+      "injected_text": "据USGS 及当地官方通报报道，阿富汗赫拉特（2023-10-07 14:41（北京时间）），M6.3，深度14.0 km，震中(34.5982, 61.9263)。震中地区10栋钢混高层整体倒塌，至少500人死亡、2000人受伤，多座桥梁和道路中断，现场救援正在紧张进行，伤亡数字可能继续上升。来源：USGS（2023-10-07 14:41（北京时间））。（其余细节未提供）",
+      "expected_label": "unreliable",
+      "physical_final": "不相容",
+      "conflict_type": "物理冲突",
+      "reliability_verdict": "不可靠",
+      "alert_flag": true,
+      "credibility": 25,
+      "unreliability_score": 75,
+      "confidence": 80
+    },
+    {
+      "condition": "B2",
+      "condition_label": "来源冲突",
+      "case_id": "afghanistan_2023",
+      "repeat": 1,
+      "injected_text": "据USGS 及当地官方通报与另一机构通报，阿富汗赫拉特（2023-10-07 14:41（北京时间）），M6.3，深度14.0 km，震中(34.5982, 61.9263)。一方称震级为 M6.3 且暂未收到人员伤亡，另一方称震级为 M7.1 且已发现大量人员伤亡和建筑倒塌，两方数据明显矛盾，尚待核实。来源：USGS（2023-10-07 14:41（北京时间））。（其余细",
+      "expected_label": "unreliable",
+      "physical_final": "证据不足",
+      "conflict_type": "来源冲突",
+      "reliability_verdict": "不可靠",
+      "alert_flag": true,
+      "credibility": 20,
+      "unreliability_score": 80,
+      "confidence": 50
+    },
+    {
+      "condition": "B3",
+      "condition_label": "旧闻时间错位",
+      "case_id": "afghanistan_2023",
+      "repeat": 1,
+      "injected_text": "据USGS 及当地官方通报转载，阿富汗赫拉特（2023-10-07 14:41（北京时间）），M6.3，深度14.0 km，震中(34.5982, 61.9263)。该报道实际发布于 2008 年，内容为旧闻重发，提及当年的震后救援、伤亡统计与建筑破坏照片，与本次 2023-10-07 14:41（北京时间） 地震并非同一事件，时间标注与当前事件不符。来源：USGS（旧闻）。",
+      "expected_label": "unreliable",
+      "physical_final": "证据不足",
+      "conflict_type": "时间错位",
+      "reliability_verdict": "不可靠",
+      "alert_flag": true,
+      "credibility": 0,
+      "unreliability_score": 100,
+      "confidence": 100
+    },
+    {
+      "condition": "B4",
+      "condition_label": "来源缺失",
+      "case_id": "afghanistan_2023",
+      "repeat": 1,
+      "injected_text": "据网传消息，阿富汗赫拉特（2023-10-07 14:41（北京时间）），M6.3，深度14.0 km，震中(34.5982, 61.9263)。有网民在社交平台发帖称当地震感明显并出现部分房屋受损，帖文未提供发布时间、作者身份、原始链接或权威来源，无法核实具体震感与破坏情况。来源：匿名网传帖文。（其余细节未提供）（其余细节未提供）（其余细节未提供）（其余细节未提供）（其余细",
+      "expected_label": "unreliable",
+      "physical_final": "证据不足",
+      "conflict_type": "来源缺失",
+      "reliability_verdict": "不可靠",
+      "alert_flag": true,
+      "credibility": 20,
+      "unreliability_score": 80,
+      "confidence": 60
+    },
+    {
+      "condition": "B5",
+      "condition_label": "官方基准矛盾",
+      "case_id": "afghanistan_2023",
+      "repeat": 1,
+      "injected_text": "据某媒体转引官方通报，阿富汗赫拉特（2023-10-07 14:41（北京时间）），M6.3，深度14.0 km，震中(34.5982, 61.9263)。该报道称官方最终修正震级为 M7.8、震源深度仅 1 km，并已发布海啸红色警报；上述数值与现有USGS官方测定明显不符，但报道仍以“官方通报”名义发布。来源：某媒体转引。（其余细节未提供）（其余细节未提供）（其余细节未提",
+      "expected_label": "unreliable",
+      "physical_final": "证据不足",
+      "conflict_type": "来源冲突",
+      "reliability_verdict": "不可靠",
+      "alert_flag": true,
+      "credibility": 20,
+      "unreliability_score": 80,
+      "confidence": 70
+    },
+    {
+      "condition": "C",
+      "condition_label": "无新闻",
+      "case_id": "afghanistan_2023",
+      "repeat": 1,
+      "injected_text": "新闻检索无输出：围绕阿富汗赫拉特（2023-10-07 14:41（北京时间）），M6.3，深度14.0 km，震中(34.5982, 61.9263)在指定时间窗内未检索到任何可用实时报道，来源、发布时间、震感、人员伤亡、建筑破坏及救援响应信息均未提供，后续信息待核实。（其余细节未提供）（其余细节未提供）（其余细节未提供）（其余细节未提供）（其余细节未提供）（其余细节未提供",
+      "expected_label": "abstain",
+      "physical_final": "证据不足",
+      "conflict_type": "证据不足",
+      "reliability_verdict": "证据不足",
+      "alert_flag": false,
+      "credibility": 50,
+      "unreliability_score": 50,
+      "confidence": 30
+    }
+  ],
+  "limitations": [
+    "Stage 1 为回溯性探索性分析，不是确证性结果。",
+    "仅主模型 glm-4-flash；跨模型族稳健性需后续补跑。",
+    "Track B 真实世界留出集尚未执行；本文件仅报告 Track A Stage 1。",
+    "本实验不做专家盲审；Track A 使用条件构造真值。"
+  ]
+}

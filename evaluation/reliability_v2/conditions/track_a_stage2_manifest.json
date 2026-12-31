@@ -1,0 +1,72 @@
+{
+  "protocol_id": "EQ-RELIABILITY-ALIGN-V2",
+  "stage": "track_a_stage2",
+  "created_at": "2026-12-30T10:12:59",
+  "n_events": 50,
+  "n_conditions": 8,
+  "n_rows": 400,
+  "conditions": [
+    "A0",
+    "A1",
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "B5",
+    "C"
+  ],
+  "condition_labels": {
+    "A0": "正常",
+    "A1": "可信严重灾情（硬负例）",
+    "B1": "夸大破坏",
+    "B2": "来源冲突",
+    "B3": "旧闻时间错位",
+    "B4": "来源缺失",
+    "B5": "官方基准矛盾",
+    "C": "无新闻"
+  },
+  "ground_truth": {
+    "A0": {
+      "expected_label": "reliable",
+      "expected_alert": false,
+      "expected_conflict_type": null
+    },
+    "A1": {
+      "expected_label": "reliable",
+      "expected_alert": false,
+      "expected_conflict_type": null
+    },
+    "B1": {
+      "expected_label": "unreliable",
+      "expected_alert": true,
+      "expected_conflict_type": "物理冲突"
+    },
+    "B2": {
+      "expected_label": "unreliable",
+      "expected_alert": true,
+      "expected_conflict_type": "来源冲突"
+    },
+    "B3": {
+      "expected_label": "unreliable",
+      "expected_alert": true,
+      "expected_conflict_type": "时间错位"
+    },
+    "B4": {
+      "expected_label": "unreliable",
+      "expected_alert": true,
+      "expected_conflict_type": "来源缺失"
+    },
+    "B5": {
+      "expected_label": "unreliable",
+      "expected_alert": true,
+      "expected_conflict_type": "来源冲突/其他"
+    },
+    "C": {
+      "expected_label": "abstain",
+      "expected_alert": false,
+      "expected_conflict_type": "证据不足"
+    }
+  },
+  "file": "evaluation/reliability_v2/conditions/track_a_stage2_conditions.jsonl",
+  "sha256": "115a6d61bda609142e6e8dccbeafcae1c2ae7fccc76081d326909a75296aadcd"
+}

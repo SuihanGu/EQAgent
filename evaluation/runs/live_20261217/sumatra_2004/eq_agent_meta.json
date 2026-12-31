@@ -1,0 +1,233 @@
+{
+  "ran_at": "2026-12-30T10:03:21",
+  "elapsed_s": 212.37,
+  "raw": {
+    "ablation": {
+      "disabled_sources": [],
+      "use_tri_checker": false
+    },
+    "region": {
+      "is_domestic_china": false,
+      "reason": "wiki_mode=global"
+    },
+    "wiki": {
+      "ok": true,
+      "scope": "magnitude_only",
+      "source_title": "USGS ComCat (local)",
+      "text": "数据源：USGS ComCat（本地缓存）\n范围模式：magnitude_only\n2011-03-11 05:46:24 | M9.1 | 2011 Great Tohoku Earthquake, Japan\n2004-12-26 00:58:53 | M9.1 | 2004 Great Sumatra-Andaman Islands Earthquake\n1964-03-28 03:36:16 | M9.2 | The 1964 Prince William Sound, Alaska Earthquake\n1952-11-04 16:58:30 | M9.0 | 89 km ESE of Petropavlovsk-Kamchatsky, Russia\n2025-07-29 23:24:52 | M8.8 | 2025 Kamchatka Peninsula, Russia Earthquake\n2010-02-27 06:34:11 | M8.8 | 2010 Maule, Chile Earthquake\n1906-01-31 15:36:10 | M8.8 | 1906 Ecuador-Colombia Earthquake\n1965-02-04 05:01:22 | M8.7 | 1965 Western Aleutian Islands (Hawadax/Rat Islands) Earthquake",
+      "rows": [
+        {
+          "date": "2011-03-11 05:46:24",
+          "magnitude": 9.1,
+          "deaths": "—",
+          "location": "2011 Great Tohoku Earthquake, Japan",
+          "notes_excerpt": "mww · 深度 29km"
+        },
+        {
+          "date": "2004-12-26 00:58:53",
+          "magnitude": 9.1,
+          "deaths": "—",
+          "location": "2004 Great Sumatra-Andaman Islands Earthquake",
+          "notes_excerpt": "mw · 深度 30km"
+        },
+        {
+          "date": "1964-03-28 03:36:16",
+          "magnitude": 9.2,
+          "deaths": "—",
+          "location": "The 1964 Prince William Sound, Alaska Earthquake",
+          "notes_excerpt": "mw · 深度 25km"
+        },
+        {
+          "date": "1952-11-04 16:58:30",
+          "magnitude": 9.0,
+          "deaths": "—",
+          "location": "89 km ESE of Petropavlovsk-Kamchatsky, Russia",
+          "notes_excerpt": "mw · 深度 21.6km"
+        },
+        {
+          "date": "2025-07-29 23:24:52",
+          "magnitude": 8.8,
+          "deaths": "—",
+          "location": "2025 Kamchatka Peninsula, Russia Earthquake",
+          "notes_excerpt": "mww · 深度 35km"
+        },
+        {
+          "date": "2010-02-27 06:34:11",
+          "magnitude": 8.8,
+          "deaths": "—",
+          "location": "2010 Maule, Chile Earthquake",
+          "notes_excerpt": "mww · 深度 22.9km"
+        },
+        {
+          "date": "1906-01-31 15:36:10",
+          "magnitude": 8.8,
+          "deaths": "—",
+          "location": "1906 Ecuador-Colombia Earthquake",
+          "notes_excerpt": "mw · 深度 20km"
+        },
+        {
+          "date": "1965-02-04 05:01:22",
+          "magnitude": 8.7,
+          "deaths": "—",
+          "location": "1965 Western Aleutian Islands (Hawadax/Rat Islands) Earthquake",
+          "notes_excerpt": "mw · 深度 30.3km"
+        }
+      ],
+      "llm_notes": null
+    },
+    "building": {
+      "ok": true,
+      "text": "OpenStreetMap 建筑要素（way/relation，center+tags）共 0 个，查询圆半径内 building=* 标签占比见下。\n说明：OSM 为众包数据，覆盖与标签完整度因地而异；宜与新闻报道中的破坏描述对照叙事一致性，而非直接等同工程调查。",
+      "n": 0,
+      "counts": {},
+      "percentages": {},
+      "building_tag_top": [],
+      "building_material_top": [],
+      "building_levels_tagged": 0,
+      "building_levels_mean": null,
+      "bbox": {
+        "south": 3.0747747747747747,
+        "west": 95.75440068974663,
+        "north": 3.525225225225225,
+        "east": 96.20559931025338
+      },
+      "overpass_url": "https://overpass.openstreetmap.fr/api/interpreter",
+      "overpass_tried": [
+        {
+          "url": "https://overpass.openstreetmap.fr/api/interpreter",
+          "attempt": 0,
+          "ok": true
+        }
+      ],
+      "source": "openstreetmap_overpass",
+      "selected_source": "osm",
+      "local_fallback_note": "本地 CSV 无覆盖，已自动使用 OSM（半径 25.0 km）"
+    },
+    "news": {
+      "ok": true,
+      "text": "- PENGlobal Associates Limited [相关度 10]\n  # BOXING DAY: Remembering the Boxing Day Sumatra–Andaman Earthquake and Tsunami On 26 December 2004, at 07:58:53 local time (UTC+7), a major earthquake with a magnitude of 9.1–9.3 magnitude scale (Mw) struck with an epicentre off the west coast of northern Sumatra in Indonesia, w\n  https://www.penglobalinc.com/boxing-day-remembering-the-boxing-day-sumatra-andaman-earthquake-and-tsunami\n- The Great Sumatra-Andaman Earthquake of 26 December 2004 | Science [相关度 5]\n  # The Great Sumatra-Andaman Earthquake of 26 December 2004 ## Abstract M w) = 9.1 to 9.3] and 28 March 2005 ( M w= 8.6). The first event generated a tsunami that caused more than 283,000 deaths. Fault slip of up to 15 meters occurred near Banda Aceh, Sumatra, but to the north,\n  https://www.science.org/doi/10.1126/science.1112250\n- 2004 Indian Ocean earthquake and tsunami - Wikipedia [相关度 5]\n  # 2004 Indian Ocean earthquake and tsunami Total damageUS$15 billion[\\[2\\]](#cite_note-2) Max. intensityMMI IX (Violent) Tsunami Casualties227,898 dead[\\[6\\]](#cite_note-auto-6)[\\[7\\]](#cite_note-7) On 26 December 2004, at 07:58:53 local time (WIB; UTC+7), a Mw 9.2–9.3 earthq\n  https://en.wikipedia.org/wiki/Asian_tsunami\n- (PDF) Sumatra-Andaman Earthquake and Tsunami 26 December 2004 – Academia [相关度 5]\n  # Key takeaways sparkles AI AI 1. The 26 December 2004 earthquake (Mw 9.3) triggered devastating tsunamis, causing over 10,749 fatalities in India. 2. Geological Survey of India documented extensive damage, including 239,024 affected housing units and loss of 35,605 cattle. 3. Ts\n  https://www.academia.edu/8090156/Sumatra_Andaman_Earthquake_and_Tsunami_26_December_2004\n- 2004 Indian Ocean earthquake and tsunami - NZ Survivor [相关度 5]\n  On 26 December 2004, at 07:58:53 local time (UTC+7), a major earthquake with a magnitude of 9.1–9.3 Mw struck with an epicentre off the west coast of northern Sumatra, Indonesia. The undersea megathrust earthquake, known by the scientific community as the Sumatra–Andaman earthqua\n  https://nzsurvivor.co.nz/2004-indian-ocean-earthquake-and-tsunami\n- 2004 Indian Ocean earthquake [相关度 5]\n  # 2004 Indian Ocean earthquake ## 2007 Schools Wikipedia Selection. Related subjects: Geology and geophysics SOS Children: Tsunami one year on The tsunami caused by the December 26, 2004 earthquake strikes Ao Nang, Thailand.Enlarge The 2004 Indian Ocean earthquake, known by the\n  https://dlab.epfl.ch/wikispeedia/wpcd/wp/2/2004_Indian_Ocean_earthquake.htm\n- Tsunami Wave Propagation: Indian Ocean - December 26, 2004 - Science On a Sphere [相关度 5]\n  # Tsunami Wave Propagation: Indian Ocean - December 26, 2004 ## Description The infamous Sumatra Tsunami on December 26, 2004, was the result of a massive earthquake that occurred when the India tectonic plate subducted beneath the Burma plate, causing an earthquake with a magnit\n  https://sos.noaa.gov/catalog/datasets/tsunami-wave-propagation-indian-ocean-december-26-2004\n- Read \"Extreme Waves\" at NAP.edu [相关度 4]\n  There was no tsunami warning system in the Indian Ocean in 2004, although experts had recommended that one be installed. When the December 26, 2004, earthquake was detected, some time elapsed before its tsunami potential could be assessed. Once the risk was realized, the Pacific\n  https://www.nationalacademies.org/read/11635/chapter/9",
+      "raw": {
+        "query": "印度尼西亚苏门答腊岛西北近海 M9.1 earthquake 2004 Sumatra Andaman earthquake tsunami M9.1 tsunami casualties",
+        "follow_up_questions": null,
+        "answer": null,
+        "images": [],
+        "results": [
+          {
+            "url": "https://www.penglobalinc.com/boxing-day-remembering-the-boxing-day-sumatra-andaman-earthquake-and-tsunami",
+            "title": "PENGlobal Associates Limited",
+            "score": 0.7504515613043969,
+            "content": "# BOXING DAY: Remembering the Boxing Day Sumatra–Andaman Earthquake and Tsunami\nOn 26 December 2004, at 07:58:53 local time (UTC+7), a major earthquake with a magnitude of 9.1–9.3 magnitude scale (Mw) struck with an epicentre off the west coast of northern Sumatra in Indonesia, while a massive tsunami with waves up to 30 m (100 ft) high, known as the Boxing Day Tsunami (named after the Boxing Day holiday), devastated communities along the surrounding coasts of the Indian Ocean, killing an estimated 227,898 people in 14 countries in one of one of the deadliest natural disasters in recorded history. [...] The hypocentre of the main earthquake was approximately 160 km (100 mi) off the western coast of northern Sumatra, in the Indian Ocean just north of Simeulue island at a depth of 30 km (19 mi) below mean sea level (initially reported as 10 km or 6.2 mi). The northern section of the Sunda megathrust ruptured over a length of 1,300 km (810 mi).\n\nThe earthquake (followed by the tsunami) was felt in Bangladesh, India, Malaysia, Myanmar, Thailand, Sri Lanka and the Maldives. Splay faults, or secondary \"pop up faults\", caused long, narrow parts of the seafloor to pop up in seconds. This quickly elevated the height and increased the speed of waves, destroying the nearby Indonesian town of Lhoknga. [...] According to the U.S. Geological Survey, a total of 227,898 people died. Measured in lives lost, this is one of the ten worst earthquakes in recorded history, as well as the single worst tsunami in history. Indonesia was the worst affected area, with most death toll estimates at around 170,000. An initial report by Siti Fadilah Supari, the Indonesian Minister of Health at the time, estimated the death total to be as high as 220,000 in Indonesia alone, giving a total of 280,000 fatalities. However, the estimated number of dead and missing in Indonesia were later reduced by over 50,000.",
+            "raw_content": null,
+            "id": "8f1035-04",
+            "_relevance_score": 10
+          },
+          {
+            "url": "https://www.science.org/doi/10.1126/science.1112250",
+            "title": "The Great Sumatra-Andaman Earthquake of 26 December 2004 | Science",
+            "score": 0.7522826896897589,
+            "content": "# The Great Sumatra-Andaman Earthquake of 26 December 2004\n## Abstract\nM\n\nw) = 9.1 to 9.3] and 28 March 2005 (\n\nM\n\nw= 8.6). The first event generated a tsunami that caused more than 283,000 deaths. Fault slip of up to 15 meters occurred near Banda Aceh, Sumatra, but to the north, along the Nicobar and Andaman Islands, rapid slip was much smaller. Tsunami and geodetic observations indicate that additional slow slip occurred in the north over a time scale of 50 minutes or longer.\n\n## Access the full article\n\nView all access options to continue reading this article.\n\n## Supplementary Material\n\n## References and Notes\n\n 283,100 confirmed fatalities, 14,100 missing, and 1,126,900 displaced. The majority of the fatalities were in Indonesia (235,800), with 30,900 fatalities in Sri Lanka. [...] J. Geophys. Res.\n\n, 1561 (1979).\n\n84\n\n more than 1300 fatalities on Nias, Simeulue, Kepulauen Banyak, and Meulaboh.\n\nScience\n\n, 2000 (2001).\n\n293\n\nEOS Trans. Am. Geophys. Union\n\n, 57 (2005).\n\n86\n\nSeismol. Res. Lett., in press (2005).\n\nScience\n\n, 1133 (2005).\n\n308\n\nScience\n\n, 1139 (2005).\n\n308\n\nJ. Geophys. Res.\n\n, 421 (1987).\n\n92\n\nSeismol. Res. Lett., in press (2005).\n\nJ. Geophys. Res.\n\n, 2367 (2003).\n\n108\n\nGeophys. Res. Lett.\n\n, 657 (2001).\n\n28\n\nJ. Geophys. Res.\n\n, 8905 (1992).\n\n97\n\nJ. Geophys. Res.\n\n, 28295 (2000).\n\n105\n\nJ. Geophys. Res.\n\n, 895 (1999).\n\n104\n\nJ. Geophys. Res.\n\n, B04306. (2004).\n\n109\n\nPure Appl. Geophys.\n\n, 1082 (1979).\n\n117\n\nPhys. Earth Planet Inter.\n\n, 327 (2005).\n\n148\n\nGeophys. Res. Lett.\n\n, 2018. (2002).\n\n29\n\n).\n\n8\n\nA, and the average displacement across the fault, [...] ) (\n\n1\n\n). This difference is probably due to the difference in the durations of the records used for estimation. An estimate of\n\nE\n\nRfor the event can also be made based on the CMT seismic moment and conventional assumptions about the stress drop and the stress-release mechanism (\n\n), which gives\n\n37\n\nE\n\nR= 2 × 10\n\n18J (475 megatons energy equivalent), but this great rupture may not satisfy conventional assumptions. The 20-s-period surfacewave magnitude is\n\nM\n\nS= 8.8, a measure that is expected to be low relative to magnitude measures at longer periods because of the long source duration relative to 20 s. Using this value in the Gutenberg M\n\nS-E\n\nRrelationship gives\n\nE\n\nR= 1.0 × 10\n\n18J.\n\nJ. Geophys. Res.\n\n, B05302. (2004).\n\n109\n\nJ. Geophys. Res.\n\n, 2981 (1977).\n\n82\n\nNature",
+            "raw_content": null,
+            "id": "083d4d-03",
+            "_relevance_score": 5
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Asian_tsunami",
+            "title": "2004 Indian Ocean earthquake and tsunami - Wikipedia",
+            "score": 0.6107601004547585,
+            "content": "# 2004 Indian Ocean earthquake and tsunami\nTotal damageUS$15 billion[\\[2\\]](#cite_note-2)\n\nMax. intensityMMI IX (Violent)\n\nTsunami\n\nCasualties227,898 dead[\\[6\\]](#cite_note-auto-6)[\\[7\\]](#cite_note-7)\n\nOn 26 December 2004, at 07:58:53 local time (WIB; UTC+7), a Mw 9.2–9.3 earthquake struck with its epicenter off the west coast of Aceh, in northern Sumatra, Indonesia. The undersea megathrust earthquake, known in the scientific community as the Sumatra–Andaman earthquake,[\\[8\\]](#cite_note-:1-8)[\\[9\\]](#cite_note-9) was caused by a rupture along the fault boundary between the Burma plate and the Indian plate, and reached a maximum Mercalli intensity of IX in some areas. [...] The earthquake caused a massive tsunami with waves up to 30 m (100 ft) high, referred to by British and Commonwealth media as the Boxing Day tsunami, after the Boxing Day holiday, or the Asian tsunami,[\\[10\\]](#cite_note-10) which devastated communities along the surrounding coasts of the Indian Ocean, killing an estimated 227,898 people in 14 countries, especially in Aceh in Indonesia, Sri Lanka, Tamil Nadu in India, and Khao Lak in Thailand. The direct result was severe disruption to living conditions and commerce in coastal provinces of these and other surrounding countries. [...] \n## Earthquake\nThe hypocentre of the main earthquake was approximately 160 km (100 mi) off the western coast of northern Sumatra, in the Indian Ocean just north of Simeulue island at a depth of 30 km (19 mi) below sea level (initially reported as 10 km or 6.2 mi). The northern section of the Sunda megathrust ruptured over a length of 1,300 km (810 mi).[\\[21\\]](#cite_note-Archived-22) The earthquake (followed by the tsunami) was felt in Bangladesh, India, Malaysia, [Myanm",
+            "raw_content": null,
+            "id": "c8bee1-07",
+            "_relevance_score": 5
+          },
+          {
+            "url": "https://www.academia.edu/8090156/Sumatra_Andaman_Earthquake_and_Tsunami_26_December_2004",
+            "title": "(PDF) Sumatra-Andaman Earthquake and Tsunami 26 December 2004 – Academia",
+            "score": 0.5889985134203843,
+            "content": "# Key takeaways sparkles AI\nAI\n1. The 26 December 2004 earthquake (Mw 9.3) triggered devastating tsunamis, causing over 10,749 fatalities in India.\n2. Geological Survey of India documented extensive damage, including 239,024 affected housing units and loss of 35,605 cattle.\n3. Tsunami waves reached heights of 10m, inundating coastal areas up to 2.5 km in Tamil Nadu and Andaman Islands.\n4. Seismic activity indicates a complex tectonic regime, with the region classified in Seismic Zone V for high earthquake risk.\n5. Post-disaster analysis highlights the need for improved tsunami warning systems and adherence to earthquake-resistant construction codes. [...] \n\n# Abstract sparkles AI\nAI\n\nThe paper provides a comprehensive analysis of the Sumatra-Andaman earthquake and tsunami that occurred on December 26, 2004, leading to significant loss of life and property in India. The Geological Survey of India undertook an extensive scientific investigation to document and understand the event, aiming to contribute to future earthquake and tsunami preparedness. The report emphasizes the importance of geological studies in mitigating the risks and effects of such natural disasters. [...] \n# References (90)\n28. Stein, S. and Okal, E.A. (2005). Speed and Size of the Sumatra earthquake. Nature, v. 434, pp. 581- 582. Yagi, Y. (2005)  Yamanaki, Y. (2005)  \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\__ REPORT ON SUMATRA -ANDAMAN EARTHQUAKE & TSUNAMI, 26 DEC '04\n29. Aki, K., 1965. Maximum-likelihood estimate of b in the formula 108N = a-bM and its confidence limits, Bull. Earthquake Res. Inst., Tokyo Univ., 43, 237-239.\n30. Bilham, R., Engdahl, E.R., Feldl, N., and Satyabala, S.P., 2005. Partial and complete rupture of the Indo-Andaman plate boundary 1847-2004, submitted to Seismol. Res., Letts., 21p.",
+            "raw_content": null,
+            "id": "9f68ef-08",
+            "_relevance_score": 5
+          },
+          {
+            "url": "https://nzsurvivor.co.nz/2004-indian-ocean-earthquake-and-tsunami",
+            "title": "2004 Indian Ocean earthquake and tsunami - NZ Survivor",
+            "score": 0.5552288559724776,
+            "content": "On 26 December 2004, at 07:58:53 local time (UTC+7), a major earthquake with a magnitude of 9.1–9.3 Mw struck with an epicentre off the west coast of northern Sumatra, Indonesia. The undersea megathrust earthquake, known by the scientific community as the Sumatra–Andaman earthquake,[\\[10\\]]()[\\[11\\]]() was caused by a rupture along the fault between the Burma Plate and the Indian Plate, and reached a Mercalli intensity up to IX in some areas. [...] A massive tsunami with waves up to 30 m (100 ft) high, known as the Boxing Day Tsunami after the Boxing Day holiday, devastated communities along the surrounding coasts of the Indian Ocean, killing an estimated 227,898 people in 14 countries in one of one of the deadliest natural disasters in recorded history. The direct results caused major disruptions to living conditions and commerce in coastal provinces of surrounded countries, including Aceh (Indonesia), Sri Lanka, Tamil Nadu (India) and Khao Lak (Thailand). Banda Aceh reported the largest number of deaths. [...] The earthquake was the third-largest ever recorded, the largest in the 21st century and had the longest duration of faulting ever observed, between eight and ten minutes.[\\[12\\]]() It caused the planet to vibrate as much as 10 mm (0.4 in),[\\[13\\]]() and also remotely triggered earthquakes as far away as Alaska.[\\[14\\]]() Its epicentre was between Simeulue and mainland Sumatra.[\\[15\\]]() The plight of the affected people and countries prompted a worldwide humanitarian response, with donations totalling more than US$14 billion.[\\[16\\]]()\n\nCredit for information goes to Wikipedia.",
+            "raw_content": null,
+            "id": "609fd3-13",
+            "_relevance_score": 5
+          },
+          {
+            "url": "https://dlab.epfl.ch/wikispeedia/wpcd/wp/2/2004_Indian_Ocean_earthquake.htm",
+            "title": "2004 Indian Ocean earthquake",
+            "content": "# 2004 Indian Ocean earthquake\n## 2007 Schools Wikipedia Selection. Related subjects: Geology and geophysics\nSOS Children: Tsunami one year on\n\nThe tsunami caused by the December 26, 2004 earthquake strikes Ao Nang, Thailand.Enlarge\n\nThe 2004 Indian Ocean earthquake, known by the scientific community as the Sumatra-Andaman earthquake, was an undersea earthquake that occurred at 00:58:53 UTC (07:58:53 local time) December 26, 2004 with an epicentre off the west coast of Sumatra, Indonesia. The earthquake triggered a series of devastating tsunamis that spread throughout the Indian Ocean, killing large numbers of people and inundating coastal communities across South and Southeast Asia, including parts of Indonesia, Sri Lanka, India, and Thailand. [...] The earthquake originated in the Indian Ocean just north of Simeulue island, off the western coast of northern Sumatra. The resulting tsunami devastated the shores of Indonesia, Sri Lanka, India, Thailand and other countries with waves up to 30 m (100 ft). It caused serious damage and deaths as far as the east coast of Africa, with the furthest recorded death due to the tsunami occurring at Rooi Els in South Africa, 8,000 km (5,000 mi) away from the epicentre. In total, eight people in South Africa died due to abnormally high sea levels and waves.\n\nThe plight of the many affected people and countries prompted a widespread humanitarian response. In all, the worldwide community donated more than US$7 billion in humanitarian aid to those affected by the earthquake. [...] \n## Tsunami characteristics\nBecause of the distances involved, the tsunami took anywhere from fifteen minutes to seven hours (for Somalia) to reach the various coastlines. The northern regions of the Indonesian island of Sumatra were hit very quickly, while Sri Lanka and the east coast of India were hit roughly 90 minutes to two hours later. Thailand was also struck about two hours later despite being closer to the epicentre, because the tsunami travelled more slowly in the shallow Andaman Sea off its western coast.",
+            "score": 0.5545365679219418,
+            "raw_content": null,
+            "id": "ea7d64-14",
+            "_relevance_score": 5
+          },
+          {
+            "url": "https://sos.noaa.gov/catalog/datasets/tsunami-wave-propagation-indian-ocean-december-26-2004",
+            "title": "Tsunami Wave Propagation: Indian Ocean - December 26, 2004 - Science On a Sphere",
+            "score": 0.5283450691989455,
+            "content": "# Tsunami Wave Propagation: Indian Ocean - December 26, 2004\n## Description\nThe infamous Sumatra Tsunami on December 26, 2004, was the result of a massive earthquake that occurred when the India tectonic plate subducted beneath the Burma plate, causing an earthquake with a magnitude of at least 9.0 on the Richter scale. This displaced a huge amount of water. Out in the depths of the ocean, the wave heights do not increase dramatically. But as the waves travel inland, the depth of the ocean gets shallower causing the waves to build up. Waves with heights of 35.5 feet were reported during the Sumatra Tsunami. The speed of the waves depends on the ocean depth rather than the distance from the source of the wave. The waves travel faster over deep waters and slower over shallow waters as they build up. [...] This allowed the Sumatra Tsunami to propagate worldwide in just one day. An estimated 230,000 people were killed as a result of the tsunami, 168,000 in Indonesia alone. One reason for the widespread devastation was the lack of a warning system. Previously thought unnecessary in the Indian Ocean because the last major tsunami was in 1883, efforts are underway by the NOAA Center for Tsunami Research to make a worldwide tsunami detection system a reality.\n\n### Notable Features\n\nPermalink to Notable Features\n- The incredible rate at which the wave propagates\n- The resonance of the waves that batter countries bordering the Indian Ocean",
+            "raw_content": null,
+            "id": "9b1a3a-15",
+            "_relevance_score": 5
+          },
+          {
+            "url": "https://www.nationalacademies.org/read/11635/chapter/9",
+            "title": "Read \"Extreme Waves\" at NAP.edu",
+            "content": "There was no tsunami warning system in the Indian Ocean in 2004, although experts had recommended that one be installed. When the December 26, 2004, earthquake was detected, some time elapsed before its tsunami potential could be assessed. Once the risk was realized, the Pacific Tsunami Warning Center in Honolulu tried to communicate with Indonesia and other countries thought to be in the path of the tsunami. But there was no preestablished system for notification, no provisions for issuing a warning even if notification had been made. The effort was too little, too late, and thousands of lives were needlessly lost. At the northwest end of Sumatra, 158 miles from the epicenter of the earthquake, the window for notification was perilously short. [...] The tsunami was triggered by a massive magnitude 9.0 Sumatra-Andaman Islands earthquake in the Indian Ocean near the northwest end of Sumatra. Scientists believe that more than 600 miles of ocean bottom ruptured and heaved upward as much as 66 feet in a process seismologists call subduction when the Indian Plate, moving northeast, slid under and lifted up the Burma Plate. Gradual movement had been proceeding for years in this area, at the rate of about 2.5 inches per year, causing stress to build at the junction of the two tectonic plates, until finally the submarine rock fractured. When this occurred, the locations of nearby islands and the tip of Sumatra were shifted by the earthquake. [...] During my visit to the Pacific Tsunami Warning Center, I asked Hirshorn what new information had come forth concerning the December 26, 2004, Sumatra-Andaman Islands earthquake. The earliest analyses indicated an earthquake of magnitude 8.0, later revised by the center to 8.5. Hirshorn said that it has now been established that the earthquake magnitude was in the range of 9.0 to 9.3, making it one of the two or three largest earthquakes in recorded history. The length of the rupture zone was in excess of 740 miles, with a width around 30 miles. On the basis of the early data, it appears that the southernmost 250 miles of the fault produced the greatest movement, and it was this section that generated the tsunami. The total earthquake duration was on the order of 10 minutes.",
+            "score": 0.5739716374698295,
+            "raw_content": null,
+            "id": "cb3899-11",
+            "_relevance_score": 4
+          }
+        ],
+        "response_time": 2.26,
+        "request_id": "996821cb-54bb-466b-a48c-a0a3d435c360"
+      },
+      "query_used": "印度尼西亚苏门答腊岛西北近海 M9.1 earthquake 2004 Sumatra Andaman earthquake tsunami M9.1 tsunami casualties",
+      "topic": "general",
+      "relevance_note": "（已按事件相关度过滤：16 → 8 条）",
+      "filtered_count": 8,
+      "raw_count": 16,
+      "china_domestic": false
+    },
+    "pager": {
+      "ok": true,
+      "text": "USGS 事件详情中未发现 PAGER 产品（可能尚未发布、或该事件不提供，或产品键名差异）。若需要官方快速暴露面/损失基准，可改用 USGS PAGER 页面或后续更新再试。",
+      "event": {
+        "title": "M 9.1 - 2004 Great Sumatra-Andaman Islands Earthquake",
+        "place": "2004 Great Sumatra-Andaman Islands Earthquake",
+        "time_utc": "2004-12-26T00:58:53Z",
+        "magnitude": 9.1,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/official20041226005853450_30",
+        "detail_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=official20041226005853450_30&format=geojson"
+      },
+      "pager": {},
+      "has_pager": false,
+      "query": {
+        "format": "geojson",
+        "latitude": 3.3,
+        "longitude": 95.98,
+        "maxradiuskm": 150.0,
+        "starttime": "2004-12-25T00:00:00Z",
+        "endtime": "2004-12-29T23:59:59Z",
+        "orderby": "magnitude",
+        "limit": 25,
+        "minmagnitude": 8.6
+      },
+      "source": "usgs_event_api",
+      "domestic_china": false
+    },
+    "tri": {
+      "ok": false,
+      "disabled": true,
+      "ablation": "tri_checker",
+      "text": "消融条件：未执行三方对齐与置信度评估。",
+      "error": "ablation_disabled"
+    }
+  }
+}

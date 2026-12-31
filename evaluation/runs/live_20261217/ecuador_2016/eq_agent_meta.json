@@ -1,0 +1,311 @@
+{
+  "ran_at": "2026-12-30T10:05:23",
+  "elapsed_s": 188.08,
+  "raw": {
+    "ablation": {
+      "disabled_sources": [],
+      "use_tri_checker": false
+    },
+    "region": {
+      "is_domestic_china": false,
+      "reason": "wiki_mode=global"
+    },
+    "wiki": {
+      "ok": true,
+      "scope": "country_matched",
+      "source_title": "USGS ComCat (local)",
+      "text": "数据源：USGS ComCat（本地缓存）\n范围模式：country_matched\n2016-04-16 23:58:36 | M7.8 | 27 km SSE of Muisne, Ecuador\n1942-05-14 02:13:27 | M7.8 | 12 km SE of Pedernales, Ecuador\n1979-12-12 07:59:03 | M7.7 | 56 km NW of Valdez, Ecuador\n1958-01-19 14:07:28 | M7.6 | near the coast of Ecuador\n2019-02-22 10:17:23 | M7.5 | 115 km ESE of Palora, Ecuador\n1971-07-27 02:02:49 | M7.42 | 98 km ESE of Sucúa, Ecuador",
+      "rows": [
+        {
+          "date": "2016-04-16 23:58:36",
+          "magnitude": 7.8,
+          "deaths": "—",
+          "location": "27 km SSE of Muisne, Ecuador",
+          "notes_excerpt": "mww · 深度 20.59km"
+        },
+        {
+          "date": "1942-05-14 02:13:27",
+          "magnitude": 7.8,
+          "deaths": "—",
+          "location": "12 km SE of Pedernales, Ecuador",
+          "notes_excerpt": "mw · 深度 20km"
+        },
+        {
+          "date": "1979-12-12 07:59:03",
+          "magnitude": 7.7,
+          "deaths": "—",
+          "location": "56 km NW of Valdez, Ecuador",
+          "notes_excerpt": "ms · 深度 24km"
+        },
+        {
+          "date": "1958-01-19 14:07:28",
+          "magnitude": 7.6,
+          "deaths": "—",
+          "location": "near the coast of Ecuador",
+          "notes_excerpt": "mw · 深度 27.5km"
+        },
+        {
+          "date": "2019-02-22 10:17:23",
+          "magnitude": 7.5,
+          "deaths": "—",
+          "location": "115 km ESE of Palora, Ecuador",
+          "notes_excerpt": "mww · 深度 145km"
+        },
+        {
+          "date": "1971-07-27 02:02:49",
+          "magnitude": 7.42,
+          "deaths": "—",
+          "location": "98 km ESE of Sucúa, Ecuador",
+          "notes_excerpt": "mw · 深度 113.3km"
+        }
+      ],
+      "llm_notes": null
+    },
+    "building": {
+      "ok": true,
+      "text": "OpenStreetMap 建筑要素（way/relation，center+tags）共 8880 个，查询圆半径内 building=* 标签占比见下。\nbuilding 标签 Top：yes 7945（89.47%），house 740（8.33%），residential 149（1.68%），shed 32（0.36%），school 3（0.03%），hotel 3（0.03%），industrial 2（0.02%），bungalow 1（0.01%），retail 1（0.01%），apartments 1（0.01%），greenhouse 1（0.01%），barn 1（0.01%）\nbuilding:material Top：concrete(9)\n含 building:levels 的要素 193 个，层数均值(近似) 1.02。\n说明：OSM 为众包数据，覆盖与标签完整度因地而异；宜与新闻报道中的破坏描述对照叙事一致性，而非直接等同工程调查。",
+      "n": 8880,
+      "counts": {
+        "yes": 7945,
+        "school": 3,
+        "house": 740,
+        "residential": 149,
+        "industrial": 2,
+        "hotel": 3,
+        "bungalow": 1,
+        "retail": 1,
+        "apartments": 1,
+        "shed": 32,
+        "greenhouse": 1,
+        "barn": 1,
+        "construction": 1
+      },
+      "percentages": {
+        "yes": 89.47,
+        "school": 0.03,
+        "house": 8.33,
+        "residential": 1.68,
+        "industrial": 0.02,
+        "hotel": 0.03,
+        "bungalow": 0.01,
+        "retail": 0.01,
+        "apartments": 0.01,
+        "shed": 0.36,
+        "greenhouse": 0.01,
+        "barn": 0.01,
+        "construction": 0.01
+      },
+      "building_tag_top": [
+        [
+          "yes",
+          7945
+        ],
+        [
+          "house",
+          740
+        ],
+        [
+          "residential",
+          149
+        ],
+        [
+          "shed",
+          32
+        ],
+        [
+          "school",
+          3
+        ],
+        [
+          "hotel",
+          3
+        ],
+        [
+          "industrial",
+          2
+        ],
+        [
+          "bungalow",
+          1
+        ],
+        [
+          "retail",
+          1
+        ],
+        [
+          "apartments",
+          1
+        ],
+        [
+          "greenhouse",
+          1
+        ],
+        [
+          "barn",
+          1
+        ],
+        [
+          "construction",
+          1
+        ]
+      ],
+      "building_material_top": [
+        [
+          "concrete",
+          9
+        ]
+      ],
+      "building_levels_tagged": 193,
+      "building_levels_mean": 1.0155440414507773,
+      "bbox": {
+        "south": 0.15477477477477478,
+        "west": -80.14523017877946,
+        "north": 0.6052252252252253,
+        "east": -79.69476982122055
+      },
+      "overpass_url": "https://overpass.openstreetmap.fr/api/interpreter",
+      "overpass_tried": [
+        {
+          "url": "https://overpass.openstreetmap.fr/api/interpreter",
+          "attempt": 0,
+          "ok": true
+        }
+      ],
+      "source": "openstreetmap_overpass",
+      "selected_source": "osm",
+      "local_fallback_note": "本地 CSV 无覆盖，已自动使用 OSM（半径 25.0 km）"
+    },
+    "news": {
+      "ok": true,
+      "text": "- Powerful Earthquake Hits Ecuador's Coast, Killing At Least 262 [相关度 13]\n  # Powerful Earthquake Hits Ecuador's Coast, Killing At Least 262 A woman cries as she stands next to a house destroyed by the earthquake in the Pacific coastal town of Pedernales, Ecuador, on Sunday. Dolores Ochoa / AP A woman cries as she stands next to a house destroyed by\n  https://www.bpr.org/2016-04-17/powerful-earthquake-hits-ecuadors-coast-killing-233\n- Ecuador earthquake of 7.8 magnitude kills dozens - BBC News [相关度 10]\n  In pictures: Ecuador earthquake Mr Glas said that at least 77 people had died and 588 had been injured, adding that the figures could rise as a number of affected areas had not yet been reached. He called for calm, particularly in the city of Portoviejo, amid reports of a \"lack\n  https://www.bbc.com/news/world-latin-america-36065551\n- Ecuador Earthquake Response Continues | ADRA International [相关度 9]\n  # ADRA’s disaster response is into its second week after a devastating earthquake hit the country of Ecuador. ADRA has also completed the setup of a water purification plant in Jama, that can make 173,000 liters per day of safe drinking water with the support of a private company\n  https://adra.org/ecuador-earthquake-adra-response-plans-underway\n- Earthquake In Ecuador Kills 233 : The Two-Way : NPR [相关度 8]\n  Accessibility links * Keyboard shortcuts for audio player Earthquake In Ecuador Kills 233 : The Two-Way A 7.8-magnitude earthquake struck Ecuador's central coast Saturday evening, killing hundreds and devastating entire regions of the country. ## The Two-Way ### International\n  https://www.npr.org/sections/thetwo-way/2016/04/16/474544956/powerful-earthquake-hits-ecuadors-coast-killing-233\n- Ecuador earthquake: At least 413 people confirmed dead - BBC News [相关度 4]\n  Elsewhere, funerals for some of those killed were held in Portoviejo and Pedernales, two towns that were the worst hit. \"I fear that figure will go up because we keep on removing rubble,\" a shaken Mr Correa said in a televised address. \"There are signs of life in the rubble, and\n  https://www.bbc.com/news/world-latin-america-36079014\n- 350 killed in Ecuador earthquake | KTVU FOX 2 [相关度 4]\n  # 350 killed in Ecuador earthquake 67192c50-Ecuador Earthquake_1460911883764 People search for their belongings amid the debris of their house destroyed by an earthquake in Pedernales, Ecuador, Sunday, April 17, 2016. (AP Photo/Dolores Ochoa) PEDERNALES, Ecuador (AP) - The stro\n  https://www.ktvu.com/news/350-killed-in-ecuador-earthquake\n- Ecuador Earthquake: See Photos of the Destruction [相关度 4]\n  A woman cries as she stands next to house destroyed by the earthquake in the Pacific coastal town of Pedernales, Ecuador, Sunday, April 17, 2016. The strongest earthquake to hit Ecuador in decades flattened buildings and buckled highways along its Pacifi A woman cries as she sta\n  https://time.com/4296995/earthquake-ecuador-photos\n- Ecuador earthquake: Death toll jumps as search continues - BBC News [相关度 4]\n  # Ecuador earthquake: Death toll jumps as search continues The quake-hit city of Pedernales (18 April 2016) Much of the city of Pedernales was flattened President Correa visited some of the people affected by the disaster after cutting short a visit to Italy to return to his ho\n  https://www.bbc.com/news/world-latin-america-36070407",
+      "raw": {
+        "query": "厄瓜多尔佩德纳莱斯附近 M7.8 earthquake 2016 Ecuador Pedernales earthquake M7.8 tsunami casualties",
+        "follow_up_questions": null,
+        "answer": null,
+        "images": [],
+        "results": [
+          {
+            "url": "https://www.bpr.org/2016-04-17/powerful-earthquake-hits-ecuadors-coast-killing-233",
+            "title": "Powerful Earthquake Hits Ecuador's Coast, Killing At Least 262",
+            "score": 0.6060286598016145,
+            "content": "# Powerful Earthquake Hits Ecuador's Coast, Killing At Least 262\nA woman cries as she stands next to a house destroyed by the earthquake in the Pacific coastal town of Pedernales, Ecuador, on Sunday. \n\nDolores Ochoa\n\n/\n\nAP\n\nA woman cries as she stands next to a house destroyed by the earthquake in the Pacific coastal town of Pedernales, Ecuador, on Sunday.\n\nUpdated 1:52 a.m. ET Monday:\n\nThe death toll from Saturday's earthquake has risen to 262. The new number was given to reporters Sunday night. President Rafael Correa, who cut short a trip to Rome to return to Ecuador, said he expects the death toll to rise. Government officials say there are many people who are still missing.\n\nOriginal Post:\n\nThe U.S. Geological Survey says the 7.8 magnitude quake was centered 16 miles south-southeast of Muisne, a sparsely-populated coastal town. [...] / The U.S. Geological Survey\n\n/\n\nThe U.S. Geological Survey\n\nThe U.S. Geological Survey says the 7.8 magnitude quake was centered 16 miles south-southeast of Muisne, a sparsely-populated coastal town.\n\nA 7.8-magnitude earthquake struck Ecuador's central coast Saturday evening, killing hundreds and devastating entire regions of the country.\n\nReuters reports that the death toll from the quake currently stands at 246 people, with more than 2,500 injured.\n\n\"The immediate priority is to rescue people in the rubble,\" Rafael Correa, Ecuador's president, said on Twitter.\n\nVolunteers search for survivors in the debris of buildings destroyed by an earthquake in Pedernales, Ecuador, on Sunday. \n\nDolores Ochoa / AP\n\n/\n\nAP [...] \n\nVolunteers search for survivors in the debris of buildings destroyed by an earthquake in Pedernales, Ecuador, on Sunday.\n\nThe U.S. Geological Survey reported the quake at 6:58 p.m. local time (7:58 p.m. ET), centered 16 miles southeast of Muisne, a sparsely-populated coastal town.\n\nEcuador has a history of massive temblors, including seven with a magnitude of seven or greater within 155 miles of this quake since 1900. But as The New York Times reports, \"the one on Saturday, which by some accounts lasted more than a minute, was believed to be one of the most powerful since the 1970s.\"\n\nCorrea \"decreed a national emergency,\" which \"gives the government expanded authority and a state of emergency in six of the country's 24 provinces,\" according to the Times.",
+            "raw_content": null,
+            "id": "8ed81f-13",
+            "_relevance_score": 13
+          },
+          {
+            "url": "https://www.bbc.com/news/world-latin-america-36065551",
+            "title": "Ecuador earthquake of 7.8 magnitude kills dozens - BBC News",
+            "content": "In pictures: Ecuador earthquake\n\nMr Glas said that at least 77 people had died and 588 had been injured, adding that the figures could rise as a number of affected areas had not yet been reached.\n\nHe called for calm, particularly in the city of Portoviejo, amid reports of a \"lack of public order\", and said that 10,000 troops and 3,500 police had been mobilised for the affected areas.\n\nGabriel Alcivar, mayor of the town of Pedernales, which is close to the epicentre, said: \"We're trying to do the most we can but there's almost nothing we can do.\"\n\nHe said dozens of buildings had been flattened and looting had broken out.\n\n\"This wasn't just a house that collapsed, it was an entire town,\" Mr Alcivar said.\n\nMap [...] Stephan Kuffner, who lives in Quito, says he felt the vibrations for minutes after the quake struck\n\nA man was killed when his car was crushed beneath a collapsed bridge in Guayaquil\n\nThere have been a number of aftershocks, the biggest at 5.6.\n\nThe Pacific Tsunami Warning Centre issued a message, external saying that the threat of a tsunami had now mostly passed and that any remaining risk should be evaluated by local authorities.\n\nHowever, it earlier said tsunami waves reaching 0.3 to one metre above the tide level were possible for some coasts of Ecuador. Any damage that had occurred might not be visible until daylight.\n\nPeople look through rubble after a quake in Ecuador\n\nThe extent of the damage is becoming clear as day breaks [...] \n\nTwo survivors are pulled from a collapsed building in the city of Manta, 17 April\n\nTwo survivors are pulled from a collapsed building in the city of Manta\n\nQuake damage in Manta, Ecuador, 17 April\n\nManta has reported severe damage\n\nQuake damage in Guayaquil, Ecuador, 17 April\n\nBuildings also collapsed in Guayaquil\n\nQuake aftermath in Guayaquil, Ecuador, 17 April\n\nSome people in Guayaquil chose to sleep in parks\n\nQuake damage in Pedernales, Ecuador, 17 April\n\nLooking for survivors in Pedernales. Its mayor said the whole town had collapsed",
+            "score": 0.6027285957144226,
+            "raw_content": null,
+            "id": "4cdcdd-14",
+            "_relevance_score": 10
+          },
+          {
+            "url": "https://adra.org/ecuador-earthquake-adra-response-plans-underway",
+            "title": "Ecuador Earthquake Response Continues | ADRA International",
+            "score": 0.6980979771091501,
+            "content": "# ADRA’s disaster response is into its second week after a devastating earthquake hit the country of Ecuador.\nADRA has also completed the setup of a water purification plant in Jama, that can make 173,000 liters per day of safe drinking water with the support of a private company and in coordination with cluster members and the MIES.\n\n### Earthquake\n\nA 7.8 magnitude earthquake struck off the coast of Ecuador on April 16 with its epicenter in the coastal city of Pedernales. The death toll has been increased to 660, according to the latest official numbers..\n\nThe number of people affected is estimated at 750,000 with almost 23,000 currently being housed in temporary shelter due to damaged or destroyed homes.\n\nEmergency support is critical – please consider an urgent monetary contribution.",
+            "raw_content": null,
+            "id": "5a7f0b-02",
+            "_relevance_score": 9
+          },
+          {
+            "url": "https://www.npr.org/sections/thetwo-way/2016/04/16/474544956/powerful-earthquake-hits-ecuadors-coast-killing-233",
+            "title": "Earthquake In Ecuador Kills 233 : The Two-Way : NPR",
+            "score": 0.6185775503783897,
+            "content": "Accessibility links\n* Keyboard shortcuts for audio player\nEarthquake In Ecuador Kills 233 : The Two-Way A 7.8-magnitude earthquake struck Ecuador's central coast Saturday evening, killing hundreds and devastating entire regions of the country.\n\n## The Two-Way\n\n### International\n\n# Powerful Earthquake Hits Ecuador's Coast, Killing At Least 262\n\nBy\n\nMerrit Kennedy\n\n,\n\nEmma Bowman\n\n \n\nEnlarge this image\n\nA woman cries as she stands next to a house destroyed by the earthquake in the Pacific coastal town of Pedernales, Ecuador, on Sunday.  Dolores Ochoa/AP  hide caption\n\n Dolores Ochoa/AP\n\nA woman cries as she stands next to a house destroyed by the earthquake in the Pacific coastal town of Pedernales, Ecuador, on Sunday.\n\n Dolores Ochoa/AP\n\nUpdated 1:52 a.m. ET Monday: [...] The U.S. Geological Survey\n\nA 7.8-magnitude earthquake struck Ecuador's central coast Saturday evening, killing hundreds and devastating entire regions of the country.\n\nReuters reports that the death toll from the quake currently stands at 246 people, with more than 2,500 injured.\n\n\"The immediate priority is to rescue people in the rubble,\" Rafael Correa, Ecuador's president, said on Twitter.\n\nVolunteers search for survivors in the debris of buildings destroyed by an earthquake in Pedernales, Ecuador, on Sunday.  Dolores Ochoa/AP  hide caption\n\n Dolores Ochoa/AP\n\nThe U.S. Geological Survey reported the quake at 6:58 p.m. local time (7:58 p.m. ET), centered 16 miles southeast of Muisne, a sparsely-populated coastal town. [...] Dolores Ochoa/AP\n\n\"There are villages totally devastated,\" Pedernales' mayor Gabriel Alcivar told a local radio station, the wire service reported. \"What happened here in Pedernales is catastrophic.\"\n\nAlcivar told the BBC that \"looting had broken out\" in the area.\n\nMeanwhile, rescue workers are trying to find survivors in the rubble. The BBC reports that \"helicopters and buses are ferrying troops north but have been hampered by landslides.\" It adds that in some areas, \"people are using their bare hands to try to dig out survivors.\"\n\n\"About 13,500 security force personnel were mobilized to keep order around Ecuador,\" Reuters reports.",
+            "raw_content": null,
+            "id": "752e0e-11",
+            "_relevance_score": 8
+          },
+          {
+            "url": "https://www.bbc.com/news/world-latin-america-36079014",
+            "title": "Ecuador earthquake: At least 413 people confirmed dead - BBC News",
+            "content": "Elsewhere, funerals for some of those killed were held in Portoviejo and Pedernales, two towns that were the worst hit.\n\n\"I fear that figure will go up because we keep on removing rubble,\" a shaken Mr Correa said in a televised address. \"There are signs of life in the rubble, and that is being prioritised.\"\n\nThe quake comes at a time when the oil-producing country is already reeling from the slump in global crude prices.\n\nPedernales, one of Ecuador\"s worst-hit towns, on April 18, 2016 two days after a 7.8-magnitude quake hit the country\n\nHundreds of people are feared to have died in the town of Pedernales\n\nAerial view of Pedernales, one of Ecuador\"s worst-hit towns, taken on April 18, 2016\n\nPedernales was \"devastated\" in the quake, its mayor said [...] \n\nLuis Almagro, the secretary general of the Organization of American States, said some of the group's rarely used emergency funds would be unlocked and given to Ecuador to help it rebuild.\n\nline\n\n## On the scene - Katy Watson, BBC News, El Carmen\n\nRescuers in the town of El Carmen after the Ecuador earthquake - 18 April 2016\n\nAn hour inland from Pedernales, we come across a digger working its way through a mound of rubble. This, we are told, was Joselo's house - or what's left of it. A three-storey building turned to rubble. [...] In Pedernales, close to the epicentre, as many as 400 people are feared dead. Mayor Gabriel Alcivar said the \"entire town\" had been flattened.\n\n\"Pedernales is devastated,\" he told local media. \"Buildings have fallen down, especially hotels where there are lots of tourists staying. There are lots of dead bodies.\n\n\"We're trying to do the most we can but there's almost nothing we can do,\" he added, warning that looting had broken out.\n\nEarthquake zone in EcuadorRelatives mourn the loss of their family members, victims of the 7.8-magnitude earthquake, during a funeral service in Portoviejo, Ecuador, Monday, April 18, 2016\n\nFunerals for some of the victims took place on Monday in Portoviejo\n\nMore than 200 people are now known to have died in the earthquake",
+            "score": 0.7414869,
+            "raw_content": null,
+            "id": "68c223-00",
+            "_relevance_score": 4
+          },
+          {
+            "url": "https://www.ktvu.com/news/350-killed-in-ecuador-earthquake",
+            "title": "350 killed in Ecuador earthquake | KTVU FOX 2",
+            "score": 0.713746563499118,
+            "content": "# 350 killed in Ecuador earthquake\n67192c50-Ecuador Earthquake_1460911883764\n\nPeople search for their belongings amid the debris of their house destroyed by an earthquake in Pedernales, Ecuador, Sunday, April 17, 2016. (AP Photo/Dolores Ochoa)\n\nPEDERNALES, Ecuador (AP) - The strongest earthquake to hit Ecuador in decades flattened buildings and buckled highways along its Pacific coast. At least 350 people had died and rescuers were struggling to reach survivors trapped in the rubble.\n\nThe magnitude-7.8 quake, the strongest to hit Ecuador since 1979, was centered on Ecuador's sparsely populated fishing ports and tourist beaches, 105 miles (170 kilometers) northwest of Quito, the capital. [...] Correa reported the death toll on his official Twitter account while flying back from Rome to deal with the crisis. Officials earlier had reported more than 580 people injured.\n\nVice President Jorge Glas said there were deaths in the cities of Manta, Portoviejo and Guayaquil — all several hundred kilometers (miles) from the center of the quake struck shortly after nightfall Saturday.\n\nIn Pedernales, a town of 40,000 near the quake's epicenter, dozens of scared residents slept in the streets while men equipped with little more than car headlights tried to rescue survivors who could be heard trapped under rubble.\n\n\"We're trying to do the most we can, but there's almost nothing we can do,\" said Gabriel Alcivar, mayor of Pedernales. [...] Officials said shelters had been set up and field hospitals were being deployed in Pedernales and Portoviejo. More than 3,000 packages of food and nearly 8,000 sleeping kits were being delivered. Electricity in Manabi province, the hardest hit, remained mostly down as authorities focused on finding survivors.\n\n\"Compatriots: Unity, strength and prayer,\" Glas told a throng of residents gathered in the streets of Manta as he instructed them on how to look for survivors. \"We need to be quiet so we can hear. We can't use heavy machinery because it can be very tragic for those who are injured.\"",
+            "raw_content": null,
+            "id": "50f56c-01",
+            "_relevance_score": 4
+          },
+          {
+            "url": "https://time.com/4296995/earthquake-ecuador-photos",
+            "title": "Ecuador Earthquake: See Photos of the Destruction",
+            "content": "A woman cries as she stands next to house destroyed by the earthquake in the Pacific coastal town of Pedernales, Ecuador, Sunday, April 17, 2016. The strongest earthquake to hit Ecuador in decades flattened buildings and buckled highways along its Pacifi\n\nA woman cries as she stands next to house destroyed by the earthquake in the Pacific coastal town of Pedernales, Ecuador, on April 17, 2016. Dolores Ochoa—AP\n\nA police officer stands on debris, next to buildings destroyed by an earthquake in Pedernales, Ecuador, Sunday, April 17, 2016. The strongest earthquake to hit Ecuador in decades flattened buildings and buckled highways along its Pacific coast, sending t [...] A body covered by sheet lies next to buildings destroyed by an earthquake in Pedernales, Ecuador, Sunday, April 17, 2016. The strongest earthquake to hit Ecuador in decades flattened buildings and buckled highways along its Pacific coast, sending the And\n\nA body covered by sheet lies next to buildings destroyed by an earthquake in Pedernales, Ecuador, on April 17, 2016. The strongest earthquake to hit Ecuad Dolores Ochoa—AP\n\nTOPSHOT - This picture shows people resting in a park after an earthquake in the city of Guayaquil on April 17, 2016. At least 77 people were killed when a powerful 7.8-magnitude earthquake struck Ecuador, destroying buildings and a bridge and sending te [...] People resting in a park after an earthquake struck the city of Guayaquil, Ecuador, on April 17, 2016. Marcos Pin Mendez—AFP/Getty Images\n\nAdvertisement\n\nEcuador EarthquakeResidents look for survivors in the rubble of a destroyed house sleep in the Pacific coastal town of Pedernales, Ecuador, Sunday, April 17, 2016. The strongest earthquake to hit Ecuador in decades flattened buildings and buckled highway\n\nResidents look for survivors in the rubble of a destroyed house sleep in the Pacific coastal town of Pedernales, Ecuador, on April 17, 2016. Dolores Ochoa—AP",
+            "score": 0.6736154752747414,
+            "raw_content": null,
+            "id": "a63606-04",
+            "_relevance_score": 4
+          },
+          {
+            "url": "https://www.bbc.com/news/world-latin-america-36070407",
+            "title": "Ecuador earthquake: Death toll jumps as search continues - BBC News",
+            "score": 0.667219892885407,
+            "content": "# Ecuador earthquake: Death toll jumps as search continues\nThe quake-hit city of Pedernales (18 April 2016)\n\nMuch of the city of Pedernales was flattened\n\nPresident Correa visited some of the people affected by the disaster after cutting short a visit to Italy to return to his home country.\n\n\"I fear that figure will go up because we keep on removing rubble,\" a shaken Mr Correa said in a televised address. \"There are signs of life in the rubble, and that is being prioritised.\"\n\nThe president warned that the quake will cost Ecuador billions of dollars. It comes at a time when the oil-producing country is already reeling from the slump in global crude prices. [...] Can quakes be predicted?\n\nEarthquake zone in Ecuador\n\nThe magnitude-7.8 quake struck on Saturday evening. Coastal areas in the north-west were closest to the epicentre. There have been about 230 aftershocks across the country.\n\nA state of emergency has been declared and some 10,000 troops and 3,500 police have been deployed in the affected areas.\n\nIn Pedernales, close to the epicentre, as many as 400 people are feared dead. Mayor Gabriel Alcivar said the \"entire town\" had been flattened.\n\n\"Pedernales is devastated. Buildings have fallen down, especially hotels where there are lots of tourists staying. There are lots of dead bodies,\" he told local media.\n\n\"We're trying to do the most we can but there's almost nothing we can do,\" he added, warning that looting had broken out. [...] A resident walks past a collapsed hotel after an earthquake struck off the Pacific coast in Portoviejo (17 April 2016)\n\nResidents in the city of Portoviejo have complained of the stench of decaying bodies\n\nA man carries a mattress in Pedernales (18 April 2016)\n\nMany residents in Pedernales are having to sleep outside\n\nMore than 600 people have been treated for injuries at tents in the town's football stadium, with many others taken by ambulance or helicopter to regional hospitals. The stadium also served as a makeshift morgue, Reuters reported, with at least 90 bodies taken there.\n\nMany residents of the town are due to spend Monday night sleeping outside on mattresses in muggy and tropical conditions and afraid of more aftershocks.",
+            "raw_content": null,
+            "id": "f64e29-05",
+            "_relevance_score": 4
+          }
+        ],
+        "response_time": 3.32,
+        "request_id": "d1dc09a7-8a67-4a66-bc2d-1807cc1f3fef"
+      },
+      "query_used": "厄瓜多尔佩德纳莱斯附近 M7.8 earthquake 2016 Ecuador Pedernales earthquake M7.8 tsunami casualties",
+      "topic": "general",
+      "relevance_note": "（已按事件相关度过滤：16 → 8 条）",
+      "filtered_count": 8,
+      "raw_count": 16,
+      "china_domestic": false
+    },
+    "pager": {
+      "ok": true,
+      "text": "USGS/PAGER（官方快速评估）摘录：M 7.8 - 27 km SSE of Muisne, Ecuador（M7.8，2016-04-16T23:58:36Z）\n- PAGER 警报等级（alertlevel）：orange\n说明：PAGER 为快速估计，可能随模型与数据更新而变化；适合作为新闻叙事与背景约束的官方基准之一。",
+      "event": {
+        "title": "M 7.8 - 27 km SSE of Muisne, Ecuador",
+        "place": "27 km SSE of Muisne, Ecuador",
+        "time_utc": "2016-04-16T23:58:36Z",
+        "magnitude": 7.8,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us20005j32",
+        "detail_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us20005j32&format=geojson"
+      },
+      "pager": {
+        "alertlevel": "orange",
+        "estimated_fatalities": null,
+        "estimated_economic_losses": null,
+        "exposures": null,
+        "source": "usgs_pager_product"
+      },
+      "has_pager": true,
+      "query": {
+        "format": "geojson",
+        "latitude": 0.38,
+        "longitude": -79.92,
+        "maxradiuskm": 150.0,
+        "starttime": "2016-04-16T00:00:00Z",
+        "endtime": "2016-04-19T23:59:59Z",
+        "orderby": "magnitude",
+        "limit": 25,
+        "minmagnitude": 7.3
+      },
+      "source": "usgs_event_api",
+      "domestic_china": false
+    },
+    "tri": {
+      "ok": false,
+      "disabled": true,
+      "ablation": "tri_checker",
+      "text": "消融条件：未执行三方对齐与置信度评估。",
+      "error": "ablation_disabled"
+    }
+  }
+}

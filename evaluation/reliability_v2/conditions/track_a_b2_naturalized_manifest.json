@@ -1,0 +1,12 @@
+{
+  "protocol_id": "EQ-RELIABILITY-ALIGN-V2",
+  "stage": "track_a_b2_naturalized",
+  "created_at": "2026-12-23T18:48:26",
+  "n_rows": 20,
+  "condition": "B2",
+  "variant": "naturalized_v1",
+  "note": "Removes explicit conflict meta-cues from B2 while preserving two attributed conflicting claims.",
+  "base_condition_sha256": "ec887d7845bf2b422e08d710f1f826a51700a581b6ed85017385c91c1cf03f71",
+  "file": "evaluation/reliability_v2/conditions/track_a_b2_naturalized_conditions.jsonl",
+  "sha256": "70a67766e4850fd7cc4d087e3649a8e0bcadf40122e4adc8199ba3844e32b2b1"
+}

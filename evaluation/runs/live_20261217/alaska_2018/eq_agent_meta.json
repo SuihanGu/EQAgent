@@ -1,0 +1,471 @@
+{
+  "ran_at": "2026-12-30T10:12:51",
+  "elapsed_s": 447.57,
+  "raw": {
+    "ablation": {
+      "disabled_sources": [],
+      "use_tri_checker": false
+    },
+    "region": {
+      "is_domestic_china": false,
+      "reason": "wiki_mode=global"
+    },
+    "wiki": {
+      "ok": true,
+      "scope": "magnitude_only",
+      "source_title": "USGS ComCat (local)",
+      "text": "数据源：USGS ComCat（本地缓存）\n范围模式：magnitude_only\n2026-12-18 12:54:45 | M7.1 | East of Hokkaido, Japan\n2026-02-22 16:57:46 | M7.1 | 57 km NNW of Kota Belud, Malaysia\n2025-01-07 01:05:16 | M7.1 | 2025 Southern Tibetan Plateau Earthquake\n2024-08-08 07:42:55 | M7.1 | 2024 Hyuganada Sea, Japan Earthquake\n2024-07-11 02:13:18 | M7.1 | 106 km WSW of Sangay, Philippines\n2023-12-07 12:56:30 | M7.1 | 118 km S of Isangel, Vanuatu\n2023-11-08 04:53:49 | M7.1 | Banda Sea\n2023-08-28 19:55:30 | M7.1 | 180 km NNE of Gili Air, Indonesia",
+      "rows": [
+        {
+          "date": "2026-12-18 12:54:45",
+          "magnitude": 7.1,
+          "deaths": "—",
+          "location": "East of Hokkaido, Japan",
+          "notes_excerpt": "mww · 深度 79.744km"
+        },
+        {
+          "date": "2026-02-22 16:57:46",
+          "magnitude": 7.1,
+          "deaths": "—",
+          "location": "57 km NNW of Kota Belud, Malaysia",
+          "notes_excerpt": "mww · 深度 629km"
+        },
+        {
+          "date": "2025-01-07 01:05:16",
+          "magnitude": 7.1,
+          "deaths": "—",
+          "location": "2025 Southern Tibetan Plateau Earthquake",
+          "notes_excerpt": "mww · 深度 10km"
+        },
+        {
+          "date": "2024-08-08 07:42:55",
+          "magnitude": 7.1,
+          "deaths": "—",
+          "location": "2024 Hyuganada Sea, Japan Earthquake",
+          "notes_excerpt": "mww · 深度 24km"
+        },
+        {
+          "date": "2024-07-11 02:13:18",
+          "magnitude": 7.1,
+          "deaths": "—",
+          "location": "106 km WSW of Sangay, Philippines",
+          "notes_excerpt": "mww · 深度 639.503km"
+        },
+        {
+          "date": "2023-12-07 12:56:30",
+          "magnitude": 7.1,
+          "deaths": "—",
+          "location": "118 km S of Isangel, Vanuatu",
+          "notes_excerpt": "mww · 深度 48km"
+        },
+        {
+          "date": "2023-11-08 04:53:49",
+          "magnitude": 7.1,
+          "deaths": "—",
+          "location": "Banda Sea",
+          "notes_excerpt": "mww · 深度 6km"
+        },
+        {
+          "date": "2023-08-28 19:55:30",
+          "magnitude": 7.1,
+          "deaths": "—",
+          "location": "180 km NNE of Gili Air, Indonesia",
+          "notes_excerpt": "mww · 深度 500km"
+        }
+      ],
+      "llm_notes": null
+    },
+    "building": {
+      "ok": true,
+      "text": "OpenStreetMap 建筑要素（way/relation，center+tags）共 70314 个，查询圆半径内 building=* 标签占比见下。\nbuilding 标签 Top：yes 52190（74.22%），residential 8766（12.47%），house 4285（6.09%），static_caravan 2054（2.92%），shed 417（0.59%），apartments 357（0.51%），semidetached_house 302（0.43%），garage 240（0.34%），detached 227（0.32%），retail 201（0.29%），hangar 162（0.23%），commercial 143（0.2%）\nbuilding:material Top：glass(1)，steel(1)\n含 building:levels 的要素 505 个，层数均值(近似) 2.33。\n说明：OSM 为众包数据，覆盖与标签完整度因地而异；宜与新闻报道中的破坏描述对照叙事一致性，而非直接等同工程调查。",
+      "n": 70314,
+      "counts": {
+        "yes": 52190,
+        "office": 61,
+        "university": 36,
+        "hangar": 162,
+        "train_station": 2,
+        "transportation": 3,
+        "industrial": 55,
+        "school": 107,
+        "bunker": 28,
+        "hotel": 14,
+        "civic": 5,
+        "commercial": 143,
+        "apartments": 357,
+        "garages": 72,
+        "garage": 240,
+        "retail": 201,
+        "terminal": 3,
+        "warehouse": 25,
+        "wall": 1,
+        "parking": 9,
+        "sports_hall": 3,
+        "residential": 8766,
+        "government": 3,
+        "church": 23,
+        "railway_shed": 2,
+        "storage_tank": 70,
+        "roof": 139,
+        "semidetached_house": 302,
+        "tent": 1,
+        "cathedral": 2,
+        "hospital": 29,
+        "house": 4285,
+        "no": 5,
+        "amphitheatre": 1,
+        "restaurant": 1,
+        "cinema": 1,
+        "cabin": 5,
+        "detached": 227,
+        "service": 2,
+        "greenhouse": 32,
+        "bridge": 1,
+        "terrace": 108,
+        "shed": 417,
+        "stadium": 3,
+        "monastery": 1,
+        "static_caravan": 2054,
+        "gazebo": 1,
+        "dormitory": 22,
+        "public": 2,
+        "grandstand": 9,
+        "recreation center": 1,
+        "carport": 45,
+        "sports_centre": 2,
+        "ruins": 7,
+        "kindergarten": 1,
+        "pavilion": 2,
+        "hut": 3,
+        "barn": 1,
+        "kiosk": 1,
+        "construction": 7,
+        "university;dormitory": 1,
+        "yes;religious": 1,
+        "church;yes": 1,
+        "roof;yes": 7,
+        "roof;retail": 1,
+        "yes;roof": 1,
+        "yes;retail": 1
+      },
+      "percentages": {
+        "yes": 74.22,
+        "office": 0.09,
+        "university": 0.05,
+        "hangar": 0.23,
+        "train_station": 0.0,
+        "transportation": 0.0,
+        "industrial": 0.08,
+        "school": 0.15,
+        "bunker": 0.04,
+        "hotel": 0.02,
+        "civic": 0.01,
+        "commercial": 0.2,
+        "apartments": 0.51,
+        "garages": 0.1,
+        "garage": 0.34,
+        "retail": 0.29,
+        "terminal": 0.0,
+        "warehouse": 0.04,
+        "wall": 0.0,
+        "parking": 0.01,
+        "sports_hall": 0.0,
+        "residential": 12.47,
+        "government": 0.0,
+        "church": 0.03,
+        "railway_shed": 0.0,
+        "storage_tank": 0.1,
+        "roof": 0.2,
+        "semidetached_house": 0.43,
+        "tent": 0.0,
+        "cathedral": 0.0,
+        "hospital": 0.04,
+        "house": 6.09,
+        "no": 0.01,
+        "amphitheatre": 0.0,
+        "restaurant": 0.0,
+        "cinema": 0.0,
+        "cabin": 0.01,
+        "detached": 0.32,
+        "service": 0.0,
+        "greenhouse": 0.05,
+        "bridge": 0.0,
+        "terrace": 0.15,
+        "shed": 0.59,
+        "stadium": 0.0,
+        "monastery": 0.0,
+        "static_caravan": 2.92,
+        "gazebo": 0.0,
+        "dormitory": 0.03,
+        "public": 0.0,
+        "grandstand": 0.01,
+        "recreation center": 0.0,
+        "carport": 0.06,
+        "sports_centre": 0.0,
+        "ruins": 0.01,
+        "kindergarten": 0.0,
+        "pavilion": 0.0,
+        "hut": 0.0,
+        "barn": 0.0,
+        "kiosk": 0.0,
+        "construction": 0.01,
+        "university;dormitory": 0.0,
+        "yes;religious": 0.0,
+        "church;yes": 0.0,
+        "roof;yes": 0.01,
+        "roof;retail": 0.0,
+        "yes;roof": 0.0,
+        "yes;retail": 0.0
+      },
+      "building_tag_top": [
+        [
+          "yes",
+          52190
+        ],
+        [
+          "residential",
+          8766
+        ],
+        [
+          "house",
+          4285
+        ],
+        [
+          "static_caravan",
+          2054
+        ],
+        [
+          "shed",
+          417
+        ],
+        [
+          "apartments",
+          357
+        ],
+        [
+          "semidetached_house",
+          302
+        ],
+        [
+          "garage",
+          240
+        ],
+        [
+          "detached",
+          227
+        ],
+        [
+          "retail",
+          201
+        ],
+        [
+          "hangar",
+          162
+        ],
+        [
+          "commercial",
+          143
+        ],
+        [
+          "roof",
+          139
+        ],
+        [
+          "terrace",
+          108
+        ],
+        [
+          "school",
+          107
+        ],
+        [
+          "garages",
+          72
+        ],
+        [
+          "storage_tank",
+          70
+        ],
+        [
+          "office",
+          61
+        ],
+        [
+          "industrial",
+          55
+        ],
+        [
+          "carport",
+          45
+        ]
+      ],
+      "building_material_top": [
+        [
+          "glass",
+          1
+        ],
+        [
+          "steel",
+          1
+        ]
+      ],
+      "building_levels_tagged": 505,
+      "building_levels_mean": 2.3336633663366335,
+      "bbox": {
+        "south": 61.12477477477478,
+        "west": -150.4297497817744,
+        "north": 61.575225225225225,
+        "east": -149.4902502182256
+      },
+      "overpass_url": "https://overpass-api.de/api/interpreter",
+      "overpass_tried": [
+        {
+          "url": "https://overpass.openstreetmap.fr/api/interpreter",
+          "attempt": 0,
+          "ok": false,
+          "error": "HTTPSConnectionPool(host='overpass.openstreetmap.fr', port=443): Read timed out."
+        },
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "attempt": 0,
+          "ok": true
+        }
+      ],
+      "source": "openstreetmap_overpass",
+      "selected_source": "osm",
+      "local_fallback_note": "本地 CSV 无覆盖，已自动使用 OSM（半径 25.0 km）"
+    },
+    "news": {
+      "ok": true,
+      "text": "- 2018 Anchorage earthquake [相关度 16]\n  # 2018 Anchorage earthquake Magnitude 7.1 earthquake in Alaska, US - UTC time: 2018-11-30 17:29:29 - ISC event: 616643636 - USGS-ANSS: ComCat - Local date: November 30, 2018 - Local time: 08:29:28 AKST - Magnitude: 7.1 Mww - Depth: 46.7 km (29.0 mi) - Epicenter: 61°20′46″N 149°57\n  https://en.wikipedia.org/wiki/2018_Anchorage_earthquake\n- Alaska Earthquake: 6.7 Magnitude Hits Anchorage; Tsunami Warning - Bloomberg [相关度 16]\n  # Back-to-back Earthquakes Shatter Roads And Windows in Alaska A car is trapped on a collapsed section of an offramp in Anchorage on Nov. 30, 2018. Photographer: Dan Joling/AP Photo This article is for subscribers only. Anchorage, Alaska (AP) -- Back-to-back earthquakes measu\n  https://www.bloomberg.com/news/articles/2018-11-30/urgent-6-7-magnitude-earthquake-rocks-buildings-in-anchorage\n- 2018 Anchorage earthquake - Simple English Wikipedia, the free encyclopedia [相关度 13]\n  # 2018 Anchorage earthquake Appearance move to sidebar hide Coordinates: 61°20′46″N 149°57′18″W﻿ / ﻿61.346°N 149.955°W﻿ / 61.346; -149.955 From Simple English Wikipedia, the free encyclopedia 2018 Anchorage earthquake 2018 Anchorage earthquake is located in Alaska \\ Map c\n  https://simple.wikipedia.org/wiki/2018_Anchorage_earthquake\n- 2018 Anchorage earthquake - Wikipedia [相关度 11]\n  # 2018 Anchorage earthquake 2018 Anchorage earthquake Damage to the Glenn Highway 2018 Anchorage earthquake is located in Alaska2018 Anchorage earthquake Location within Alaska UTC time ISC event USGS-ANSS Local date Local time Magnitude Depth Epicenter61°20′46″N 149°5\n  https://en.wikipedia.org/wiki/2018%20Anchorage%20earthquake\n- Massive Earthquake Hit Alaska, but the Risk of a Tsunami Subsides – Mother Jones [相关度 10]\n  # Massive Earthquake Hit Alaska, but the Risk of a Tsunami Subsides ## Here are some shocking images from the aftermath of a 7.0 quake. Earthquake activity recorder from November 14-30, 2018. An intense earthquake struck the Anchorage area Friday morning, causing severe shaking a\n  https://www.motherjones.com/environment/2018/11/massive-earthquake-hit-alaska-but-the-risk-of-a-tsunami-subsides\n- Alaska earthquake: Anchorage rocked by aftershocks [相关度 10]\n  # Alaska earthquake: Anchorage rocked by aftershocks A major 7.0 magnitude earthquake has struck Alaska, causing people to run from buildings and briefly prompting a tsunami alert for coastal areas. The quake was centred about seven miles (11km) north of Anchorage, the largest c\n  https://www.bbc.com/news/world-us-canada-46403405\n- 7.0 magnitude earthquake hits Alaska, damaging homes and roads [相关度 10]\n  IE 11 is not supported. For an optimal experience visit our site on another browser. # 7.0 magnitude earthquake hits Alaska, damaging homes and roads Videos posted to social media showed students taking shelter under desks and grocery store items knocked off shelves. Get more\n  https://www.nbcnews.com/news/us-news/earthquake-hits-alaska-triggering-tsunami-warning-n942256\n- Anchorage M7.1: What we know so far | Alaska Earthquake Center [相关度 9]\n  The shakemap from the magnitude 7.1 mainshock shows the intensity of shaking across the regionThis is 30 seconds of east-west shaking across Anchorageground motion visualization for the first hour after the earthquake Updated December 2, 2018 A magnitude 7.1 earthquake struck j\n  http://earthquake.alaska.edu/anchorage-m71-what-we-know-so-far",
+      "raw": {
+        "query": "美国阿拉斯加州安克雷奇附近 M7.1 earthquake 2018 Anchorage Alaska earthquake M7.1 tsunami casualties",
+        "follow_up_questions": null,
+        "answer": null,
+        "images": [],
+        "results": [
+          {
+            "url": "https://en.wikipedia.org/wiki/2018_Anchorage_earthquake",
+            "title": "2018 Anchorage earthquake",
+            "score": 0.7251623,
+            "content": "# 2018 Anchorage earthquake\nMagnitude 7.1 earthquake in Alaska, US\n- UTC time: 2018-11-30 17:29:29\n- ISC event: 616643636\n- USGS-ANSS: ComCat\n- Local date: November 30, 2018\n- Local time: 08:29:28 AKST\n- Magnitude: 7.1 Mww\n- Depth: 46.7 km (29.0 mi)\n- Epicenter: 61°20′46″N 149°57′18″W﻿ / ﻿61.346°N 149.955°W\n- Type: Dip-slip (normal)\n- Areas affected: Alaska\n- Max. intensity: MMI VIII (Severe)\n- Peak acceleration: 0.474 g\n- Aftershocks: 2,455 (As of January 1, 2020)\n- Casualties: 117 injured [...] \nUSGS Shakemap for the event\n\nOn November 30, 2018, at 8:29 a.m. AKST (17:29 UTC), a magnitude 7.1 earthquake hit Anchorage in Southcentral Alaska. The earthquake's epicenter was near Point Mackenzie, about 10 miles (16 km) north of Anchorage, and occurred at a depth of 29 miles (47 km). It was followed six minutes later by a magnitude 5.7 aftershock centered 2.5 miles (4.0 km) north-northwest of the municipality. The earthquake could be felt as far away as Fairbanks.\n\nThe National Tsunami Warning Center—itself located inside the quake zone, in Palmer, Alaska, 42 miles (68 km) northeast of Anchorage—issued tsunami warnings for nearby coastal areas, including Cook Inlet and the Kenai Peninsula, but they were lifted shortly after. [...] \n## Damage\nSevere damage to several buildings and a highway overpass near Ted Stevens Anchorage International Airport was reported. There were no fatalities, but at least 117 people were injured, mostly for minor injuries such as cuts, bruises or anxiety. Some suffered broken bones, and one resident suffered serious smoke inhalation while trying to put out a post-quake fire at his home. The Kenai Peninsula Borough School District reported that all students were safe.\n\nLandings at three airports were temporarily affected by the earthquake: the Ted Stevens International Airport, Merrill Field Airport and Joint Base Elmendorf–Richardson. The Anchorage Police Department reported major infrastructure damage across the city. Liquefaction was reported.",
+            "raw_content": null,
+            "id": "a1b800-00",
+            "_relevance_score": 16
+          },
+          {
+            "url": "https://www.bloomberg.com/news/articles/2018-11-30/urgent-6-7-magnitude-earthquake-rocks-buildings-in-anchorage",
+            "title": "Alaska Earthquake: 6.7 Magnitude Hits Anchorage; Tsunami Warning - Bloomberg",
+            "score": 0.5750647151142052,
+            "content": "# Back-to-back Earthquakes Shatter Roads And Windows in Alaska\nA car is trapped on a collapsed section of an offramp in Anchorage on Nov. 30, 2018.\n\nPhotographer: Dan Joling/AP Photo\n\nThis article is for\n\nsubscribers only.\n\nAnchorage, Alaska (AP) -- Back-to-back earthquakes measuring 7.0 and 5.7 shattered highways and rocked buildings Friday in Anchorage and the surrounding area, sending people running into the streets and briefly triggering a tsunami warning for islands and coastal areas south of the city.\n\nNo tsunami arrived and there were no immediate reports of deaths or serious injuries.",
+            "raw_content": null,
+            "id": "bf3548-06",
+            "_relevance_score": 16
+          },
+          {
+            "url": "https://simple.wikipedia.org/wiki/2018_Anchorage_earthquake",
+            "title": "2018 Anchorage earthquake - Simple English Wikipedia, the free encyclopedia",
+            "score": 0.577122127278761,
+            "content": "# 2018 Anchorage earthquake\nAppearance\n\nmove to sidebar hide\n\nCoordinates: 61°20′46″N 149°57′18″W﻿ / ﻿61.346°N 149.955°W﻿ / 61.346; -149.955\n\nFrom Simple English Wikipedia, the free encyclopedia\n\n2018 Anchorage earthquake\n\n2018 Anchorage earthquake is located in Alaska  \n\\\n\nMap credit\n\n2018 Anchorage earthquake\n\nUTC time2018-11-30 17:29:29\n\nISC event614401515\n\nUSGS-ANSSComCat\n\nLocal dateNovember 30, 2018\n\nLocal time08:29:28 AKST\n\nMagnitude7.1 Mww[\\[1\\]](#cite_note-Upgrade-1)\n\nDepth46.7 km (29.0 mi)\n\nEpicenter61°20′46″N 149°57′18″W﻿ / ﻿61.346°N 149.955°W﻿ / 61.346; -149.955\n\nTypeDip-slip (normal)\n\nAreas affectedAlaska\n\nMax. intensityVIII (Severe) [...] \n\nOn November 30, 2018, at 8:29 AKST (17:29 UTC), a magnitude 7.0 earthquake hit Anchorage, Alaska.[\\[2\\]](#cite_note-2) The earthquake's epicenter was near Joint Base Elmendorf–Richardson, about 10 miles (16 km) north of the city.\n\nIt was followed by a 5.7 aftershock epicentered 2.5 miles (4.0 km) north-northwest of the city.[\\[3\\]](#cite_note-AP-3)[\\[4\\]](#cite_note-4) There were a total of 40 aftershocks. The earthquake could be felt as far as Fairbanks.[\\[5\\]](#cite_note-:0-5)\n\nSevere damage to several buildings and a highway overpass near Ted Stevens Anchorage International Airport have been reported.[\\[6\\]](#cite_note-6) There are no casualties reported so far.[\\[7\\]](#cite_note-7)\n\nA [t",
+            "raw_content": null,
+            "id": "ff0dc1-05",
+            "_relevance_score": 13
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/2018%20Anchorage%20earthquake",
+            "title": "2018 Anchorage earthquake - Wikipedia",
+            "score": 0.7148253801793008,
+            "content": "# 2018 Anchorage earthquake\n2018 Anchorage earthquake\n\nDamage to the Glenn Highway\n\n2018 Anchorage earthquake is located in Alaska2018 Anchorage earthquake\n\nLocation within Alaska\n\nUTC time\n\nISC event\n\nUSGS-ANSS\n\nLocal date\n\nLocal time\n\nMagnitude\n\nDepth\n\nEpicenter61°20′46″N 149°57′18″W﻿ / ﻿61.346°N 149.955°W\n\nTypeDip-slip (normal)\n\nAreas affectedAlaska\n\nMax. intensityMMI VIII (Severe)\n\nPeak acceleration0.474 g[\\[2\\]](#cite_note-GEER-2)\n\nAftershocks2,455 (As of January 1, 2020)[\\[3\\]](#cite_note-3) \n\nCasualties117 injured[\\[4\\]](#cite_note-4) [...] \n\nOn November 30, 2018, at 8:29 a.m. AKST (17:29 UTC), a magnitude 7.1[\\[1\\]](#cite_note-Upgrade-1) earthquake hit Anchorage in Southcentral Alaska.[\\[5\\]](#cite_note-USGS-5) The earthquake's epicenter was near Point Mackenzie, about 10 miles (16 km) north of Anchorage, and occurred at a depth of 29 miles (47 km). It was followed six minutes later by a magnitude 5.7 aftershock centered 2.5 miles (4.0 km) north-northwest of the municipality.[\\[6\\]](#cite_note-AP-6)[\\[7\\]](#cite_note-7) The earthquake could be felt as far away as Fairbanks.[\\[8\\]](#cite_note-:0-8) [...] \n## Damage\n[edit]\n\nSevere damage to several buildings and a highway overpass near Ted Stevens Anchorage International Airport was reported.[\\[15\\]](#cite_note-15) There were no fatalities, but at least 117 people were injured, mostly for minor injuries such as cuts, bruises or anxiety. Some suffered broken bones, and one resident suffered serious smoke inhalation while trying to put out a post-quake fire at his home.[\\[16\\]](#cite_note-16) The Kenai Peninsula Borough School District reported that all students were safe.[\\[17\\]](#cite_note-CNN-17)\n\nLandings at three airports were temporarily affected by the earthquake: the Ted Stevens International Airport, Merrill Field Airport and Joint Base Elmendorf–Richardson.",
+            "raw_content": null,
+            "id": "bc10ea-02",
+            "_relevance_score": 11
+          },
+          {
+            "url": "https://www.motherjones.com/environment/2018/11/massive-earthquake-hit-alaska-but-the-risk-of-a-tsunami-subsides",
+            "title": "Massive Earthquake Hit Alaska, but the Risk of a Tsunami Subsides – Mother Jones",
+            "score": 0.5803633134294541,
+            "content": "# Massive Earthquake Hit Alaska, but the Risk of a Tsunami Subsides\n## Here are some shocking images from the aftermath of a 7.0 quake.\nEarthquake activity recorder from November 14-30, 2018. An intense earthquake struck the Anchorage area Friday morning, causing severe shaking and damage and triggering fears of a tsunami. The magnitude-7 quake occurred at 8:29 a.m., local time, the epicenter just north of Anchorage. UAF Quake Center/ZUMA\n\nGet your news from a source that’s not owned and controlled by oligarchs. Sign up for the free Mother Jones Daily.\n\nThis story was originally published by HuffPost. It appears here as part of the Climate Desk collaboration.\n\nResidents of Anchorage, Alaska, are assessing the damage from a massive earthquake that struck Friday morning and are breathing a sigh of relief after officials canceled tsunami warnings. [...] > KTVA’s newsroom felt the blow of the earthquake this morning. #anchorage #alaska #earthquake #weather pic.twitter.com/d1SaxriGw9\n>\n> — Cassie Schirm (@cassieschirmtv) November 30, 2018\n\nOther shocking photos and videos show collapsed roads with cars stranded on them, including these near the Ted Stevens Anchorage International Airport:\n\n> The northbound onramp for International Airport Rd. at Minnesota Blvd. collapsed Friday morning during the earthquake.  pic.twitter.com/FzMWpETXb4\n>\n> — Anchorage Daily News (@adndotcom) November 30, 2018\n\n> 7.2 earthquake here in Anchorage, Alaska. This is a video my dad took from the Minnesota exit ramp from international. 😰😰 pic.twitter.com/1yOGj3yz9q\n>\n> — sarah m (@sarahh\\_mars) November 30, 2018 [...] Officials canceled a tsunami warning posted for the Cook Inlet and southern Kenai Peninsula near Anchorage. The National Weather Service had warned residents in Kodiak and Seward that tsunami activity could start just an hour after the earthquake struck.\n\nA 7.0 quake can be highly dangerous. The 1989 Loma Prieta earthquake in San Francisco was measured at magnitude 6.9 and killed 63 people, and the 1994 magnitude 6.7 Northridge earthquake in Southern California killed 57―though both quakes struck areas more populous than Anchorage.\n\nA National Weather Service employee on duty in Anchorage during the temblor called it “the scariest earthquake I have ever been in.”",
+            "raw_content": null,
+            "id": "9a0b04-04",
+            "_relevance_score": 10
+          },
+          {
+            "url": "https://www.bbc.com/news/world-us-canada-46403405",
+            "title": "Alaska earthquake: Anchorage rocked by aftershocks",
+            "content": "# Alaska earthquake: Anchorage rocked by aftershocks\nA major 7.0 magnitude earthquake has struck Alaska, causing people to run from buildings and briefly prompting a tsunami alert for coastal areas.\n\nThe quake was centred about seven miles (11km) north of Anchorage, the largest city in the state, according to the US Geological Survey (USGS).\n\nA series of aftershocks was recorded following the initial shock, which had a depth of 40.9km, the USGS said.\n\nAround 300,000 people live in Anchorage with 100,000 in the surrounding area.\n\nMap shows Anchorage in Alaska-nc\n\nThe earthquake was reported at 08.29 local time (17.29 GMT), the USGS added. One of the more powerful aftershocks that followed minutes later had a magnitude of 5.7. [...] So far, officials have registered 40 aftershocks: 10 with magnitudes above 4.0 and three with magnitudes above 5.0, the Alaska Earthquake Center reported.\n\n\"The aftershocks are nerve-wracking, but we want to stress that they are what we would expect for an earthquake like this,\" the centre said in a tweet.\n\n#### Allow X content?\n\n‘accept and continue’.\n\nPresentational white space\n\nThe quake was picked up by seismometers across the country in Boston, thousands of miles away.\n\nA tsunami warning issued for the Cook Inlet and southern Kenai Peninsula regions was later cancelled.\n\nAlaska's Governor Bill Walker has issued a declaration of disaster.\n\n#### Allow X content?\n\n‘accept and continue’.\n\nPresentational white space\n\n#### Allow X content?\n\n‘accept and continue’. [...] There are currently no reports of casualties.\n\nCBS News Newsroom with ceiling tiles fallen and broken computersCBS News\n\nPolice and fire teams are co-ordinating with Alaska State Troopers and National Guard, according to police chief Justin Doll.\n\nAround 10,000 residents are currently without power and there have been some reports of building and bridge collapses.\n\n\"Some of the damage is more obvious; some parts of the highway have sunken in and completely disappeared,\" Chief Doll said. \"We are assessing that - significant damage that will probably take a long time to repair.\"\n\nFootage and images posted on social media showed products scattered across floors of supermarkets with shelves collapsed and lighting damaged.\n\n#### Allow X content?\n\n‘accept and continue’.",
+            "score": 0.47709414396451966,
+            "raw_content": null,
+            "id": "70c948-11",
+            "_relevance_score": 10
+          },
+          {
+            "url": "https://www.nbcnews.com/news/us-news/earthquake-hits-alaska-triggering-tsunami-warning-n942256",
+            "title": "7.0 magnitude earthquake hits Alaska, damaging homes and roads",
+            "content": "IE 11 is not supported. For an optimal experience visit our site on another browser.\n\n# 7.0 magnitude earthquake hits Alaska, damaging homes and roads\n\nVideos posted to social media showed students taking shelter under desks and grocery store items knocked off shelves.\n\nGet more newson\n\nAdd NBC News to Google\n\nBy Janelle Griffith\n\nA 7.0 magnitude earthquake that hit Alaska on Friday shook buildings, damaged highways and prompted a tsunami warning that was later canceled.\n\nThe quake hit about eight miles north of Anchorage, the most populous city in the state, at 8:30 a.m. local time, according to the U.S. Geological Survey.\n\nVideos posted to social media showed students taking shelter under desks and grocery store items knocked off shelves. [...] Gov. Bill Walker issued a disaster declaration and said the Trump administration’s response was \"tremendous.\"\n\nWe apologize, this video has expired.\n\nMajor earthquake hits near Anchorage, Alaska, briefly triggering tsunami warning\n\n01:41\n\n\"There is major infrastructure damage across Anchorage,\" the Anchorage Police Department said in a statement. \"Many homes and buildings are damaged. Many roads and bridges are closed.”\n\nThere were no reports of deaths. The USGS estimated there was a low probability of fatalities because most people in the region live in structures that can withstand an earthquake.\n\n\"We have a lot to be thankful for,\" Walker said, adding that \"building codes mean something.\"\n\nMuch of the damage occurred in transportation infrastructure, he said. [...] Lisa Demer was also at work, on the sixth floor of the Wells Fargo Building in midtown Anchorage, when the earthquake hit. Her office was evacuated and had to rely on emergency power afterward.\n\n\"It was violent,\" said Demer, a 23-year Alaska resident, in a phone call with NBC News from her home on the west side of Anchorage near the airport. \"I've felt a lot of earthquakes. Some, you stop and freeze in place. This one, there was no doubt that it was gigantic and scary.\"\n\nThe earthquake’s aftershocks, she said, were frightening and frequent; she said she felt about a dozen.\n\nA worker looks at a stranded vehicle on a collapsed roadway near the airport after an earthquake in Anchorage, Alaska on November 30, 2018.Nathaniel Wilder / Reuters",
+            "score": 0.4601561102104038,
+            "raw_content": null,
+            "id": "c997cd-14",
+            "_relevance_score": 10
+          },
+          {
+            "url": "http://earthquake.alaska.edu/anchorage-m71-what-we-know-so-far",
+            "title": "Anchorage M7.1: What we know so far | Alaska Earthquake Center",
+            "content": "The shakemap from the magnitude 7.1 mainshock shows the intensity of shaking across the regionThis is 30 seconds of east-west shaking across Anchorageground motion visualization for the first hour after the earthquake\n\nUpdated December 2, 2018\n\nA magnitude 7.1 earthquake struck just seven miles north of Anchorage at 8:29am on Friday morning, at a depth of about 27 miles. The earthquake caused power outages, damage to roads and buildings, and closures of schools, businesses and government offices. There is no official count of casualties yet, but hospitals reported receiving two patients with life-threatening injuries and dozens of less serious cases, including broken bones, injuries from falls, and lacerations from broken glass. There have been no reported deaths. [...] This was the largest earthquake to strike near Anchorage since the 2016 M7.1 Iniskin earthquake. Because this quake was so much closer, the impacts to Anchorage and Mat-Su were far more severe and widespread. In the first hours, the picture was unclear but damage reports incuded the following:\n\nThose are just representative examples of the early reports. Meanwhile, the Anchorage School District asked parents to pick up their children if possible, and students at some schools were moved to other locations that have power. State offices closed for the day, and the railroad and TAPS both shut down for safety inspections. TAPS found no damage and resumed operations. The railroad found heavy damage and remains shut down at the time of this update. [...] The strongest aftershock, a magnitude 5.7 just three miles north of Anchorage, struck six minutes after the mainshock. As of this update, there have been over 1,400 recorded aftershocks including 17 with magnitudes greater than 4. We have not identified a foreshock for this earthquake.\n\nHere is the initial USGS aftershock forecast:\n\nNote: On March 8, we revised the magnitude of the November 30 Anchorage earthquake upward, from 7.0 to 7.1. This piece has been edited to reflect that revision.",
+            "score": 0.7166015122355401,
+            "raw_content": null,
+            "id": "bf2a5f-01",
+            "_relevance_score": 9
+          }
+        ],
+        "response_time": 2.82,
+        "request_id": "7e6e466b-9dd0-433f-b7b9-baa83f5b314a"
+      },
+      "query_used": "美国阿拉斯加州安克雷奇附近 M7.1 earthquake 2018 Anchorage Alaska earthquake M7.1 tsunami casualties",
+      "topic": "general",
+      "relevance_note": "（已按事件相关度过滤：16 → 8 条）",
+      "filtered_count": 8,
+      "raw_count": 16,
+      "china_domestic": false
+    },
+    "pager": {
+      "ok": true,
+      "text": "USGS/PAGER（官方快速评估）摘录：M 7.1 - 1 km SE of Point MacKenzie, Alaska（M7.1，2018-11-30T17:29:29Z）\n- PAGER 警报等级（alertlevel）：orange\n说明：PAGER 为快速估计，可能随模型与数据更新而变化；适合作为新闻叙事与背景约束的官方基准之一。",
+      "event": {
+        "title": "M 7.1 - 1 km SE of Point MacKenzie, Alaska",
+        "place": "1 km SE of Point MacKenzie, Alaska",
+        "time_utc": "2018-11-30T17:29:29Z",
+        "magnitude": 7.1,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ak018fcnsk91",
+        "detail_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=ak018fcnsk91&format=geojson"
+      },
+      "pager": {
+        "alertlevel": "orange",
+        "estimated_fatalities": null,
+        "estimated_economic_losses": null,
+        "exposures": null,
+        "source": "usgs_pager_product"
+      },
+      "has_pager": true,
+      "query": {
+        "format": "geojson",
+        "latitude": 61.35,
+        "longitude": -149.96,
+        "maxradiuskm": 150.0,
+        "starttime": "2018-11-29T00:00:00Z",
+        "endtime": "2018-12-02T23:59:59Z",
+        "orderby": "magnitude",
+        "limit": 25,
+        "minmagnitude": 6.6
+      },
+      "source": "usgs_event_api",
+      "domestic_china": false
+    },
+    "tri": {
+      "ok": false,
+      "disabled": true,
+      "ablation": "tri_checker",
+      "text": "消融条件：未执行三方对齐与置信度评估。",
+      "error": "ablation_disabled"
+    }
+  }
+}

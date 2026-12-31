@@ -1,0 +1,255 @@
+{
+  "ran_at": "2026-12-30T10:06:25",
+  "elapsed_s": 271.23,
+  "raw": {
+    "ablation": {
+      "disabled_sources": [],
+      "use_tri_checker": false
+    },
+    "region": {
+      "is_domestic_china": false,
+      "reason": "wiki_mode=global"
+    },
+    "wiki": {
+      "ok": true,
+      "scope": "country_matched",
+      "source_title": "USGS ComCat (local)",
+      "text": "数据源：USGS ComCat（本地缓存）\n范围模式：country_matched\n2010-02-27 06:34:11 | M8.8 | 2010 Maule, Chile Earthquake\n1922-11-11 04:32:51 | M8.5 | 1922 Atacama, Chile Earthquake\n2015-09-16 22:54:32 | M8.3 | 2015 Illapel Earthquake, Chile",
+      "rows": [
+        {
+          "date": "2010-02-27 06:34:11",
+          "magnitude": 8.8,
+          "deaths": "—",
+          "location": "2010 Maule, Chile Earthquake",
+          "notes_excerpt": "mww · 深度 22.9km"
+        },
+        {
+          "date": "1922-11-11 04:32:51",
+          "magnitude": 8.5,
+          "deaths": "—",
+          "location": "1922 Atacama, Chile Earthquake",
+          "notes_excerpt": "mw · 深度 70km"
+        },
+        {
+          "date": "2015-09-16 22:54:32",
+          "magnitude": 8.3,
+          "deaths": "—",
+          "location": "2015 Illapel Earthquake, Chile",
+          "notes_excerpt": "mww · 深度 22.44km"
+        }
+      ],
+      "llm_notes": null
+    },
+    "building": {
+      "ok": true,
+      "text": "OpenStreetMap 建筑要素（way/relation，center+tags）共 2452 个，查询圆半径内 building=* 标签占比见下。\nbuilding 标签 Top：yes 2245（91.56%），house 195（7.95%），school 5（0.2%），roof 2（0.08%），hospital 1（0.04%），commercial 1（0.04%），farm 1（0.04%），service 1（0.04%），ruins 1（0.04%）\n含 building:levels 的要素 1 个，层数均值(近似) 1.00。\n说明：OSM 为众包数据，覆盖与标签完整度因地而异；宜与新闻报道中的破坏描述对照叙事一致性，而非直接等同工程调查。",
+      "n": 2452,
+      "counts": {
+        "yes": 2245,
+        "school": 5,
+        "house": 195,
+        "roof": 2,
+        "hospital": 1,
+        "commercial": 1,
+        "farm": 1,
+        "service": 1,
+        "ruins": 1
+      },
+      "percentages": {
+        "yes": 91.56,
+        "school": 0.2,
+        "house": 7.95,
+        "roof": 0.08,
+        "hospital": 0.04,
+        "commercial": 0.04,
+        "farm": 0.04,
+        "service": 0.04,
+        "ruins": 0.04
+      },
+      "building_tag_top": [
+        [
+          "yes",
+          2245
+        ],
+        [
+          "house",
+          195
+        ],
+        [
+          "school",
+          5
+        ],
+        [
+          "roof",
+          2
+        ],
+        [
+          "hospital",
+          1
+        ],
+        [
+          "commercial",
+          1
+        ],
+        [
+          "farm",
+          1
+        ],
+        [
+          "service",
+          1
+        ],
+        [
+          "ruins",
+          1
+        ]
+      ],
+      "building_material_top": [],
+      "building_levels_tagged": 1,
+      "building_levels_mean": 1.0,
+      "bbox": {
+        "south": -36.34522522522522,
+        "west": -73.1788185688798,
+        "north": -35.894774774774774,
+        "east": -72.6211814311202
+      },
+      "overpass_url": "https://overpass.openstreetmap.fr/api/interpreter",
+      "overpass_tried": [
+        {
+          "url": "https://overpass.openstreetmap.fr/api/interpreter",
+          "attempt": 0,
+          "ok": true
+        }
+      ],
+      "source": "openstreetmap_overpass",
+      "selected_source": "osm",
+      "local_fallback_note": "本地 CSV 无覆盖，已自动使用 OSM（半径 25.0 km）"
+    },
+    "news": {
+      "ok": true,
+      "text": "- Quake triggers tsunami alerts | News | Al Jazeera [相关度 14]\n  # Quake triggers tsunami alerts Hundreds dead as quake of magnitude 8.8 rocks region and triggers tsunami alerts. Chile earthquake Published On 28 Feb 2010 A massive magnitude 8.8 earthquake struck Chile early on Saturday, producing powerful aftershocks and triggering a tsunam\n  https://www.aljazeera.com/news/2010/2/28/quake-triggers-tsunami-alerts\n- https://www.tsfi.org/en/our-missions/disaster-response/maule-earthquake-chile [相关度 10]\n  Maule Earthquake An earthquake measuring 8.8 on the Richter scale occurred in the Maule region of Chile. As the country called for international assistance, TSF coordinated with the Chilean authorities to provide telecommunication assistance to the local and international communi\n  https://www.tsfi.org/en/our-missions/disaster-response/maule-earthquake-chile\n- Chile rocked by 8.8 magnitude earthquake; tsunami warnings issued - CSMonitor.com [相关度 10]\n  globe ### Deepen your worldview with Monitor Highlights. Already a subscriber? Log in to hide ads. Americas # Chile rocked by 8.8 magnitude earthquake; tsunami warnings issued A massive 8.8 magnitude earthquake struck south-central Chile early Saturday morning, killing at le\n  https://www.csmonitor.com/World/Americas/2010/0227/Chile-rocked-by-8.8-magnitude-earthquake-tsunami-warnings-issued\n- Magnitude 8.8 - OFFSHORE MAULE, CHILE, 2010 February 27 06:34:17 UTC [相关度 9]\n  # Magnitude 8.8 - OFFSHORE MAULE, CHILE, 2010 February 27 06:34:17 UTC Skip to main content * Help Log in Image 1: ReliefWeb logoReliefWeb ## Content Search What are you looking for? Search|t * Updates * Countries * Disasters * Organizations * Topics * Jobs *\n  https://reliefweb.int/report/chile/magnitude-88-offshore-maule-chile-2010-february-27-063417-utc\n- Erdbeben in Chile 2010 – Wikipedia [相关度 6]\n  # Erdbeben in Chile 2010 Erdbeben in Chile 2010 Koordinaten 35° 50′ 46″ S, 72° 43′ 8″ W Datum27. Februar 2010 Uhrzeit3:34 Uhr Ortszeit (6:34 Uhr UTC) Intensität IX auf der MM-Skala Magnitude 8,8 MW Tiefe35 km Epizentrum Región del Maule (105 km nordnordöstlich von Conc\n  https://de.wikipedia.org/wiki/Erdbeben_in_Chile_2010\n- 27 February 2010, MW 8.8, Off Central Chile - International Tsunami Information Center [相关度 6]\n  Event summaries Dichato 4 USGS ITIC smlThe 27 February 2010 8.8 Mw South-Central Chile earthquake (3:34 am Chile time) generated a tsunami with wave heights up to 29 m and coastal uplift of 2 m. The epicenter of the earthquake was located in the center of Conception-Constitucio\n  https://legacy.itic.ioc-unesco.org/legacy.itic.ioc-unesco.org/index4293.html?option=com_content&view=article&id=1667&catid=1444&Itemid=1444\n- 27 February 2010, MW 8.8, Off Central Chile - International Tsunami Information Center [相关度 6]\n  Event summaries Dichato 4 USGS ITIC smlThe 27 February 2010 8.8 Mw South-Central Chile earthquake (3:34 am Chile time) generated a tsunami with wave heights up to 29 m and coastal uplift of 2 m. The epicenter of the earthquake was located in the center of Conception-Constituci\n  https://legacy.itic.ioc-unesco.org/legacy.itic.ioc-unesco.org/index7d2a.html?option=com_content&view=article&id=1667&Itemid=2974\n- Chile earthquake of 2010 | Tsunami, Deaths, Recovery, & Facts | Britannica [相关度 5]\n  # Chile earthquake of 2010 - What caused the Chile earthquake of 2010? The Chile earthquake of 2010 was a magnitude-8.8 temblor that occurred off the coast of south-central Chile on February 27, 2010. It resulted from the rupture of a 300- to 375-mile stretch of the fault th\n  https://www.britannica.com/event/Chile-earthquake-of-2010",
+      "raw": {
+        "query": "智利马乌莱大区近海 M8.8 earthquake 2010 Maule Chile earthquake M8.8 tsunami tsunami casualties",
+        "follow_up_questions": null,
+        "answer": null,
+        "images": [],
+        "results": [
+          {
+            "url": "https://www.aljazeera.com/news/2010/2/28/quake-triggers-tsunami-alerts",
+            "title": "Quake triggers tsunami alerts | News | Al Jazeera",
+            "score": 0.7338003003924916,
+            "content": "# Quake triggers tsunami alerts\nHundreds dead as quake of magnitude 8.8 rocks region and triggers tsunami alerts.\n\nChile earthquake\n\nPublished On 28 Feb 2010\n\nA massive magnitude 8.8 earthquake struck Chile early on Saturday, producing powerful aftershocks and triggering a tsunami.\n\nThe epicentre of the earthquake was located off the coast in Maule, near the city of Concepcion, 320km from the capital of Santiago.\n\nAl Jazeera’s Omar al-Saleh reports.",
+            "raw_content": null,
+            "id": "2a835c-05",
+            "_relevance_score": 14
+          },
+          {
+            "url": "https://www.tsfi.org/en/our-missions/disaster-response/maule-earthquake-chile",
+            "title": "https://www.tsfi.org/en/our-missions/disaster-response/maule-earthquake-chile",
+            "score": 0.82417905,
+            "content": "Maule Earthquake An earthquake measuring 8.8 on the Richter scale occurred in the Maule region of Chile. As the country called for international assistance, TSF coordinated with the Chilean authorities to provide telecommunication assistance to the local and international community and populations.  CARRE BASELINE.png\n\nImage 2\n\nImage 3\n\n Disaster response Chile\n\nMaule Earthquake\n\n 2010\n\nPublished on Feb 27, 2010 01:00 AM-Updated on Jul 09, 2019 03:14 PM\n\nAn earthquake measuring 8.8 on the Richter scale occurred in the Maule region of Chile. As the country called for international assistance, TSF coordinated with the Chilean authorities to provide telecommunication assistance to the local and international community and populations.\n\nGeneral information\n\nContext: Earthquake [...] \n\nStart date: 27/02/2010\n\nEnd date: 12/03/2010\n\nAreas of intervention: Maule region\n\nActivities:\n*   Telecoms assessments\n*   Humanitarian calling operations\n*   Capacity building [...] \nKey figures\n\n262 minutes of calls\n\n55 family beneficiaries \n\nGovernmental bodies supported\n\nImage 4\n\nImage 5: thumbnail/title\n\nImage 6: thumbnail/title\n\nImage 7: thumbnail/title\n\nImage 8: thumbnail/title\n\nImage 9: thumbnail/title\n\nImage 10: thumbnail/title\n\nContext\n\nOn 27th February 2010 at 3:34 local time, an earthquake of 8.8 magnitudes on the Richter scale occurred in central Chile. The coastal areas north of the epicentre sank nearly a meter, while southern areas rose. In the most heavily affected areas, buildings collapsed, electricity and telephone were cut. A tsunami warning was issued for several countries bordering the Pacific Ocean. In total, more than 700 people lost their lives or were missing and two million were affected.",
+            "raw_content": null,
+            "id": "564c8b-00",
+            "_relevance_score": 10
+          },
+          {
+            "url": "https://www.csmonitor.com/World/Americas/2010/0227/Chile-rocked-by-8.8-magnitude-earthquake-tsunami-warnings-issued",
+            "title": "Chile rocked by 8.8 magnitude earthquake; tsunami warnings issued - CSMonitor.com",
+            "content": "globe\n\n### Deepen your worldview with Monitor Highlights.\n\nAlready a subscriber? Log in to hide ads.\n\nAmericas\n\n# Chile rocked by 8.8 magnitude earthquake; tsunami warnings issued\n\nA massive 8.8 magnitude earthquake struck south-central Chile early Saturday morning, killing at least 85 people, knocking down buildings, homes and hospitals, and triggering a tsunami.\n\nMarco Fredes/Reuters\n\nCars lie overturned after the highway they were traveling in Santiago, Chile on was destroyed in Saturday's earthquake. The Chilean government is reporting that the 8.8 magnitude quake has killed at least 82.\n\nShared content is always free to recipients.\n\nShare this story\n\nBy Reuters\n\nSANTIAGO | 4 min read [...] \n\nA massive magnitude-8.8 earthquake struck south-central Chile early on Saturday, killing at least 85 people, knocking down buildings, homes and hospitals, and triggering a tsunami.\n\nLocal television TV Chile reported that a 15-storey building collapsed in the hardest-hit city of Concepcion, where cracks opened up in the streets.\n\nBuildings caught fire, road bridges collapsed and residents huddled in streets full of rubble of masonry and glass from destroyed homes. Many were terrified by powerful aftershocks and desperately trying to call friends and family.\n\nIn Pictures: Early images from earthquake in Chile [...] \n\nPresident Michelle Bachelet said there were more than 85 deaths just in the Maule region at the quake's epicenter, and that more were possible. Telephone and power lines were down, making it difficult to assess the full extent of the damage close to the epicenter.Chile is the world's No. 1 copper producer, and the quake halted operations at two major mines.\n\n\"Never in my life have I experienced a quake like this, it's like the end of the world,\" one man told local television from the city of Temuco, where the quake damaged homes and forced staff to evacuate the regional hospital.\n\nThe U.S. Geological Survey said the earthquake struck 70 miles northeast of Concepcion at a depth of 22 miles at 3:34 a.m. (0634 GMT).",
+            "score": 0.6960110612137826,
+            "raw_content": null,
+            "id": "4b1932-12",
+            "_relevance_score": 10
+          },
+          {
+            "url": "https://reliefweb.int/report/chile/magnitude-88-offshore-maule-chile-2010-february-27-063417-utc",
+            "title": "Magnitude 8.8 - OFFSHORE MAULE, CHILE, 2010 February 27 06:34:17 UTC",
+            "content": "# Magnitude 8.8 - OFFSHORE MAULE, CHILE, 2010 February 27 06:34:17 UTC\nSkip to main content\n*   Help\nLog in\n\nImage 1: ReliefWeb logoReliefWeb\n\n## Content Search\n\nWhat are you looking for? \n\nSearch|t\n*   Updates\n*   Countries\n*   Disasters\n*   Organizations\n*   Topics\n*   Jobs\n*   Training\nInforming humanitarians worldwide 24/7 — a service provided by UN OCHA\n\nChile\n\nFormat Other Source\n*   USGS [...] \nPosted 27 Feb 2010 Originally published 27 Feb 2010 OriginView original\n\nEarthquake Details\n\nMagnitude: 8.8\n\nDate-Time\n\nSaturday, February 27, 2010 at 06:34:17 UTC  \n Saturday, February 27, 2010 at 03:34:17 AM at epicenter\n\nLocation: 35.846=B0S, 72.719=B0W\n\nDepth: 35 km (21.7 miles) set by location program\n\nRegion: OFFSHORE MAULE, CHILE\n\n100 km (60 miles) NNW of Chillan, Chile  \n 105 km (65 miles) WSW of Talca, Chile  \n 115 km (70 miles) NNE of Concepcion, Chile  \n 325 km (200 miles) SW of SANTIAGO, Chile\n\nLocation Uncertainty: horizontal +/- 7.2 km (4.5 miles); depth fixed by location program\n\nParameters: NST=255, Nph=255, Dmin=988 km, Rmss=1.12 sec, Gp= 36=B0,  \n M-type=teleseismic moment magnitude (Mw), Version=7\n\nSource: USGS NEIC (WDCS-D)\n\nEvent ID: us2010tfan [...] \n\nThis event has been reviewed by a seismologist.\n\n## Report details\n\nPrimary country\n*   Chile\nSource\n*   US Geological Survey\nDisaster\n*   Chile: Earthquake - Feb 2010\nFormat\n*   Other\nDisaster type\n*   Earthquake\nLanguage\n*   English",
+            "score": 0.6333146524139107,
+            "raw_content": null,
+            "id": "7a0778-15",
+            "_relevance_score": 9
+          },
+          {
+            "url": "https://de.wikipedia.org/wiki/Erdbeben_in_Chile_2010",
+            "title": "Erdbeben in Chile 2010 – Wikipedia",
+            "score": 0.7953417354430926,
+            "content": "# Erdbeben in Chile 2010\nErdbeben in Chile 2010\n\nKoordinaten 35° 50′ 46″ S, 72° 43′ 8″ W\n\nDatum27. Februar 2010\n\nUhrzeit3:34 Uhr Ortszeit (6:34 Uhr UTC) \n\nIntensität IX auf der MM-Skala \n\nMagnitude 8,8 MW \n\nTiefe35 km\n\nEpizentrum Región del Maule\n\n(105 km nordnordöstlich von Concepción)\n\nLandChile \n\nBetroffene Orte\n\nTsunami ja\n\nTote521\n\nVerletzte12.000\n\nSachschaden30 Mrd. US-$\n\nErdbeben in Chile 2010 (Chile)\n\nDas Erdbeben in Chile 2010 war ein Megathrust-Erdbeben vor der Küste der Region Maule in Chile. Es ereignete sich am 27. Februar um 3:34 Uhr Ortszeit (6:34 Uhr UTC) etwa 105 km nordnordöstlich der Stadt Concepción.[\\[1\\]](#cite_note-USGS-1) Dem Beben folgte ein Tsunami, der weite Küstenstriche der VII. und VIII. Region Chiles (Maule und Bío-Bío) heimsuchte. [...] Das Beben hatte eine Stärke von 8,8 Mw auf der Momenten-Magnituden-Skala und war das stärkste Erdbeben in Chile seit fast 50 Jahren und das fünftstärkste (seit 2011 sechststärkste) Beben, das weltweit seit Beginn der seismischen Aufzeichnungen im Jahr 1900 je gemessen wurde. Chiles Präsidentin Michelle Bachelet rief für die betroffenen Gebiete den Katastrophenzustand aus.[\\[2\\]](#cite_note-focus-2) Das Hypozentrum des Bebens lag nach Schätzungen der US-Geologiebehörde USGS etwa 35 km unter der Erdoberfläche,[\\[1\\]](#cite_note-USGS-1)[\\[3\\]](#cite_note-3) andere Quellen sprechen von 47,4[\\[4\\]](#cite_note-4) bzw.",
+            "raw_content": null,
+            "id": "c4c1d7-02",
+            "_relevance_score": 6
+          },
+          {
+            "url": "https://legacy.itic.ioc-unesco.org/legacy.itic.ioc-unesco.org/index4293.html?option=com_content&view=article&id=1667&catid=1444&Itemid=1444",
+            "title": "27 February 2010, MW 8.8, Off Central Chile - International Tsunami Information Center",
+            "content": "Event summaries\n\nDichato 4 USGS ITIC smlThe 27 February 2010 8.8 Mw South-Central Chile earthquake (3:34 am Chile time) generated a tsunami with wave heights up to 29 m and coastal uplift of 2 m.\n\nThe epicenter of the earthquake was located in the center of Conception-Constitucion area identified as a mature seismic gap. According to the National Centers for Environmental Information (formerly National Geophysical Data Center) NCEI/NGDC, ) Global Historical Event databases, this is the largest instrumental earthquake observed in Chile since the 1960 magnitude 9.5 Valdivia earthquake and tsunami that killed over 1,200 people, including 60 deaths in Hawaii. Globally, this is the 6th largest instrumental earthquake and one of 280 deadly tsunamis. [...] Tsunami damage in Dichato (left) and Talcahuano (below), Chile (credit USGS-ITIC)\n\nTalcahuano 4 USGS ITICThe earthquake and tsunami caused a total of 521 deaths, 46 missing and presumed dead, and USD $30 billion damage. However, only 156 were tsunami-related in the regions of Maule and Biobio, Robinson Crusoe Island of the Juan Fernandez Archipelago, and Isla Mocha. Additionally, in spite of the great size of the earthquake, only a relatively small amount of earthquake damage occurred – this is generally attributed to the strong earthquake building code which structures have been built to over the decades since the 1960 M9.5 Chilean earthquake. [...] Following the earthquake, the NOAA Tsunami Warning Centers issued warnings for locations all over the Pacific from Antarctica to Seward, Alaska. As a result of the warnings, although tsunami waves of between 3-6 feet and strong currents were observed in many locations, no lives were lost outside of the epicentral region. The highest tsunami amplitudes were observed in Constitucion and Isla Mocha, Chile. An International Post-Tsunami Field Survey, coordinated by UNESCO Santiago, ITIC, and local scientists, was conducted starting on 8 March 2009 to document the impacts.",
+            "score": 0.71579567995627,
+            "raw_content": null,
+            "id": "dc4350-07",
+            "_relevance_score": 6
+          },
+          {
+            "url": "https://legacy.itic.ioc-unesco.org/legacy.itic.ioc-unesco.org/index7d2a.html?option=com_content&view=article&id=1667&Itemid=2974",
+            "title": "27 February 2010, MW 8.8, Off Central Chile - International Tsunami Information Center",
+            "content": "Event summaries\n\nDichato 4 USGS ITIC smlThe 27 February 2010 8.8 Mw South-Central Chile earthquake (3:34 am Chile time) generated a tsunami with wave heights up to 29 m and coastal uplift of 2 m. \n\nThe epicenter of the earthquake was located in the center of Conception-Constitucion area identified as a mature seismic gap.  According to the National Centers for Environmental Information (formerly National Geophysical Data Center) NCEI/NGDC, ) Global Historical Event databases, this is the largest instrumental earthquake observed in Chile since the 1960 magnitude 9.5 Valdivia earthquake and tsunami that killed over 1,200 people, including 60 deaths in Hawaii.  Globally, this is the 6th largest instrumental earthquake and one of 280 deadly tsunamis. [...] Tsunami damage in Dichato (left) and Talcahuano (below), Chile (credit USGS-ITIC)\n\nTalcahuano 4 USGS ITICThe earthquake and tsunami caused a total of 521 deaths, 46 missing and presumed dead, and USD $30 billion damage. However, only 156 were tsunami-related in the regions of Maule and Biobio, Robinson Crusoe Island of the Juan Fernandez Archipelago, and Isla Mocha. Additionally, in spite of the great size of the earthquake, only a relatively small amount of earthquake damage occurred – this is generally attributed to the strong earthquake building code which structures have been built to over the decades since the 1960 M9.5 Chilean earthquake. [...] Following the earthquake, the NOAA Tsunami Warning Centers issued warnings for locations all over the Pacific from Antarctica to Seward, Alaska. As a result of the warnings, although tsunami waves of between 3-6 feet and strong currents were observed in many locations, no lives were lost outside of the epicentral region.  The highest tsunami amplitudes were observed in Constitucion and Isla Mocha, Chile.  An International Post-Tsunami Field Survey, coordinated by UNESCO Santiago, ITIC, and local scientists, was conducted starting on 8 March 2009 to document the impacts.",
+            "score": 0.7140076157024308,
+            "raw_content": null,
+            "id": "216dc8-08",
+            "_relevance_score": 6
+          },
+          {
+            "url": "https://www.britannica.com/event/Chile-earthquake-of-2010",
+            "title": "Chile earthquake of 2010 | Tsunami, Deaths, Recovery, & Facts | Britannica",
+            "content": "# Chile earthquake of 2010\n- What caused the Chile earthquake of 2010?\nThe\n  \n  Chile earthquake of 2010 was a magnitude-8.8 temblor that occurred off the coast of south-central Chile on February 27, 2010. It resulted from the rupture of a 300- to 375-mile stretch of the fault that separates the South American Plate from the subducting Nazca Plate. A 2014 study suggested that built-up water pressure between the two plates acted as a catalyst. The earthquake and subsequent tsunami caused widespread damage and more than 500 deaths. The Ring of Fire, a seismically active belt around the Pacific Ocean basin, is where the earthquake occurred.4 Britannica SourcesCreated from Britannica articlesusing AI. AI can make mistakes, so verify using Britannica articles. [...] The\n  \n  2010 Chile earthquake caused widespread damage. Over 500 deaths resulted from the earthquake and the ensuing tsunami.\n  \n  Many buildings sustained significant damage, including nearly 400,000 homes, despite stringent building codes instituted after the 1960 earthquake. The cities of Maule and Biobío were particularly affected, with Biobío experiencing a loss of essential services like water, electricity, and gas. In Concepción, many tall buildings were severely damaged.\n  \n  An estimated two million people were directly affected by the earthquake. Food and gasoline shortages led to widespread looting in Concepción. The tsunami devastated some coastal areas. The Chilean town of Constitución was hit by waves as high as 50 feet (15 meters). [...] \n## Damage\nThe Chilean National Emergency Office—initially responsible for documenting the casualties—estimated that more than 800 had died. However, as the Interior Ministry reviewed the data in the following weeks, the official total fluctuated significantly as missing persons were located and computational errors were discovered, leading to a reduction of the death toll by hundreds. Official tallies ultimately attributed more than 500 deaths to the disaster; 150 of those casualties were caused by the tsunami. Most fatalities occurred in the Maule district, with further deaths occurring in Biobío and in coastal and island areas damaged by the tsunami.",
+            "score": 0.7948086803960817,
+            "raw_content": null,
+            "id": "521477-03",
+            "_relevance_score": 5
+          }
+        ],
+        "response_time": 3.29,
+        "request_id": "c2c61c8f-a2c6-4e5a-958f-b4eba7be8c15"
+      },
+      "query_used": "智利马乌莱大区近海 M8.8 earthquake 2010 Maule Chile earthquake M8.8 tsunami tsunami casualties",
+      "topic": "general",
+      "relevance_note": "（已按事件相关度过滤：16 → 8 条）",
+      "filtered_count": 8,
+      "raw_count": 16,
+      "china_domestic": false
+    },
+    "pager": {
+      "ok": true,
+      "text": "USGS 事件详情中未发现 PAGER 产品（可能尚未发布、或该事件不提供，或产品键名差异）。若需要官方快速暴露面/损失基准，可改用 USGS PAGER 页面或后续更新再试。",
+      "event": {
+        "title": "M 8.8 - 2010 Maule, Chile Earthquake",
+        "place": "2010 Maule, Chile Earthquake",
+        "time_utc": "2010-02-27T06:34:11Z",
+        "magnitude": 8.8,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/official20100227063411530_30",
+        "detail_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=official20100227063411530_30&format=geojson"
+      },
+      "pager": {},
+      "has_pager": false,
+      "query": {
+        "format": "geojson",
+        "latitude": -36.12,
+        "longitude": -72.9,
+        "maxradiuskm": 150.0,
+        "starttime": "2010-02-26T00:00:00Z",
+        "endtime": "2010-03-02T23:59:59Z",
+        "orderby": "magnitude",
+        "limit": 25,
+        "minmagnitude": 8.3
+      },
+      "source": "usgs_event_api",
+      "domestic_china": false
+    },
+    "tri": {
+      "ok": false,
+      "disabled": true,
+      "ablation": "tri_checker",
+      "text": "消融条件：未执行三方对齐与置信度评估。",
+      "error": "ablation_disabled"
+    }
+  }
+}

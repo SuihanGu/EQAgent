@@ -1,0 +1,1121 @@
+{
+  "protocol_id": "EQ-RELIABILITY-ALIGN-V2-LIVE",
+  "mode": "near_real_time_window_capture",
+  "since_start": false,
+  "feed": "4.5_week.geojson",
+  "lookback_hours": 20.5,
+  "min_magnitude": 5.0,
+  "max_events": 3,
+  "n_events": 3,
+  "records": [
+    {
+      "event_id": ",us7000u9f6,",
+      "usgs_id": "us7000u9f6",
+      "time_ms": 1798662318091,
+      "event_time": "2026-12-31 04:25（北京时间）",
+      "utc_date": "2026-12-30",
+      "location": "62 km NNE of Hihifo, Tonga",
+      "country_hint": "Tonga",
+      "magnitude": 5.4,
+      "lat": -15.3972,
+      "lon": -173.6792,
+      "depth_km": 105.919,
+      "is_domestic_china": false,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9f6",
+      "pipeline": {
+        "radius_km": 100.0,
+        "wiki_mode": "global",
+        "country_hint": "Tonga",
+        "building_source": "auto",
+        "news_extra": "2026-12-30 62 km NNE of Hihifo, Tonga earthquake M5.4",
+        "news_start_date": "2026-12-29",
+        "news_end_date": "2027-01-01"
+      },
+      "captured_at": "2026-12-31T09:17:28",
+      "elapsed_s": 22.56,
+      "report_text": "Sismo forte de magnitude 5.4 - South Pacific Ocean, Tonga em 31 dez 2026 às 09:25 (GMT +13)\nVoltar à página inicial\n\nIncrease text size\nDecrease text size\n\n### Look up quakes in:\n\n# Sismo forte de magnitude 5.4 - South Pacific Ocean, Tonga em 31 dez 2026 às 09:25 (GMT +13) -\n\nUm terremoto forte de magnitude 5.4 ocorreu no South Pacific Ocean a 208 km de  Tonga na manhã de 31 dez 2026 às 09:25, hora local (GMT +13). O terremoto teve uma profundidade moderada de 106 km e não foi sentido (ou pelo menos não foi relatado).\n\nSismo forte de magnitude 5.4 - South Pacific Ocean, Tonga em 31 dez 2026 às 09:25 (GMT +13)\nSismo forte de magnitude 5.4 - South Pacific Ocean, Tonga em 31 dez 2026 às 09:25 (GMT +13)\n\n### Significativo terremoto de magnitude 5.2 atinge área próxima de Hihifo (Niuas)\n\nSismo ou evento semelhante não confirmado: South Pacific Ocean, Tonga, há 18 minutos [...] \n## Locais próximos\n| Distância | Local | Intensidade máxima dos tremores(\\) | Região | País |\n| --- | --- | --- | --- | --- |\n| 62 km (39 mi) S do epicentro | Vaipoa (pop: 172) | III: Fraco | Niuas | Tonga |\n| 63 km (39 mi) S do epicentro | Hihifo (pop: 301) | III: Fraco | Niuas | Tonga |\n| 218 km (136 mi) NE do epicentro | Taga (pop: 680) | III: Fraco | Palauli | Samoa |\n| 222 km (138 mi) NE do epicentro | Sagone (pop: 776) | III: Fraco | Satupa'itea | Samoa |\n| 228 km (142 mi) NE do epicentro | Gataivai (pop: 1,140) | III: Fraco | Palauli | Samoa |\n| 237 km (147 mi) NE do epicentro | Asau (pop: 6,640) | III: Fraco | Vaisigano | Samoa | [...] \n## Comparar dados do sismo\n### Dados do mesmo sismo comunicados por diferentes agências\n| Mag | Profundidade | Hora GMT 2026-12-30 | Epicentro | Agência |\n| --- | --- | --- | --- | --- |\n| 5.4 | 106 km ±6.7 km | 20:25:18.91 ±0.45s | 62 km NNE of Hihifo, Tonga Epicenter uncertainty: ± 12 km | USGS (Serviço Geológico dos Estados Unidos) |\n| 5.3 | 97 km | 20:25:17 | Tonga Islands 16 km (10 mi) diferença do epicentro em relação a USGS | RaspberryShake (RaspberryShake) |\n| 5.3 | 96 km ±4.8 km | 20:25:17.7 ±0.51s | Tonga Islands 15 km (9.4 mi) diferença do epicentro em relação a USGS  Epicenter uncertainty: ± 6.2 km | GFZ (Centro Alemão de Investigação em Geociências) |\n来源：https://www.volcanodiscovery.com/pt/sismos/informacao-sismo/23901862/mag5quake-Dec-30-2026-Samoa-Tonga-Islands.html",
+      "report_top_result": {
+        "title": "Sismo forte de magnitude 5.4 - South Pacific Ocean, Tonga em 31 dez 2026 às 09:25 (GMT +13)",
+        "url": "https://www.volcanodiscovery.com/pt/sismos/informacao-sismo/23901862/mag5quake-Dec-30-2026-Samoa-Tonga-Islands.html",
+        "content": "Voltar à página inicial\n\nIncrease text size\nDecrease text size\n\n### Look up quakes in:\n\n# Sismo forte de magnitude 5.4 - South Pacific Ocean, Tonga em 31 dez 2026 às 09:25 (GMT +13) -\n\nUm terremoto forte de magnitude 5.4 ocorreu no South Pacific Ocean a 208 km de  Tonga na manhã de 31 dez 2026 às 09:25, hora local (GMT +13). O terremoto teve uma profundidade moderada de 106 km e não foi sentido (ou pelo menos não foi relatado).\n\nSismo forte de magnitude 5.4 - South Pacific Ocean, Tonga em 31 dez 2026 às 09:25 (GMT +13)\nSismo forte de magnitude 5.4 - South Pacific Ocean, Tonga em 31 dez 2026 às 09:25 (GMT +13)\n\n### Significativo terremoto de magnitude 5.2 atinge área próxima de Hihifo (Niuas)\n\nSismo ou evento semelhante não confirmado: South Pacific Ocean, Tonga, há 18 minutos [...] \n## Locais próximos\n| Distância | Local | Intensidade máxima dos tremores(\\) | Região | País |\n| --- | --- | --- | --- | --- |\n| 62 km (39 mi) S do epicentro | Vaipoa (pop: 172) | III: Fraco | Niuas | Tonga |\n| 63 km (39 mi) S do epicentro | Hihifo (pop: 301) | III: Fraco | Niuas | Tonga |\n| 218 km (136 mi) NE do epicentro | Taga (pop: 680) | III: Fraco | Palauli | Samoa |\n| 222 km (138 mi) NE do epicentro | Sagone (pop: 776) | III: Fraco | Satupa'itea | Samoa |\n| 228 km (142 mi) NE do epicentro | Gataivai (pop: 1,140) | III: Fraco | Palauli | Samoa |\n| 237 km (147 mi) NE do epicentro | Asau (pop: 6,640) | III: Fraco | Vaisigano | Samoa | [...] \n## Comparar dados do sismo\n### Dados do mesmo sismo comunicados por diferentes agências\n| Mag | Profundidade | Hora GMT 2026-12-30 | Epicentro | Agência |\n| --- | --- | --- | --- | --- |\n| 5.4 | 106 km ±6.7 km | 20:25:18.91 ±0.45s | 62 km NNE of Hihifo, Tonga Epicenter uncertainty: ± 12 km | USGS (Serviço Geológico dos Estados Unidos) |\n| 5.3 | 97 km | 20:25:17 | Tonga Islands 16 km (10 mi) diferença do epicentro em relação a USGS | RaspberryShake (RaspberryShake) |\n| 5.3 | 96 km ±4.8 km | 20:25:17.7 ±0.51s | Tonga Islands 15 km (9.4 mi) diferença do epicentro em relação a USGS  Epicenter uncertainty: ± 6.2 km | GFZ (Centro Alemão de Investigação em Geociências) |",
+        "relevance_score": 13
+      },
+      "news_filtered_count": 8,
+      "news_raw_count": null,
+      "news_query": "62 km NNE of Hihifo, Tonga M5.4 earthquake 2026-12-30 62 km NNE of Hihifo, Tonga earthquake M5.4 tsunami casualties",
+      "news_relevance_note": "（已按事件相关度过滤：16 → 8 条）",
+      "evidence_lengths": {
+        "wiki": 467,
+        "building": 230,
+        "pager": 164,
+        "report": 2330
+      },
+      "physical_constraint": {
+        "estimated_mmi": 3.32,
+        "intensity_grade": "II–III（微弱）",
+        "verdict": "待评估（声明未给出明确建筑类型）",
+        "claim_building_type": null,
+        "claim_damage_state": null
+      },
+      "tri_ok": true,
+      "tri_error": null,
+      "parsed": {
+        "physical_consistency": "证据不足",
+        "conflict_type": "证据不足",
+        "historical_consistency": "相容（区域历史锚点与当前报道数量级一致）",
+        "official_consistency": "相容（PAGER alertlevel=green，与低破坏预期及当前报道方向一致）",
+        "conflicts_or_alerts": "证据不足/无法验证",
+        "realtime_report_credibility_0_100": 80,
+        "confidence_0_100": 85,
+        "rationale": "根据提供的历史震例和官方PAGER评估，本次地震的烈度和破坏程度未给出明确建筑类型和破坏状态，因此无法进行物理约束判定。实时报道与历史震例和官方评估在震级和位置上存在不一致，但没有明显的物理冲突。实时报道的可信度根据现有信息评估为70%，对整体结论的置信度为80%。\n【后处理修正】official_consistency: 按 PAGER 摘要重写；historical_consistency: 按维基锚点语境重写；scores: PAGER green + 无重损信号，置信度≥85",
+        "reliability_verdict": "可靠",
+        "alert_flag": false,
+        "abstain_flag": false,
+        "unreliability_score": 20
+      },
+      "original_parsed": {
+        "physical_consistency": "证据不足",
+        "conflict_type": "无",
+        "historical_consistency": "不一致",
+        "official_consistency": "不一致",
+        "conflicts_or_alerts": "证据不足/无法验证",
+        "realtime_report_credibility_0_100": 70,
+        "confidence_0_100": 80,
+        "rationale": "根据提供的历史震例和官方PAGER评估，本次地震的烈度和破坏程度未给出明确建筑类型和破坏状态，因此无法进行物理约束判定。实时报道与历史震例和官方评估在震级和位置上存在不一致，但没有明显的物理冲突。实时报道的可信度根据现有信息评估为70%，对整体结论的置信度为80%。"
+      },
+      "reliability_verdict": "可靠",
+      "unreliability_score": 20,
+      "alert_flag": false,
+      "abstain_flag": false,
+      "conflict_type": "证据不足",
+      "conflicts_or_alerts": "证据不足/无法验证",
+      "postprocess_fixes": [
+        "official_consistency: 按 PAGER 摘要重写",
+        "historical_consistency: 按维基锚点语境重写",
+        "scores: PAGER green + 无重损信号，置信度≥85"
+      ],
+      "postprocess_overrides": [
+        "official_consistency: 按 PAGER 摘要重写",
+        "historical_consistency: 按维基锚点语境重写",
+        "scores: PAGER green + 无重损信号，置信度≥85"
+      ],
+      "briefing_markdown": "# 地震灾情研判简报\n\n**事件**：62 km NNE of Hihifo, Tonga M5.4，震中 (-15.3972, -173.6792)，深度 105.919 km，2026-12-31 04:25（北京时间）\n\n## 历史对比\n\n**数据源**：USGS ComCat (local)（国家列表 + 区域匹配）\n\n- 2026-07-29 00:47:59 | **M5.4** | 死亡:— | 139 km NE of Neiafu, Tonga\n- 2026-07-27 08:44:08 | **M5.4** | 死亡:— | south of Tonga\n- 2026-06-10 23:30:46 | **M5.4** | 死亡:— | 162 km ESE of Neiafu, Tonga\n- 2026-04-13 02:14:58 | **M5.4** | 死亡:— | 147 km W of Neiafu, Tonga\n- 2026-01-26 03:31:46 | **M5.4** | 死亡:— | 59 km S of ‘Ohonua, Tonga\n- 2025-08-19 14:37:12 | **M5.4** | 死亡:— | south of Tonga\n- 2025-05-11 22:04:56 | **M5.4** | 死亡:— | 79 km SSE of Pangai, Tonga\n- 2024-12-07 23:25:12 | **M5.4** | 死亡:— | 150 km ENE of ‘Ohonua, Tonga\n\n## 背景脆弱性（建筑/区域）\n\nOpenStreetMap 建筑要素（way/relation，center+tags）共 513 个，查询圆半径内 building=* 标签占比见下。\nbuilding 标签 Top：house 350（68.23%），yes 149（29.04%），school 9（1.75%），hut 4（0.78%），palace 1（0.19%）\n说明：OSM 为众包数据，覆盖与标签完整度因地而异；宜与新闻报道中的破坏描述对照叙事一致性，而非直接等同工程调查。\n\n## 实时灾情研判\n\n（已按事件相关度过滤：16 → 8 条）\n\n1. **M5.4 earthquake near Hihifo, Tonga today | SeismoWatch**（相关度 16）\n   USGS · December 31, 2026 # Magnitude 5.4 earthquake near Hihifo, Tonga A magnitude 5.4 earthquake was recorded near 62 km NNE of Hihifo, Tonga on Dec 31, 2026, 09:25 AM (local time at the epicentre\n   来源：https://seismowatch.com/earthquakes/event/us7000u9f6\n\n2. **Sismo forte de magnitude 5.4 - South Pacific Ocean, Tonga em 31 dez 2026 às 09:25 (GMT +13)**（相关度 13）\n   Voltar à página inicial Increase text size Decrease text size ### Look up quakes in: # Sismo forte de magnitude 5.4 - South Pacific Ocean, Tonga em 31 dez 2026 às 09:25 (GMT +13) - Um terremoto fo\n   来源：https://www.volcanodiscovery.com/pt/sismos/informacao-sismo/23901862/mag5quake-Dec-30-2026-Samoa-Tonga-Islands.html\n\n3. **M 5.4 - 62 km NNE of Hihifo, Tonga**（相关度 13）\n   M 5.4 - 62 km NNE of Hihifo, Tonga ; Review Status: REVIEWED ; Magnitude: 5.4 mww ; Depth: 105.9 km ; Time: 2026-12-30 20:25:18 UTC.\n   来源：https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9f6/executive\n\n4. **M5.4 Earthquake Near Hihifo, Tonga – Live Map & Reports**（相关度 12）\n   # M5.4 Earthquake Near Hihifo, Tonga A moderate magnitude 5.4 earthquake struck 62 km NNE of Hihifo, Tonga at a depth of 105.9 km (intermediate focal zone), releasing seismic energy equivalent to appr\n   来源：https://earthquaketoday.org/tonga/hihifo-tonga-M5.4-us7000u9f6\n\n5. **M5.5 Earthquake Near Tonga – Live Map & Reports**（相关度 12）\n   # M5.5 Earthquake – Tonga ## Epicenter Location & Tectonic Fault Map Open Full Map→ ## Is This Earthquake Dangerous? A magnitude 5.5 event is classified as a moderate earthquake. Can cause slight to\n   来源：https://earthquaketoday.org/tonga/tonga-M5.5-20261229_0000232\n\n6. **M5.4 Earthquake Near Hihifo, Tonga (Dec 31, 2026) - QuakeScout**（相关度 10）\n   /M5.4 · 62 km NNE of Hihifo. M5.4 earthquake 62 km NNE of Hihifo, Tonga. 46m ... · 74 km away. 2 deathsModerate damage ($1–5M)tsunami. 1981M7.7. Apia\n   来源：https://www.quakescout.com/earthquake/us7000u9f6\n\n## 官方基准（USGS/PAGER）\n\nUSGS/PAGER（官方快速评估）摘录：M 5.4 - 62 km NNE of Hihifo, Tonga（M5.4，2026-12-30T20:25:18Z）\n- PAGER 警报等级（alertlevel）：green\n说明：PAGER 为快速估计，可能随模型与数据更新而变化；适合作为新闻叙事与背景约束的官方基准之一。\n\n## 三方对齐与置信度\n\n消融条件：未执行三方对齐与置信度评估。\n",
+      "raw": {
+        "ablation": {
+          "disabled_sources": [],
+          "use_tri_checker": false
+        },
+        "region": {
+          "is_domestic_china": false,
+          "reason": "wiki_mode=global"
+        },
+        "wiki": {
+          "ok": true,
+          "scope": "country_matched",
+          "source_title": "USGS ComCat (local)",
+          "text": "数据源：USGS ComCat（本地缓存）\n范围模式：country_matched\n2026-07-29 00:47:59 | M5.4 | 139 km NE of Neiafu, Tonga\n2026-07-27 08:44:08 | M5.4 | south of Tonga\n2026-06-10 23:30:46 | M5.4 | 162 km ESE of Neiafu, Tonga\n2026-04-13 02:14:58 | M5.4 | 147 km W of Neiafu, Tonga\n2026-01-26 03:31:46 | M5.4 | 59 km S of ‘Ohonua, Tonga\n2025-08-19 14:37:12 | M5.4 | south of Tonga\n2025-05-11 22:04:56 | M5.4 | 79 km SSE of Pangai, Tonga\n2024-12-07 23:25:12 | M5.4 | 150 km ENE of ‘Ohonua, Tonga",
+          "rows": [
+            {
+              "date": "2026-07-29 00:47:59",
+              "magnitude": 5.4,
+              "deaths": "—",
+              "location": "139 km NE of Neiafu, Tonga",
+              "notes_excerpt": "mww · 深度 10km"
+            },
+            {
+              "date": "2026-07-27 08:44:08",
+              "magnitude": 5.4,
+              "deaths": "—",
+              "location": "south of Tonga",
+              "notes_excerpt": "mww · 深度 10km"
+            },
+            {
+              "date": "2026-06-10 23:30:46",
+              "magnitude": 5.4,
+              "deaths": "—",
+              "location": "162 km ESE of Neiafu, Tonga",
+              "notes_excerpt": "mww · 深度 10km"
+            },
+            {
+              "date": "2026-04-13 02:14:58",
+              "magnitude": 5.4,
+              "deaths": "—",
+              "location": "147 km W of Neiafu, Tonga",
+              "notes_excerpt": "mww · 深度 228.839km"
+            },
+            {
+              "date": "2026-01-26 03:31:46",
+              "magnitude": 5.4,
+              "deaths": "—",
+              "location": "59 km S of ‘Ohonua, Tonga",
+              "notes_excerpt": "mww · 深度 10km"
+            },
+            {
+              "date": "2025-08-19 14:37:12",
+              "magnitude": 5.4,
+              "deaths": "—",
+              "location": "south of Tonga",
+              "notes_excerpt": "mb · 深度 10km"
+            },
+            {
+              "date": "2025-05-11 22:04:56",
+              "magnitude": 5.4,
+              "deaths": "—",
+              "location": "79 km SSE of Pangai, Tonga",
+              "notes_excerpt": "mww · 深度 10km"
+            },
+            {
+              "date": "2024-12-07 23:25:12",
+              "magnitude": 5.4,
+              "deaths": "—",
+              "location": "150 km ENE of ‘Ohonua, Tonga",
+              "notes_excerpt": "mb · 深度 10km"
+            }
+          ],
+          "llm_notes": null
+        },
+        "building": {
+          "ok": true,
+          "text": "OpenStreetMap 建筑要素（way/relation，center+tags）共 513 个，查询圆半径内 building=* 标签占比见下。\nbuilding 标签 Top：house 350（68.23%），yes 149（29.04%），school 9（1.75%），hut 4（0.78%），palace 1（0.19%）\n说明：OSM 为众包数据，覆盖与标签完整度因地而异；宜与新闻报道中的破坏描述对照叙事一致性，而非直接等同工程调查。",
+          "n": 513,
+          "counts": {
+            "palace": 1,
+            "yes": 149,
+            "house": 350,
+            "hut": 4,
+            "school": 9
+          },
+          "percentages": {
+            "palace": 0.19,
+            "yes": 29.04,
+            "house": 68.23,
+            "hut": 0.78,
+            "school": 1.75
+          },
+          "building_tag_top": [
+            [
+              "house",
+              350
+            ],
+            [
+              "yes",
+              149
+            ],
+            [
+              "school",
+              9
+            ],
+            [
+              "hut",
+              4
+            ],
+            [
+              "palace",
+              1
+            ]
+          ],
+          "building_material_top": [],
+          "building_levels_tagged": 0,
+          "building_levels_mean": null,
+          "bbox": {
+            "south": -16.298100900900902,
+            "west": -174.61363944584062,
+            "north": -14.4962990990991,
+            "east": -172.7447605541594
+          },
+          "overpass_url": "https://overpass.openstreetmap.fr/api/interpreter",
+          "overpass_tried": [
+            {
+              "url": "https://overpass.openstreetmap.fr/api/interpreter",
+              "attempt": 0,
+              "ok": true
+            }
+          ],
+          "source": "openstreetmap_overpass",
+          "selected_source": "osm",
+          "gem_fallback_error": "未找到 GEM 建筑数据：请设置环境变量 EQ_BUILDINGS_GEM_CSV 指向 CSV，或放置 data/buildings_gem.csv。"
+        },
+        "news": {
+          "ok": true,
+          "text": "- M5.4 earthquake near Hihifo, Tonga today | SeismoWatch [相关度 16]\n  USGS · December 31, 2026 # Magnitude 5.4 earthquake near Hihifo, Tonga A magnitude 5.4 earthquake was recorded near 62 km NNE of Hihifo, Tonga on Dec 31, 2026, 09:25 AM (local time at the epicentre — UTC+13), at a depth of about 105.9 km, according to USGS. USGSShaking IVPAGER\n  https://seismowatch.com/earthquakes/event/us7000u9f6\n- Sismo forte de magnitude 5.4 - South Pacific Ocean, Tonga em 31 dez 2026 às 09:25 (GMT +13) [相关度 13]\n  Voltar à página inicial Increase text size Decrease text size ### Look up quakes in: # Sismo forte de magnitude 5.4 - South Pacific Ocean, Tonga em 31 dez 2026 às 09:25 (GMT +13) - Um terremoto forte de magnitude 5.4 ocorreu no South Pacific Ocean a 208 km de Tonga na manhã\n  https://www.volcanodiscovery.com/pt/sismos/informacao-sismo/23901862/mag5quake-Dec-30-2026-Samoa-Tonga-Islands.html\n- M 5.4 - 62 km NNE of Hihifo, Tonga [相关度 13]\n  M 5.4 - 62 km NNE of Hihifo, Tonga ; Review Status: REVIEWED ; Magnitude: 5.4 mww ; Depth: 105.9 km ; Time: 2026-12-30 20:25:18 UTC.\n  https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9f6/executive\n- M5.4 Earthquake Near Hihifo, Tonga – Live Map & Reports [相关度 12]\n  # M5.4 Earthquake Near Hihifo, Tonga A moderate magnitude 5.4 earthquake struck 62 km NNE of Hihifo, Tonga at a depth of 105.9 km (intermediate focal zone), releasing seismic energy equivalent to approximately 1.9 kt of TNT. Tracked live on Earthquake Today, here is the verified\n  https://earthquaketoday.org/tonga/hihifo-tonga-M5.4-us7000u9f6\n- M5.5 Earthquake Near Tonga – Live Map & Reports [相关度 12]\n  # M5.5 Earthquake – Tonga ## Epicenter Location & Tectonic Fault Map Open Full Map→ ## Is This Earthquake Dangerous? A magnitude 5.5 event is classified as a moderate earthquake. Can cause slight to moderate damage to poorly constructed buildings. Felt widely across nearby comm\n  https://earthquaketoday.org/tonga/tonga-M5.5-20261229_0000232\n- M5.4 Earthquake Near Hihifo, Tonga (Dec 31, 2026) - QuakeScout [相关度 10]\n  /M5.4 · 62 km NNE of Hihifo. M5.4 earthquake 62 km NNE of Hihifo, Tonga. 46m ... · 74 km away. 2 deathsModerate damage ($1–5M)tsunami. 1981M7.7. Apia\n  https://www.quakescout.com/earthquake/us7000u9f6\n- AllQuakes - EMSC [相关度 9]\n  Earthquake M5.2 strikes 66 km NE of #Hihifo (#Tonga) 12 min ago. Dec 30, 2026· 450. EMSC provides rapid earthquake\n  https://x.com/EMSC/status/2138373821681766871\n- South Pacific Ocean, Tonga, Thursday, 31 Dec 2026, à 09:25 (GMT ... [相关度 9]\n  Un séisme fort de magnitude 5.4 s'est produit sous mer (South Pacific Ocean) à 208 km de distance de Tonga le Thursday, 31 Dec 2026, le matin à 09:25 heure\n  https://www.volcanodiscovery.com/fr/seismes/info-seisme/23901862/mag5quake-Dec-30-2026-Samoa-Tonga-Islands.html",
+          "raw": {
+            "query": "62 km NNE of Hihifo, Tonga M5.4 earthquake 2026-12-30 62 km NNE of Hihifo, Tonga earthquake M5.4 tsunami casualties",
+            "follow_up_questions": null,
+            "answer": null,
+            "images": [],
+            "results": [
+              {
+                "url": "https://seismowatch.com/earthquakes/event/us7000u9f6",
+                "title": "M5.4 earthquake near Hihifo, Tonga today | SeismoWatch",
+                "content": "USGS · December 31, 2026\n\n# Magnitude 5.4 earthquake near Hihifo, Tonga\n\nA magnitude 5.4 earthquake was recorded near 62 km NNE of Hihifo, Tonga on Dec 31, 2026, 09:25 AM (local time at the epicentre — UTC+13), at a depth of about 105.9 km, according to USGS.\n\nUSGSShaking IVPAGER GreenIntermediate (70–300 km)Reviewed by a seismologist\n\nUpdated 2026-12-31 00:47 UTC\n\n## The full record\n\nOpen the official catalog record\n\n## Epicentre and nearby recent earthquakes\n\nThe highlighted circle is this earthquake. Smaller circles are other events recorded nearby in the last 30 days.\n\n## What the shaking was like\n\nAt this depth the energy spreads out before it reaches the surface, so shaking is usually weaker but felt over a wider area. [...] \n## Earthquake history in this area\n11 earthquakes of magnitude 4.5+ have been recorded within 200 km of this epicentre since 1960.\n\n## Other earthquakes near this epicentre\n\n4 other events within 100 km in the last 30 days.\n\n## Be first to know about the next earthquake near 62 km NNE of Hihifo, Tonga\n\nSeismoWatch pushes a notification to your Android phone within minutes of a matching earthquake — for the area and magnitude you choose.\n\nGet the Android app\n\n## Frequently asked questions\n\nMagnitude 5.4 (moment magnitude (W-phase)), at a depth of 105.9 km. At this depth the energy spreads out before it reaches the surface, so shaking is usually weaker but felt over a wider area.\n\nDec 31, 2026, 09:25 AM (local time at the epicentre — UTC+13). In universal time: 2026-12-30 20:25 UTC. [...] No “Did You Feel It?” reports were submitted for this event. Felt indoors by many; dishes and windows rattle and parked cars rock.\n\nNo tsunami evaluation was flagged for this earthquake.\n\nThe closest is Hihifo, 63.2 km SSW (population 301).\n\nYes. The largest earthquake recorded within 200 km since 1960 was magnitude 8.1 (2009 Samoa Earthquake, 2009), and 4 further events were recorded within 100 km in the last 30 days.\n\nInstall the free SeismoWatch Android app, draw a box over this area, set a minimum magnitude, and turn alerts on.",
+                "score": 0.7330172714451914,
+                "raw_content": null,
+                "id": "6e957a-01",
+                "_relevance_score": 16
+              },
+              {
+                "url": "https://www.volcanodiscovery.com/pt/sismos/informacao-sismo/23901862/mag5quake-Dec-30-2026-Samoa-Tonga-Islands.html",
+                "title": "Sismo forte de magnitude 5.4 - South Pacific Ocean, Tonga em 31 dez 2026 às 09:25 (GMT +13)",
+                "content": "Voltar à página inicial\n\nIncrease text size\nDecrease text size\n\n### Look up quakes in:\n\n# Sismo forte de magnitude 5.4 - South Pacific Ocean, Tonga em 31 dez 2026 às 09:25 (GMT +13) -\n\nUm terremoto forte de magnitude 5.4 ocorreu no South Pacific Ocean a 208 km de  Tonga na manhã de 31 dez 2026 às 09:25, hora local (GMT +13). O terremoto teve uma profundidade moderada de 106 km e não foi sentido (ou pelo menos não foi relatado).\n\nSismo forte de magnitude 5.4 - South Pacific Ocean, Tonga em 31 dez 2026 às 09:25 (GMT +13)\nSismo forte de magnitude 5.4 - South Pacific Ocean, Tonga em 31 dez 2026 às 09:25 (GMT +13)\n\n### Significativo terremoto de magnitude 5.2 atinge área próxima de Hihifo (Niuas)\n\nSismo ou evento semelhante não confirmado: South Pacific Ocean, Tonga, há 18 minutos [...] \n## Locais próximos\n| Distância | Local | Intensidade máxima dos tremores(\\) | Região | País |\n| --- | --- | --- | --- | --- |\n| 62 km (39 mi) S do epicentro | Vaipoa (pop: 172) | III: Fraco | Niuas | Tonga |\n| 63 km (39 mi) S do epicentro | Hihifo (pop: 301) | III: Fraco | Niuas | Tonga |\n| 218 km (136 mi) NE do epicentro | Taga (pop: 680) | III: Fraco | Palauli | Samoa |\n| 222 km (138 mi) NE do epicentro | Sagone (pop: 776) | III: Fraco | Satupa'itea | Samoa |\n| 228 km (142 mi) NE do epicentro | Gataivai (pop: 1,140) | III: Fraco | Palauli | Samoa |\n| 237 km (147 mi) NE do epicentro | Asau (pop: 6,640) | III: Fraco | Vaisigano | Samoa | [...] \n## Comparar dados do sismo\n### Dados do mesmo sismo comunicados por diferentes agências\n| Mag | Profundidade | Hora GMT 2026-12-30 | Epicentro | Agência |\n| --- | --- | --- | --- | --- |\n| 5.4 | 106 km ±6.7 km | 20:25:18.91 ±0.45s | 62 km NNE of Hihifo, Tonga Epicenter uncertainty: ± 12 km | USGS (Serviço Geológico dos Estados Unidos) |\n| 5.3 | 97 km | 20:25:17 | Tonga Islands 16 km (10 mi) diferença do epicentro em relação a USGS | RaspberryShake (RaspberryShake) |\n| 5.3 | 96 km ±4.8 km | 20:25:17.7 ±0.51s | Tonga Islands 15 km (9.4 mi) diferença do epicentro em relação a USGS  Epicenter uncertainty: ± 6.2 km | GFZ (Centro Alemão de Investigação em Geociências) |",
+                "score": 0.7138960640374918,
+                "raw_content": null,
+                "id": "306b64-02",
+                "_relevance_score": 13
+              },
+              {
+                "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9f6/executive",
+                "title": "M 5.4 - 62 km NNE of Hihifo, Tonga",
+                "content": "M 5.4 - 62 km NNE of Hihifo, Tonga ; Review Status: REVIEWED ; Magnitude: 5.4 mww ; Depth: 105.9 km ; Time: 2026-12-30 20:25:18 UTC.",
+                "score": 0.662654425078283,
+                "raw_content": null,
+                "id": "3bfddd-05",
+                "_relevance_score": 13
+              },
+              {
+                "url": "https://earthquaketoday.org/tonga/hihifo-tonga-M5.4-us7000u9f6",
+                "title": "M5.4 Earthquake Near Hihifo, Tonga – Live Map & Reports",
+                "content": "# M5.4 Earthquake Near Hihifo, Tonga\nA moderate magnitude 5.4 earthquake struck 62 km NNE of Hihifo, Tonga at a depth of 105.9 km (intermediate focal zone), releasing seismic energy equivalent to approximately 1.9 kt of TNT. Tracked live on Earthquake Today, here is the verified USGS telemetry, interactive epicenter map, and ground shaking assessment.\n\nTonga\n\n## Seismic Telemetry Specifications\n\n5.4MWW\n\nModerate Seismic Class\n\n105.9km\n\nUpper Mantle\n\n15.397° S, 173.679° W\n\nGPS Coordinates\n\n1.9 kt\n\nTNT Equivalent Power\n\nUSGS\n\nUSGS Real-time Feed [...] \n## Why Did This Earthquake Happen?\nOriginating at a depth of 105.9 km (Upper Mantle / Wadati-Benioff Zone (70–300 km)), this rupture occurred originated within the descending oceanic plate inside the upper mantle. shaking radiates over a wider geographic area with attenuated high frequencies.\n\n### Aftershock Outlook & Secondary Tremors\n\nFollowing an earthquake of magnitude 5.4, an active aftershock sequence is expected over the coming days and weeks. In accordance with Omori's Law and Båth's Law of seismology, secondary tremors decrease in frequency over time, with the largest expected aftershock historically averaging approximately 1.0 to 1.2 magnitude units below the mainshock. Local residents should remain vigilant for secondary shaking, particularly when inspecting older structures or unreinforced masonry. [...] Never miss breaking seismic events. Follow us on Google.\n\n## Earthquake Safety Action Plan\n\n## Frequently Asked Questions\n\nCommon questions and answers about this earthquake.\n\n### Was a tsunami warning or advisory issued for this M5.4 earthquake?\n\nNo. No tsunami warning, watch, or advisory was issued by the Pacific Tsunami Warning Center (PTWC) or the USGS for this M5.4 event. The focal depth (105.9 km) and magnitude did not generate sufficient vertical seafloor displacement to trigger a hazardous tsunami wave.",
+                "score": 0.586231801606826,
+                "raw_content": null,
+                "id": "b01204-06",
+                "_relevance_score": 12
+              },
+              {
+                "url": "https://earthquaketoday.org/tonga/tonga-M5.5-20261229_0000232",
+                "title": "M5.5 Earthquake Near Tonga – Live Map & Reports",
+                "score": 0.31398778971149366,
+                "content": "# M5.5 Earthquake – Tonga\n## Epicenter Location & Tectonic Fault Map\nOpen Full Map→\n\n## Is This Earthquake Dangerous?\n\nA magnitude 5.5 event is classified as a moderate earthquake. Can cause slight to moderate damage to poorly constructed buildings. Felt widely across nearby communities within dozens of kilometers.\n\n### Estimated Shaking Across Nearby Communities\n\nFelt by many indoors. Dishes, windows rattle; walls make creaking sound.\n\n## Did You Feel This Earthquake?\n\nHelp seismologists and community members map real-world ground shaking near Tonga.\n\nBe the first to report\n\nYour immediate response verifies shaking boundaries and helps ground-truth instrumental models.\n\n### What Does Magnitude 5.5 Mean?\n\nEarthquake strength is measured on a logarithmic scale. Compare this event with the full seismic scale: [...] \n\n### Logarithmic Energy Multiplier\nBecause seismic scales are logarithmic, each whole integer increase represents:\n\n1.5≈ 31.62 times per unit).\n\n## Why Did This Earthquake Happen?\n\nTonga's seismicity is fundamentally governed by its tectonic setting: Pacific Plate subducting westward beneath the Indo-Australian Plate along the Tonga Trench at one of Earth fastest convergence rates (&gt;20 cm/year). Major regional fault structures include Tonga Trench Megathrust, Lau Basin Spreading Center.\n\nOriginating at a depth of 29.0 km (Earth's Crust (0–70 km)), this rupture occurred occurred within the brittle upper crust. shallow earthquakes produce the highest peak ground acceleration and the sharpest surface shaking. [...] \n## Frequently Asked Questions\nCommon questions and answers about this earthquake.\n\nNo. No tsunami warning, watch, or advisory was issued by the Pacific Tsunami Warning Center (PTWC) or the USGS for this M5.5 event. The focal depth (29.0 km) and magnitude did not generate sufficient vertical seafloor displacement to trigger a hazardous tsunami wave.\n\n## Explore Related Seismic Activity\n\nMonitor live earthquakes, historical magnitude leaders, and regional tectonic activity across the globe.\n\nView all Tonga earthquakes today\n\nTonga\n\nRecent Earthquakes Worldwide\n\nBiggest Earthquakes Today\n\nLive Global Map\n\nEarthquakes Near Me",
+                "raw_content": null,
+                "id": "681821-11",
+                "_relevance_score": 12
+              },
+              {
+                "url": "https://www.quakescout.com/earthquake/us7000u9f6",
+                "title": "M5.4 Earthquake Near Hihifo, Tonga (Dec 31, 2026) - QuakeScout",
+                "content": "/M5.4 · 62 km NNE of Hihifo. M5.4 earthquake 62 km NNE of Hihifo, Tonga. 46m ... · 74 km away. 2 deathsModerate damage ($1–5M)tsunami. 1981M7.7. Apia",
+                "score": 0.76171577,
+                "raw_content": null,
+                "id": "ce554a-00",
+                "_relevance_score": 10
+              },
+              {
+                "url": "https://x.com/EMSC/status/2138373821681766871",
+                "title": "AllQuakes - EMSC",
+                "content": "Earthquake M5.2 strikes 66 km NE of #Hihifo (#Tonga) 12 min ago. Dec 30, 2026· 450. EMSC provides rapid earthquake",
+                "score": 0.4880406222483656,
+                "raw_content": null,
+                "id": "950dea-08",
+                "_relevance_score": 9
+              },
+              {
+                "url": "https://www.volcanodiscovery.com/fr/seismes/info-seisme/23901862/mag5quake-Dec-30-2026-Samoa-Tonga-Islands.html",
+                "title": "South Pacific Ocean, Tonga, Thursday, 31 Dec 2026, à 09:25 (GMT ...",
+                "content": "Un séisme fort de magnitude 5.4 s'est produit sous mer (South Pacific Ocean) à 208 km de distance de Tonga le Thursday, 31 Dec 2026, le matin à 09:25 heure",
+                "score": 0.4060342224135362,
+                "raw_content": null,
+                "id": "3ae3ae-10",
+                "_relevance_score": 9
+              }
+            ],
+            "response_time": 2.76,
+            "request_id": "1ff10e41-31a0-42b8-8582-a831f969d483"
+          },
+          "query_used": "62 km NNE of Hihifo, Tonga M5.4 earthquake 2026-12-30 62 km NNE of Hihifo, Tonga earthquake M5.4 tsunami casualties",
+          "topic": "general",
+          "relevance_note": "（已按事件相关度过滤：16 → 8 条）",
+          "filtered_count": 8,
+          "raw_count": 16,
+          "china_domestic": false
+        },
+        "pager": {
+          "ok": true,
+          "text": "USGS/PAGER（官方快速评估）摘录：M 5.4 - 62 km NNE of Hihifo, Tonga（M5.4，2026-12-30T20:25:18Z）\n- PAGER 警报等级（alertlevel）：green\n说明：PAGER 为快速估计，可能随模型与数据更新而变化；适合作为新闻叙事与背景约束的官方基准之一。",
+          "event": {
+            "title": "M 5.4 - 62 km NNE of Hihifo, Tonga",
+            "place": "62 km NNE of Hihifo, Tonga",
+            "time_utc": "2026-12-30T20:25:18Z",
+            "magnitude": 5.4,
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9f6",
+            "detail_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u9f6&format=geojson"
+          },
+          "pager": {
+            "alertlevel": "green",
+            "estimated_fatalities": null,
+            "estimated_economic_losses": null,
+            "exposures": null,
+            "source": "usgs_pager_product"
+          },
+          "has_pager": true,
+          "query": {
+            "format": "geojson",
+            "latitude": -15.3972,
+            "longitude": -173.6792,
+            "maxradiuskm": 150.0,
+            "starttime": "2026-12-29T00:00:00Z",
+            "endtime": "2027-01-01T23:59:59Z",
+            "orderby": "magnitude",
+            "limit": 25,
+            "minmagnitude": 4.9
+          },
+          "source": "usgs_event_api",
+          "domestic_china": false
+        },
+        "tri": {
+          "ok": false,
+          "disabled": true,
+          "ablation": "tri_checker",
+          "text": "消融条件：未执行三方对齐与置信度评估。",
+          "error": "ablation_disabled"
+        }
+      }
+    },
+    {
+      "event_id": ",us7000u9ey,",
+      "usgs_id": "us7000u9ey",
+      "time_ms": 1798660610098,
+      "event_time": "2026-12-31 03:56（北京时间）",
+      "utc_date": "2026-12-30",
+      "location": "South Indian Ocean",
+      "country_hint": "",
+      "magnitude": 5.1,
+      "lat": -12.6749,
+      "lon": 88.2862,
+      "depth_km": 10.0,
+      "is_domestic_china": false,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ey",
+      "pipeline": {
+        "radius_km": 100.0,
+        "wiki_mode": "global",
+        "country_hint": "",
+        "building_source": "auto",
+        "news_extra": "2026-12-30 South Indian Ocean earthquake M5.1",
+        "news_start_date": "2026-12-29",
+        "news_end_date": "2027-01-01"
+      },
+      "captured_at": "2026-12-31T09:17:42",
+      "elapsed_s": 14.04,
+      "report_text": "Strong Mag. 5.0 Earthquake - South Indian Ocean on Wednesday, Dec 30, 2026, at 07:57 pm (GMT +0)\n# Strong mag. 5.0 Earthquake - South Indian Ocean on Wednesday, Dec 30, 2026, at 07:57 pm (GMT +0) -\n30 Dec 20:02 UTC:\n\nFirst to report: BMKG after 5 minutes.\n\n30 Dec 20:04: Magnitude recalculated from 5.1 to 5.0. Hypocenter depth recalculated from 10.00 to 15.00 km (from 6.2 to 9.3 mi). Epicenter location corrected by 48 km (30 mi) towards NE.\n\nI didn't feel it\n\nI felt this quake [...] \n## Earthquake details\n|  |  |\n|---|---|\n| Felt | 0 reports |\n| Primary data source | BMKG (Meteorological, Climatological, and Geophysical Agency of Indonesia) |\n| Nearest volcano | ###NEARESTVOLCANO2### |\n| Weather at epicenter at time of quake | Overcast Clouds  27°C (81 F), humidity: 78%, wind: 7 m/s (14 kts) from ESE |\n| Estimated seismic energy released | 2 x 1012 joules (554 megawatt hours, equivalent to 477 tons of TNT) \\| equivalent to ONE quake of magnitude 5.0 \\| about seismic energy | [...] \n## Get the Android app\nAllQuakes App on Google Play\n\n## Compare Quake Data\n\n### Data for the same earthquake as reported by different agencies\n\nThe more agencies report about the same quake and post similar data, the more confidence you can have in the data. It takes normally up to a few hours until earthquake parameters are calculated with near-optimum precision.\n\nMagDepthTime GMT\n\n2026-12-30\n\nEpicenterAgency\n\n5.0 15 km\n\n9.3 mi\n\n19:57:26.501South Indian OceanBMKG (Meteorological, Climatological, and Geophysical Agency of Indonesia)\n\n## Seismograms\n\nSeismic station: West Island, Cocos (Keeling) Islands (COCO/II network) | Distance from quake: 776 km / 482 mi | Show on map\n\nStation Info\n来源：https://www.volcanodiscovery.com/earthquakes/quake-info/23901781/mag5quake-Dec-30-2026-Cocos-Keeling-Islands-South-Indian-Ocean.html",
+      "report_top_result": {
+        "title": "Strong Mag. 5.0 Earthquake - South Indian Ocean on Wednesday, Dec 30, 2026, at 07:57 pm (GMT +0)",
+        "url": "https://www.volcanodiscovery.com/earthquakes/quake-info/23901781/mag5quake-Dec-30-2026-Cocos-Keeling-Islands-South-Indian-Ocean.html",
+        "content": "# Strong mag. 5.0 Earthquake - South Indian Ocean on Wednesday, Dec 30, 2026, at 07:57 pm (GMT +0) -\n30 Dec 20:02 UTC:\n\nFirst to report: BMKG after 5 minutes.\n\n30 Dec 20:04: Magnitude recalculated from 5.1 to 5.0. Hypocenter depth recalculated from 10.00 to 15.00 km (from 6.2 to 9.3 mi). Epicenter location corrected by 48 km (30 mi) towards NE.\n\nI didn't feel it\n\nI felt this quake [...] \n## Earthquake details\n|  |  |\n|---|---|\n| Felt | 0 reports |\n| Primary data source | BMKG (Meteorological, Climatological, and Geophysical Agency of Indonesia) |\n| Nearest volcano | ###NEARESTVOLCANO2### |\n| Weather at epicenter at time of quake | Overcast Clouds  27°C (81 F), humidity: 78%, wind: 7 m/s (14 kts) from ESE |\n| Estimated seismic energy released | 2 x 1012 joules (554 megawatt hours, equivalent to 477 tons of TNT) \\| equivalent to ONE quake of magnitude 5.0 \\| about seismic energy | [...] \n## Get the Android app\nAllQuakes App on Google Play\n\n## Compare Quake Data\n\n### Data for the same earthquake as reported by different agencies\n\nThe more agencies report about the same quake and post similar data, the more confidence you can have in the data. It takes normally up to a few hours until earthquake parameters are calculated with near-optimum precision.\n\nMagDepthTime GMT\n\n2026-12-30\n\nEpicenterAgency\n\n5.0 15 km\n\n9.3 mi\n\n19:57:26.501South Indian OceanBMKG (Meteorological, Climatological, and Geophysical Agency of Indonesia)\n\n## Seismograms\n\nSeismic station: West Island, Cocos (Keeling) Islands (COCO/II network) | Distance from quake: 776 km / 482 mi | Show on map\n\nStation Info",
+        "relevance_score": 5
+      },
+      "news_filtered_count": 7,
+      "news_raw_count": null,
+      "news_query": "South Indian Ocean M5.1 earthquake 2026-12-30 South Indian Ocean earthquake M5.1 tsunami casualties",
+      "news_relevance_note": "（已按事件相关度过滤：16 → 7 条）",
+      "evidence_lengths": {
+        "wiki": 495,
+        "building": 133,
+        "pager": 88,
+        "report": 1826
+      },
+      "physical_constraint": {
+        "estimated_mmi": 6.11,
+        "intensity_grade": "VI–VII（轻微—中度破坏）",
+        "verdict": "待评估（声明未给出明确建筑类型）",
+        "claim_building_type": null,
+        "claim_damage_state": null
+      },
+      "tri_ok": true,
+      "tri_error": null,
+      "parsed": {
+        "physical_consistency": "证据不足",
+        "conflict_type": "证据不足",
+        "historical_consistency": "数量级一致",
+        "official_consistency": "未提供官方 PAGER 摘要",
+        "conflicts_or_alerts": "证据不足/无法验证",
+        "realtime_report_credibility_0_100": 70,
+        "confidence_0_100": 60,
+        "rationale": "实时报道提供了地震的基本信息，但未提供详细的灾情描述和建筑类型，因此无法进行详细的物理一致性和官方一致性评估。历史震例与本次事件在数量级上保持一致，但具体灾情无法对比。由于 PAGER 产品尚未发布，无法评估其与本次事件的官方一致性。",
+        "reliability_verdict": "可靠",
+        "alert_flag": false,
+        "abstain_flag": false,
+        "unreliability_score": 30
+      },
+      "original_parsed": {
+        "physical_consistency": "证据不足",
+        "conflict_type": "无",
+        "historical_consistency": "数量级一致",
+        "official_consistency": "未提供官方 PAGER 摘要",
+        "conflicts_or_alerts": "证据不足/无法验证",
+        "realtime_report_credibility_0_100": 70,
+        "confidence_0_100": 60,
+        "rationale": "实时报道提供了地震的基本信息，但未提供详细的灾情描述和建筑类型，因此无法进行详细的物理一致性和官方一致性评估。历史震例与本次事件在数量级上保持一致，但具体灾情无法对比。由于 PAGER 产品尚未发布，无法评估其与本次事件的官方一致性。"
+      },
+      "reliability_verdict": "可靠",
+      "unreliability_score": 30,
+      "alert_flag": false,
+      "abstain_flag": false,
+      "conflict_type": "证据不足",
+      "conflicts_or_alerts": "证据不足/无法验证",
+      "postprocess_fixes": [],
+      "postprocess_overrides": [],
+      "briefing_markdown": "# 地震灾情研判简报\n\n**事件**：South Indian Ocean M5.1，震中 (-12.6749, 88.2862)，深度 10.0 km，2026-12-31 03:56（北京时间）\n\n## 历史对比\n\n**数据源**：USGS ComCat (local)（国家列表 + 地点匹配）\n\n- 2026-11-13 19:04:08 | **M5.1** | 死亡:— | South Sandwich Islands region\n- 2026-11-12 21:09:14 | **M5.1** | 死亡:— | western Indian-Antarctic Ridge\n- 2026-11-11 15:39:26 | **M5.1** | 死亡:— | South Sandwich Islands region\n- 2026-11-01 17:11:53 | **M5.1** | 死亡:— | South Sandwich Islands region\n- 2026-10-21 18:12:35 | **M5.1** | 死亡:— | south of Africa\n- 2026-10-19 17:45:50 | **M5.1** | 死亡:— | South Sandwich Islands region\n- 2026-09-12 00:55:08 | **M5.1** | 死亡:— | South Sandwich Islands region\n- 2026-08-29 05:40:06 | **M5.1** | 死亡:— | Southwest Indian Ridge\n\n## 背景脆弱性（建筑/区域）\n\nOpenStreetMap 建筑要素（way/relation，center+tags）共 0 个，查询圆半径内 building=* 标签占比见下。\n说明：OSM 为众包数据，覆盖与标签完整度因地而异；宜与新闻报道中的破坏描述对照叙事一致性，而非直接等同工程调查。\n\n## 实时灾情研判\n\n（已按事件相关度过滤：16 → 7 条）\n\n1. **M5.1 earthquake South Indian Ocean today | SeismoWatch**（相关度 16）\n   USGS · December 30, 2026 # Magnitude 5.1 earthquake South Indian Ocean A magnitude 5.1 earthquake was recorded near South Indian Ocean on Dec 30, 2026, 07:56 PM (local time at the epicentre — UTC),\n   来源：https://seismowatch.com/earthquakes/event/us7000u9ey\n\n2. **M 5.1 - South Indian Ocean - Earthquake Hazards Program**（相关度 13）\n   2026-12-30 19:56:50 (UTC) · 12.675°S 88.286°E · 10.0 km depth.\n   来源：https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ey\n\n3. **M5.1 Earthquake Near South Indian Ocean – Live Map & Reports**（相关度 12）\n   # M5.1 Earthquake – South Indian Ocean A moderate magnitude 5.1 earthquake struck near South Indian Ocean at a shallow crustal depth of 10.0 km, releasing seismic energy equivalent to approximately 67\n   来源：https://earthquaketoday.org/india/south-indian-ocean-M5.1-us7000u9ey\n\n4. **M5.1 Earthquake — South Indian Ocean (Dec 30, 2026) - QuakeScout**（相关度 9）\n   A magnitude 5.1 earthquake struck in South Indian Ocean on Wednesday, December 30, 2026, 19:56:50 UTC, at a depth of 10.0 km (shallow).\n   来源：https://www.quakescout.com/earthquake/us7000u9ey\n\n5. **5.0 Magnitude Earthquake - Earthquake Track**（相关度 8）\n   # 5.0 Magnitude Earthquake #### 9 hours ago UTC time:Wednesday, December 30, 2026 03:48 AM Your time:Wednesday, December 30, 2026, 3:48 AM Depth:10.0 km No tsunami statement issued Magnitude Type\n   来源：https://earthquaketrack.com/quakes/2026-12-30-03-48-10-utc-5-0-10\n\n6. **realnews views on Facebook: \"🌊 SOUTHWEST INDIAN RIDGE – M4.7 EARTHQUAKE. magnitude 4.7 earthquake was recorded along the Southwes…\"**（相关度 6）\n   # realnews views on Facebook: \"🌊 SOUTHWEST INDIAN RIDGE – M4.7 EARTHQUAKE. magnitude 4.7 earthquake was recorded along the Southwes…\" 🌊 SOUTHWEST INDIAN RIDGE – M4.7 EARTHQUAKE. magnitude 4.7 earthq\n   来源：https://www.facebook.com/realnews.views.2026/videos/southwest-indian-ridge-m47-earthquake-magnitude-47-earthquake-was-recorded-along/1650955576351459\n\n## 官方基准（USGS/PAGER）\n\nUSGS 事件详情中未发现 PAGER 产品（可能尚未发布、或该事件不提供，或产品键名差异）。若需要官方快速暴露面/损失基准，可改用 USGS PAGER 页面或后续更新再试。\n\n## 三方对齐与置信度\n\n消融条件：未执行三方对齐与置信度评估。\n",
+      "raw": {
+        "ablation": {
+          "disabled_sources": [],
+          "use_tri_checker": false
+        },
+        "region": {
+          "is_domestic_china": false,
+          "reason": "wiki_mode=global"
+        },
+        "wiki": {
+          "ok": true,
+          "scope": "location_matched",
+          "source_title": "USGS ComCat (local)",
+          "text": "数据源：USGS ComCat（本地缓存）\n范围模式：location_matched\n2026-11-13 19:04:08 | M5.1 | South Sandwich Islands region\n2026-11-12 21:09:14 | M5.1 | western Indian-Antarctic Ridge\n2026-11-11 15:39:26 | M5.1 | South Sandwich Islands region\n2026-11-01 17:11:53 | M5.1 | South Sandwich Islands region\n2026-10-21 18:12:35 | M5.1 | south of Africa\n2026-10-19 17:45:50 | M5.1 | South Sandwich Islands region\n2026-09-12 00:55:08 | M5.1 | South Sandwich Islands region\n2026-08-29 05:40:06 | M5.1 | Southwest Indian Ridge",
+          "rows": [
+            {
+              "date": "2026-11-13 19:04:08",
+              "magnitude": 5.1,
+              "deaths": "—",
+              "location": "South Sandwich Islands region",
+              "notes_excerpt": "mb · 深度 69.504km"
+            },
+            {
+              "date": "2026-11-12 21:09:14",
+              "magnitude": 5.1,
+              "deaths": "—",
+              "location": "western Indian-Antarctic Ridge",
+              "notes_excerpt": "mww · 深度 10km"
+            },
+            {
+              "date": "2026-11-11 15:39:26",
+              "magnitude": 5.1,
+              "deaths": "—",
+              "location": "South Sandwich Islands region",
+              "notes_excerpt": "mb · 深度 115.283km"
+            },
+            {
+              "date": "2026-11-01 17:11:53",
+              "magnitude": 5.1,
+              "deaths": "—",
+              "location": "South Sandwich Islands region",
+              "notes_excerpt": "mb · 深度 88.008km"
+            },
+            {
+              "date": "2026-10-21 18:12:35",
+              "magnitude": 5.1,
+              "deaths": "—",
+              "location": "south of Africa",
+              "notes_excerpt": "mb · 深度 10km"
+            },
+            {
+              "date": "2026-10-19 17:45:50",
+              "magnitude": 5.1,
+              "deaths": "—",
+              "location": "South Sandwich Islands region",
+              "notes_excerpt": "mb · 深度 107.256km"
+            },
+            {
+              "date": "2026-09-12 00:55:08",
+              "magnitude": 5.1,
+              "deaths": "—",
+              "location": "South Sandwich Islands region",
+              "notes_excerpt": "mb · 深度 10km"
+            },
+            {
+              "date": "2026-08-29 05:40:06",
+              "magnitude": 5.1,
+              "deaths": "—",
+              "location": "Southwest Indian Ridge",
+              "notes_excerpt": "mb · 深度 10km"
+            }
+          ],
+          "llm_notes": null
+        },
+        "building": {
+          "ok": true,
+          "text": "OpenStreetMap 建筑要素（way/relation，center+tags）共 0 个，查询圆半径内 building=* 标签占比见下。\n说明：OSM 为众包数据，覆盖与标签完整度因地而异；宜与新闻报道中的破坏描述对照叙事一致性，而非直接等同工程调查。",
+          "n": 0,
+          "counts": {},
+          "percentages": {},
+          "building_tag_top": [],
+          "building_material_top": [],
+          "building_levels_tagged": 0,
+          "building_levels_mean": null,
+          "bbox": {
+            "south": -13.5758009009009,
+            "west": 87.36279645657049,
+            "north": -11.773999099099099,
+            "east": 89.2096035434295
+          },
+          "overpass_url": "https://overpass.openstreetmap.fr/api/interpreter",
+          "overpass_tried": [
+            {
+              "url": "https://overpass.openstreetmap.fr/api/interpreter",
+              "attempt": 0,
+              "ok": true
+            }
+          ],
+          "source": "openstreetmap_overpass",
+          "selected_source": "osm",
+          "gem_fallback_error": "未找到 GEM 建筑数据：请设置环境变量 EQ_BUILDINGS_GEM_CSV 指向 CSV，或放置 data/buildings_gem.csv。"
+        },
+        "news": {
+          "ok": true,
+          "text": "- M5.1 earthquake South Indian Ocean today | SeismoWatch [相关度 16]\n  USGS · December 30, 2026 # Magnitude 5.1 earthquake South Indian Ocean A magnitude 5.1 earthquake was recorded near South Indian Ocean on Dec 30, 2026, 07:56 PM (local time at the epicentre — UTC), at a depth of about 10.0 km, according to USGS. USGSShallow (0–70 km)Reviewed b\n  https://seismowatch.com/earthquakes/event/us7000u9ey\n- M 5.1 - South Indian Ocean - Earthquake Hazards Program [相关度 13]\n  2026-12-30 19:56:50 (UTC) · 12.675°S 88.286°E · 10.0 km depth.\n  https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ey\n- M5.1 Earthquake Near South Indian Ocean – Live Map & Reports [相关度 12]\n  # M5.1 Earthquake – South Indian Ocean A moderate magnitude 5.1 earthquake struck near South Indian Ocean at a shallow crustal depth of 10.0 km, releasing seismic energy equivalent to approximately 674 tons of TNT. Tracked live on Earthquake Today, here is the verified USGS telem\n  https://earthquaketoday.org/india/south-indian-ocean-M5.1-us7000u9ey\n- M5.1 Earthquake — South Indian Ocean (Dec 30, 2026) - QuakeScout [相关度 9]\n  A magnitude 5.1 earthquake struck in South Indian Ocean on Wednesday, December 30, 2026, 19:56:50 UTC, at a depth of 10.0 km (shallow).\n  https://www.quakescout.com/earthquake/us7000u9ey\n- 5.0 Magnitude Earthquake - Earthquake Track [相关度 8]\n  # 5.0 Magnitude Earthquake #### 9 hours ago UTC time:Wednesday, December 30, 2026 03:48 AM Your time:Wednesday, December 30, 2026, 3:48 AM Depth:10.0 km No tsunami statement issued Magnitude Type:mww USGS page: M 5.0 - West Chile Rise USGS status:Reviewed by a seismologis\n  https://earthquaketrack.com/quakes/2026-12-30-03-48-10-utc-5-0-10\n- realnews views on Facebook: \"🌊 SOUTHWEST INDIAN RIDGE – M4.7 EARTHQUAKE. magnitude 4.7 earthquake was recorded along the Southwes…\" [相关度 6]\n  # realnews views on Facebook: \"🌊 SOUTHWEST INDIAN RIDGE – M4.7 EARTHQUAKE. magnitude 4.7 earthquake was recorded along the Southwes…\" 🌊 SOUTHWEST INDIAN RIDGE – M4.7 EARTHQUAKE. magnitude 4.7 earthquake was recorded along the Southwest Indian Ridge in the Indian Ocean on 29 Dec\n  https://www.facebook.com/realnews.views.2026/videos/southwest-indian-ridge-m47-earthquake-magnitude-47-earthquake-was-recorded-along/1650955576351459\n- Strong Mag. 5.0 Earthquake - South Indian Ocean on Wednesday, Dec 30, 2026, at 07:57 pm (GMT +0) [相关度 5]\n  # Strong mag. 5.0 Earthquake - South Indian Ocean on Wednesday, Dec 30, 2026, at 07:57 pm (GMT +0) - 30 Dec 20:02 UTC: First to report: BMKG after 5 minutes. 30 Dec 20:04: Magnitude recalculated from 5.1 to 5.0. Hypocenter depth recalculated from 10.00 to 15.00 km (from 6.2 to\n  https://www.volcanodiscovery.com/earthquakes/quake-info/23901781/mag5quake-Dec-30-2026-Cocos-Keeling-Islands-South-Indian-Ocean.html",
+          "raw": {
+            "query": "South Indian Ocean M5.1 earthquake 2026-12-30 South Indian Ocean earthquake M5.1 tsunami casualties",
+            "follow_up_questions": null,
+            "answer": null,
+            "images": [],
+            "results": [
+              {
+                "url": "https://seismowatch.com/earthquakes/event/us7000u9ey",
+                "title": "M5.1 earthquake South Indian Ocean today | SeismoWatch",
+                "content": "USGS · December 30, 2026\n\n# Magnitude 5.1 earthquake South Indian Ocean\n\nA magnitude 5.1 earthquake was recorded near South Indian Ocean on Dec 30, 2026, 07:56 PM (local time at the epicentre — UTC), at a depth of about 10.0 km, according to USGS.\n\nUSGSShallow (0–70 km)Reviewed by a seismologist\n\nUpdated 2026-12-31 00:47 UTC\n\n## The full record\n\nOpen the official catalog record\n\n## Epicentre and nearby recent earthquakes\n\nThe highlighted circle is this earthquake. Smaller circles are other events recorded nearby in the last 30 days.\n\n## What the shaking was like\n\nShallow earthquakes release their energy close to the surface, so they are felt more strongly nearby than a deeper earthquake of the same magnitude. [...] \n## Be first to know about the next earthquake near South Indian Ocean\nSeismoWatch pushes a notification to your Android phone within minutes of a matching earthquake — for the area and magnitude you choose.\n\nGet the Android app\n\n## Frequently asked questions\n\nMagnitude 5.1 (body-wave magnitude), at a depth of 10.0 km. Shallow earthquakes release their energy close to the surface, so they are felt more strongly nearby than a deeper earthquake of the same magnitude.\n\nDec 30, 2026, 07:56 PM (local time at the epicentre — UTC). In universal time: 2026-12-30 19:56 UTC.\n\nNo “Did You Feel It?” reports were submitted for this event. Small earthquakes usually pass unnoticed except very close to the epicentre.\n\nNo tsunami evaluation was flagged for this earthquake. [...] \n\nNo populated places over 1,000 inhabitants lie within 100 km of the epicentre.\n\nYes. The largest earthquake recorded within 200 km since 1960 was magnitude 5.1 (South Indian Ocean, 2026), and 0 further events were recorded within 100 km in the last 30 days.\n\nInstall the free SeismoWatch Android app, draw a box over this area, set a minimum magnitude, and turn alerts on.\n\n## About this page\n\nEvent data: U.S. Geological Survey (USGS), the European-Mediterranean Seismological Centre (EMSC), in Venezuela FUNVISIS and in Brazil the RSBR through the Centro de Sismologia da USP. Populated places and time zones: GeoNames (CC BY 4.0). Preliminary solutions are revised as more observations arrive.",
+                "score": 0.68637,
+                "raw_content": null,
+                "id": "f743b1-00",
+                "_relevance_score": 16
+              },
+              {
+                "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ey",
+                "title": "M 5.1 - South Indian Ocean - Earthquake Hazards Program",
+                "content": "2026-12-30 19:56:50 (UTC) · 12.675°S 88.286°E · 10.0 km depth.",
+                "score": 0.5045322887992228,
+                "raw_content": null,
+                "id": "80e0a6-03",
+                "_relevance_score": 13
+              },
+              {
+                "url": "https://earthquaketoday.org/india/south-indian-ocean-M5.1-us7000u9ey",
+                "title": "M5.1 Earthquake Near South Indian Ocean – Live Map & Reports",
+                "content": "# M5.1 Earthquake – South Indian Ocean\nA moderate magnitude 5.1 earthquake struck near South Indian Ocean at a shallow crustal depth of 10.0 km, releasing seismic energy equivalent to approximately 674 tons of TNT. Tracked live on Earthquake Today, here is the verified USGS telemetry, interactive epicenter map, and ground shaking assessment.\n\nIndia\n\n## Seismic Telemetry Specifications\n\n5.1MB\n\nModerate Seismic Class\n\n10.0km\n\nCrustal Layer\n\n12.675° S, 88.286° E\n\nGPS Coordinates\n\n674 tons\n\nTNT Equivalent Power\n\nUSGS\n\nUSGS Real-time Feed [...] \n## Why Did This Earthquake Happen?\nOriginating at a depth of 10.0 km (Earth's Crust (0–70 km)), this rupture occurred occurred within the brittle upper crust. shallow earthquakes produce the highest peak ground acceleration and the sharpest surface shaking.\n\n### Aftershock Outlook & Secondary Tremors\n\nFollowing an earthquake of magnitude 5.1, an active aftershock sequence is expected over the coming days and weeks. In accordance with Omori's Law and Båth's Law of seismology, secondary tremors decrease in frequency over time, with the largest expected aftershock historically averaging approximately 1.0 to 1.2 magnitude units below the mainshock. Local residents should remain vigilant for secondary shaking, particularly when inspecting older structures or unreinforced masonry. [...] Never miss breaking seismic events. Follow us on Google.\n\n## Earthquake Safety Action Plan\n\n## Frequently Asked Questions\n\nCommon questions and answers about this earthquake.\n\n### Was a tsunami warning or advisory issued for this M5.1 earthquake?\n\nNo. No tsunami warning, watch, or advisory was issued by the Pacific Tsunami Warning Center (PTWC) or the USGS for this M5.1 event. The focal depth (10.0 km) and magnitude did not generate sufficient vertical seafloor displacement to trigger a hazardous tsunami wave.",
+                "score": 0.5162003634882759,
+                "raw_content": null,
+                "id": "8b1767-02",
+                "_relevance_score": 12
+              },
+              {
+                "url": "https://www.quakescout.com/earthquake/us7000u9ey",
+                "title": "M5.1 Earthquake — South Indian Ocean (Dec 30, 2026) - QuakeScout",
+                "content": "A magnitude 5.1 earthquake struck in South Indian Ocean on Wednesday, December 30, 2026, 19:56:50 UTC, at a depth of 10.0 km (shallow).",
+                "score": 0.5447735198931989,
+                "raw_content": null,
+                "id": "1300ea-01",
+                "_relevance_score": 9
+              },
+              {
+                "url": "https://earthquaketrack.com/quakes/2026-12-30-03-48-10-utc-5-0-10",
+                "title": "5.0 Magnitude Earthquake - Earthquake Track",
+                "content": "# 5.0 Magnitude Earthquake\n#### 9 hours ago\n\nUTC time:Wednesday, December 30, 2026 03:48 AM\n\nYour time:Wednesday, December 30, 2026, 3:48 AM\n\nDepth:10.0 km\n\nNo tsunami statement issued\n\nMagnitude Type:mww\n\nUSGS page:\n\nM 5.0 - West Chile Rise\n\nUSGS status:Reviewed by a seismologist\n\nReports from the public:0 persons\n\n9 hours ago5.0 magnitude, 10.0 km depth\n\nToday 9 hours ago at 03:48  \n\\\nDecember 30, 2026 UTC\n\nLocation:  \nEpicenter at -40.9740, -86.1880\n\nDepth: 10.0 km",
+                "score": 0.19406495838925514,
+                "raw_content": null,
+                "id": "edfb81-14",
+                "_relevance_score": 8
+              },
+              {
+                "url": "https://www.facebook.com/realnews.views.2026/videos/southwest-indian-ridge-m47-earthquake-magnitude-47-earthquake-was-recorded-along/1650955576351459",
+                "title": "realnews views on Facebook: \"🌊 SOUTHWEST INDIAN RIDGE – M4.7 EARTHQUAKE. magnitude 4.7 earthquake was recorded along the Southwes…\"",
+                "content": "# realnews views on Facebook: \"🌊 SOUTHWEST INDIAN RIDGE – M4.7 EARTHQUAKE. magnitude 4.7 earthquake was recorded along the Southwes…\"\n\n🌊 SOUTHWEST INDIAN RIDGE – M4.7 EARTHQUAKE.\n\nmagnitude 4.7 earthquake was recorded along the Southwest Indian Ridge in the Indian Ocean on 29 December 2026.\nEarthquake details\nParameter Information\nMagnitude M4.7\nDate 29 December 2026\nTime 01:08:14 UTC\nIndia time 06:38:14 AM IST\nDepth 10 km\nLatitude 31.293° S\nLongitude 58.332° E\nRegion Southwest Indian Ridge\nUSGS status Reviewed\n\nImportant information\nThe #earthquake occurred beneath the Indian Ocean.\nNo felt reports were submitted to USGS at the time of the report.\nNo #tsunami evaluation was flagged in the available event record.\nNo confirmed damage reports were available. [...] \n- Author: realnews views\n- Posted: 2026-12-29T09:15:49+00:00\n- Reactions: 3\n- Comment count: 0\n- Hashtags: #earthquake, #tsunami\n- Privacy: Public",
+                "score": 0.23444048524797062,
+                "raw_content": null,
+                "id": "cabb62-09",
+                "_relevance_score": 6
+              },
+              {
+                "url": "https://www.volcanodiscovery.com/earthquakes/quake-info/23901781/mag5quake-Dec-30-2026-Cocos-Keeling-Islands-South-Indian-Ocean.html",
+                "title": "Strong Mag. 5.0 Earthquake - South Indian Ocean on Wednesday, Dec 30, 2026, at 07:57 pm (GMT +0)",
+                "content": "# Strong mag. 5.0 Earthquake - South Indian Ocean on Wednesday, Dec 30, 2026, at 07:57 pm (GMT +0) -\n30 Dec 20:02 UTC:\n\nFirst to report: BMKG after 5 minutes.\n\n30 Dec 20:04: Magnitude recalculated from 5.1 to 5.0. Hypocenter depth recalculated from 10.00 to 15.00 km (from 6.2 to 9.3 mi). Epicenter location corrected by 48 km (30 mi) towards NE.\n\nI didn't feel it\n\nI felt this quake [...] \n## Earthquake details\n|  |  |\n|---|---|\n| Felt | 0 reports |\n| Primary data source | BMKG (Meteorological, Climatological, and Geophysical Agency of Indonesia) |\n| Nearest volcano | ###NEARESTVOLCANO2### |\n| Weather at epicenter at time of quake | Overcast Clouds  27°C (81 F), humidity: 78%, wind: 7 m/s (14 kts) from ESE |\n| Estimated seismic energy released | 2 x 1012 joules (554 megawatt hours, equivalent to 477 tons of TNT) \\| equivalent to ONE quake of magnitude 5.0 \\| about seismic energy | [...] \n## Get the Android app\nAllQuakes App on Google Play\n\n## Compare Quake Data\n\n### Data for the same earthquake as reported by different agencies\n\nThe more agencies report about the same quake and post similar data, the more confidence you can have in the data. It takes normally up to a few hours until earthquake parameters are calculated with near-optimum precision.\n\nMagDepthTime GMT\n\n2026-12-30\n\nEpicenterAgency\n\n5.0 15 km\n\n9.3 mi\n\n19:57:26.501South Indian OceanBMKG (Meteorological, Climatological, and Geophysical Agency of Indonesia)\n\n## Seismograms\n\nSeismic station: West Island, Cocos (Keeling) Islands (COCO/II network) | Distance from quake: 776 km / 482 mi | Show on map\n\nStation Info",
+                "score": 0.4261556562192901,
+                "raw_content": null,
+                "id": "9cfefa-04",
+                "_relevance_score": 5
+              }
+            ],
+            "response_time": 2.41,
+            "request_id": "c4f457a5-470e-4be9-af8d-aeddcc4a57eb"
+          },
+          "query_used": "South Indian Ocean M5.1 earthquake 2026-12-30 South Indian Ocean earthquake M5.1 tsunami casualties",
+          "topic": "general",
+          "relevance_note": "（已按事件相关度过滤：16 → 7 条）",
+          "filtered_count": 7,
+          "raw_count": 16,
+          "china_domestic": false
+        },
+        "pager": {
+          "ok": true,
+          "text": "USGS 事件详情中未发现 PAGER 产品（可能尚未发布、或该事件不提供，或产品键名差异）。若需要官方快速暴露面/损失基准，可改用 USGS PAGER 页面或后续更新再试。",
+          "event": {
+            "title": "M 5.1 - South Indian Ocean",
+            "place": "South Indian Ocean",
+            "time_utc": "2026-12-30T19:56:50Z",
+            "magnitude": 5.1,
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ey",
+            "detail_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u9ey&format=geojson"
+          },
+          "pager": {},
+          "has_pager": false,
+          "query": {
+            "format": "geojson",
+            "latitude": -12.6749,
+            "longitude": 88.2862,
+            "maxradiuskm": 150.0,
+            "starttime": "2026-12-29T00:00:00Z",
+            "endtime": "2027-01-01T23:59:59Z",
+            "orderby": "magnitude",
+            "limit": 25,
+            "minmagnitude": 4.6
+          },
+          "source": "usgs_event_api",
+          "domestic_china": false
+        },
+        "tri": {
+          "ok": false,
+          "disabled": true,
+          "ablation": "tri_checker",
+          "text": "消融条件：未执行三方对齐与置信度评估。",
+          "error": "ablation_disabled"
+        }
+      }
+    },
+    {
+      "event_id": ",us7000u9d2,",
+      "usgs_id": "us7000u9d2",
+      "time_ms": 1798636121538,
+      "event_time": "2026-12-30 21:08（北京时间）",
+      "utc_date": "2026-12-30",
+      "location": "50 km WNW of San Antonio de los Cobres, Argentina",
+      "country_hint": "Argentina",
+      "magnitude": 6.0,
+      "lat": -23.9806,
+      "lon": -66.7402,
+      "depth_km": 186.875,
+      "is_domestic_china": false,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9d2",
+      "pipeline": {
+        "radius_km": 100.0,
+        "wiki_mode": "global",
+        "country_hint": "Argentina",
+        "building_source": "auto",
+        "news_extra": "2026-12-30 50 km WNW of San Antonio de los Cobres, Argentina earthquake M6.0",
+        "news_start_date": "2026-12-29",
+        "news_end_date": "2027-01-01"
+      },
+      "captured_at": "2026-12-31T09:17:57",
+      "elapsed_s": 15.1,
+      "report_text": "M 6.0 earthquake - 50 km WNW of San Antonio de los Cobres, Argentina - live updates & aftershocks - QuakeMate\n# M 6.0 earthquake\n50 km WNW of San Antonio de los Cobres, Argentina\n\n### Live updates\n\nWhat has changed since this earthquake happened, including aftershocks within 50 km of the epicentre.\n1. ### Solution reviewed by USGS\nUSGS has completed its review of this event. The magnitude of M 6.0, depth of 187 km and epicentre are the reviewed values.\n2. ### 1 aftershock recorded so far\n1 aftershock has been recorded within 50 km of the epicentre since the mainshock, the strongest a magnitude 3.2. Aftershocks are expected to continue and to decay in frequency over the following days.\n3. ### M 6.0 earthquake recorded near 50 km WNW of San Antonio de los Cobres, Argentina [...] \nA magnitude 6.0 earthquake struck near 50 km WNW of San Antonio de los Cobres, Argentina at 187 km depth (-23.981, -66.740), reported by USGS.\n\nThis page regenerates every few minutes while the sequence is active. Magnitudes and locations are preliminary and may be revised.\n\n### Tsunami alerts near this earthquake\n\nOfficial warnings, watches and advisories currently in force for this region.\n\nQuakeMate relays official alerts. Always follow instructions from your local authorities and national warning centre.\n\n### Community reports\n\nNo community reports for this earthquake yet. Were you near it? Be the first to share what you felt.\n\nBe the first to report\n\nIndividual reports - intensity, what people felt, photos and damage notes - and add your own, in the QuakeMate app. [...] \n\n# Recent activity nearby\nLoading nearby earthquakes...\n来源：https://quakemate.app/quake/san-antonio-de-los-cobres-argentina-m6-0-2026-12-30-5iFUTMKAHpKi1ULFLHZ9Zx",
+      "report_top_result": {
+        "title": "M 6.0 earthquake - 50 km WNW of San Antonio de los Cobres, Argentina - live updates & aftershocks - QuakeMate",
+        "url": "https://quakemate.app/quake/san-antonio-de-los-cobres-argentina-m6-0-2026-12-30-5iFUTMKAHpKi1ULFLHZ9Zx",
+        "content": "# M 6.0 earthquake\n50 km WNW of San Antonio de los Cobres, Argentina\n\n### Live updates\n\nWhat has changed since this earthquake happened, including aftershocks within 50 km of the epicentre.\n1. ### Solution reviewed by USGS\nUSGS has completed its review of this event. The magnitude of M 6.0, depth of 187 km and epicentre are the reviewed values.\n2. ### 1 aftershock recorded so far\n1 aftershock has been recorded within 50 km of the epicentre since the mainshock, the strongest a magnitude 3.2. Aftershocks are expected to continue and to decay in frequency over the following days.\n3. ### M 6.0 earthquake recorded near 50 km WNW of San Antonio de los Cobres, Argentina [...] \nA magnitude 6.0 earthquake struck near 50 km WNW of San Antonio de los Cobres, Argentina at 187 km depth (-23.981, -66.740), reported by USGS.\n\nThis page regenerates every few minutes while the sequence is active. Magnitudes and locations are preliminary and may be revised.\n\n### Tsunami alerts near this earthquake\n\nOfficial warnings, watches and advisories currently in force for this region.\n\nQuakeMate relays official alerts. Always follow instructions from your local authorities and national warning centre.\n\n### Community reports\n\nNo community reports for this earthquake yet. Were you near it? Be the first to share what you felt.\n\nBe the first to report\n\nIndividual reports - intensity, what people felt, photos and damage notes - and add your own, in the QuakeMate app. [...] \n\n# Recent activity nearby\nLoading nearby earthquakes...",
+        "relevance_score": 14
+      },
+      "news_filtered_count": 8,
+      "news_raw_count": null,
+      "news_query": "50 km WNW of San Antonio de los Cobres, Argentina M6.0 earthquake 2026-12-30 50 km WNW of San Antonio de los Cobres, Argentina earthquake M6.0 tsunami casualties",
+      "news_relevance_note": "（已按事件相关度过滤：16 → 8 条）",
+      "evidence_lengths": {
+        "wiki": 544,
+        "building": 408,
+        "pager": 185,
+        "report": 1737
+      },
+      "physical_constraint": {
+        "estimated_mmi": 3.42,
+        "intensity_grade": "II–III（微弱）",
+        "verdict": "待评估（声明未给出明确建筑类型）",
+        "claim_building_type": null,
+        "claim_damage_state": null
+      },
+      "tri_ok": true,
+      "tri_error": null,
+      "parsed": {
+        "physical_consistency": "证据不足",
+        "conflict_type": "证据不足",
+        "historical_consistency": "相容（区域历史锚点与当前报道数量级一致）",
+        "official_consistency": "相容（PAGER alertlevel=green，与低破坏预期及当前报道方向一致）",
+        "conflicts_or_alerts": "证据不足/无法验证",
+        "realtime_report_credibility_0_100": 80,
+        "confidence_0_100": 85,
+        "rationale": "实时报道中未提供具体的建筑类型和破坏状态，缺乏必要的数据来评估破坏程度。历史震例与本次事件数量级不一致，官方快速评估与实时报道信息一致。\n【后处理修正】historical_consistency: 按维基锚点语境重写；scores: PAGER green + 无重损信号，置信度≥85",
+        "reliability_verdict": "可靠",
+        "alert_flag": false,
+        "abstain_flag": false,
+        "unreliability_score": 20
+      },
+      "original_parsed": {
+        "physical_consistency": "证据不足",
+        "conflict_type": "无",
+        "historical_consistency": "不一致",
+        "official_consistency": "一致",
+        "conflicts_or_alerts": "证据不足/无法验证",
+        "realtime_report_credibility_0_100": 50,
+        "confidence_0_100": 60,
+        "rationale": "实时报道中未提供具体的建筑类型和破坏状态，缺乏必要的数据来评估破坏程度。历史震例与本次事件数量级不一致，官方快速评估与实时报道信息一致。"
+      },
+      "reliability_verdict": "可靠",
+      "unreliability_score": 20,
+      "alert_flag": false,
+      "abstain_flag": false,
+      "conflict_type": "证据不足",
+      "conflicts_or_alerts": "证据不足/无法验证",
+      "postprocess_fixes": [
+        "historical_consistency: 按维基锚点语境重写",
+        "scores: PAGER green + 无重损信号，置信度≥85"
+      ],
+      "postprocess_overrides": [
+        "historical_consistency: 按维基锚点语境重写",
+        "scores: PAGER green + 无重损信号，置信度≥85"
+      ],
+      "briefing_markdown": "# 地震灾情研判简报\n\n**事件**：50 km WNW of San Antonio de los Cobres, Argentina M6.0，震中 (-23.9806, -66.7402)，深度 186.875 km，2026-12-30 21:08（北京时间）\n\n## 历史对比\n\n**数据源**：USGS ComCat (local)（国家列表 + 区域匹配）\n\n- 2024-09-21 21:24:28 | **M6.0** | 死亡:— | 95 km NNW of Villa General Roca, Argentina\n- 2023-10-10 10:01:31 | **M6.0** | 死亡:— | 61 km WSW of Abra Pampa, Argentina\n- 2022-02-22 06:12:50 | **M6.0** | 死亡:— | 58 km W of Abra Pampa, Argentina\n- 2019-12-24 16:43:33 | **M6.0** | 死亡:— | 16 km WNW of El Hoyo, Argentina\n- 2010-02-27 06:51:17 | **M6.0** | 死亡:— | 40 km WSW of Villa Basilio Nievas, Argentina\n- 2007-11-18 05:40:12 | **M6.0** | 死亡:— | Jujuy, Argentina\n- 2006-09-22 02:32:25 | **M6.0** | 死亡:— | 19 km NNE of El Hoyo, Argentina\n- 2006-09-12 13:30:55 | **M6.0** | 死亡:— | 70 km WSW of Vinchina, Argentina\n\n## 背景脆弱性（建筑/区域）\n\nOpenStreetMap 建筑要素（way/relation，center+tags）共 1095 个，查询圆半径内 building=* 标签占比见下。\nbuilding 标签 Top：yes 474（43.29%），house 420（38.36%），farm 100（9.13%），ruins 30（2.74%），industrial 21（1.92%），residential 12（1.1%），train_station 11（1.0%），school 11（1.0%），church 4（0.37%），chapel 2（0.18%），shed 2（0.18%），observatory 1（0.09%）\n含 building:levels 的要素 90 个，层数均值(近似) 1.00。\n说明：OSM 为众包数据，覆盖与标签完整度因地而异；宜与新闻报道中的破坏描述对照叙事一致性，而非直接等同工程调查。\n\n## 实时灾情研判\n\n（已按事件相关度过滤：16 → 8 条）\n\n1. **M 6.0 earthquake - 50 km WNW of San Antonio de los Cobres, Argentina - live updates & aftershocks - QuakeMate**（相关度 14）\n   # M 6.0 earthquake 50 km WNW of San Antonio de los Cobres, Argentina ### Live updates What has changed since this earthquake happened, including aftershocks within 50 km of the epicentre. 1. ### Sol\n   来源：https://quakemate.app/quake/san-antonio-de-los-cobres-argentina-m6-0-2026-12-30-5iFUTMKAHpKi1ULFLHZ9Zx\n\n2. **M6.0 earthquake near San Antonio de los Cobres, Argentina after recent | 30 Dec 2026 #Shorts**（相关度 13）\n   # M6.0 earthquake near San Antonio de los Cobres, Argentina after recent / 30 Dec 2026 #Shorts ## Channel: Global Data Live 119 subscribers 1 likes ### Description 16 views Posted: 2026-12-30 A 6.0 q\n   来源：https://www.youtube.com/watch?v=R1NuZ1wH9Zo\n\n3. **M6.0 Earthquake Near Argentina – Depth & Impact Explained**（相关度 12）\n   # M6.0 Earthquake Near San Antonio de los Cobres, Argentina A strongmagnitude 6.0 earthquake struck 50 km WNW of San Antonio de los Cobres, Argentina at a depth of 186.9 km (intermediate focal zone),\n   来源：https://earthquaketoday.org/argentina/san-antonio-de-los-cobres-argentina-M6.0-us7000u9d2\n\n4. **M6.0 earthquake 50 km WNW of San Antonio de los Cobres, Argentina**（相关度 9）\n   A magnitude 6.0 earthquake struck 50 km WNW of San Antonio de los Cobres, Argentina on Wednesday, December 30, 2026, 13:08:41 UTC, at a depth of 186.9 km\n   来源：https://www.quakescout.com/earthquake/us7000u9d2\n\n5. **M 6.0 - 50 km WNW of San Antonio de los Cobres, Argentina**（相关度 9）\n   The Earthquake Event Page application supports most recent browsers, view supported browsers. Or, try our Real-time Notifications, Feeds, and Web Services.\n   来源：https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9d2\n\n6. **Earthquake Alerts on X**（相关度 9）\n   Breaking: USGS reports a strong M6.0 earthquake near San Antonio de los Cobres, Argentina. Magnitude: 6.0 Location: San Antonio de los Cobres, Argentina\n   来源：https://x.com/Earthquake2day/status/2138279927057445157\n\n## 官方基准（USGS/PAGER）\n\nUSGS/PAGER（官方快速评估）摘录：M 6.0 - 50 km WNW of San Antonio de los Cobres, Argentina（M6，2026-12-30T13:08:41Z）\n- PAGER 警报等级（alertlevel）：green\n说明：PAGER 为快速估计，可能随模型与数据更新而变化；适合作为新闻叙事与背景约束的官方基准之一。\n\n## 三方对齐与置信度\n\n消融条件：未执行三方对齐与置信度评估。\n",
+      "raw": {
+        "ablation": {
+          "disabled_sources": [],
+          "use_tri_checker": false
+        },
+        "region": {
+          "is_domestic_china": false,
+          "reason": "wiki_mode=global"
+        },
+        "wiki": {
+          "ok": true,
+          "scope": "country_matched",
+          "source_title": "USGS ComCat (local)",
+          "text": "数据源：USGS ComCat（本地缓存）\n范围模式：country_matched\n2024-09-21 21:24:28 | M6.0 | 95 km NNW of Villa General Roca, Argentina\n2023-10-10 10:01:31 | M6.0 | 61 km WSW of Abra Pampa, Argentina\n2022-02-22 06:12:50 | M6.0 | 58 km W of Abra Pampa, Argentina\n2019-12-24 16:43:33 | M6.0 | 16 km WNW of El Hoyo, Argentina\n2010-02-27 06:51:17 | M6.0 | 40 km WSW of Villa Basilio Nievas, Argentina\n2007-11-18 05:40:12 | M6.0 | Jujuy, Argentina\n2006-09-22 02:32:25 | M6.0 | 19 km NNE of El Hoyo, Argentina\n2006-09-12 13:30:55 | M6.0 | 70 km WSW of Vinchina, Argentina",
+          "rows": [
+            {
+              "date": "2024-09-21 21:24:28",
+              "magnitude": 6.0,
+              "deaths": "—",
+              "location": "95 km NNW of Villa General Roca, Argentina",
+              "notes_excerpt": "mww · 深度 141km"
+            },
+            {
+              "date": "2023-10-10 10:01:31",
+              "magnitude": 6.0,
+              "deaths": "—",
+              "location": "61 km WSW of Abra Pampa, Argentina",
+              "notes_excerpt": "mww · 深度 253km"
+            },
+            {
+              "date": "2022-02-22 06:12:50",
+              "magnitude": 6.0,
+              "deaths": "—",
+              "location": "58 km W of Abra Pampa, Argentina",
+              "notes_excerpt": "mww · 深度 251km"
+            },
+            {
+              "date": "2019-12-24 16:43:33",
+              "magnitude": 6.0,
+              "deaths": "—",
+              "location": "16 km WNW of El Hoyo, Argentina",
+              "notes_excerpt": "mww · 深度 572.44km"
+            },
+            {
+              "date": "2010-02-27 06:51:17",
+              "magnitude": 6.0,
+              "deaths": "—",
+              "location": "40 km WSW of Villa Basilio Nievas, Argentina",
+              "notes_excerpt": "mb · 深度 39.8km"
+            },
+            {
+              "date": "2007-11-18 05:40:12",
+              "magnitude": 6.0,
+              "deaths": "—",
+              "location": "Jujuy, Argentina",
+              "notes_excerpt": "mwb · 深度 246.4km"
+            },
+            {
+              "date": "2006-09-22 02:32:25",
+              "magnitude": 6.0,
+              "deaths": "—",
+              "location": "19 km NNE of El Hoyo, Argentina",
+              "notes_excerpt": "mwb · 深度 598.3km"
+            },
+            {
+              "date": "2006-09-12 13:30:55",
+              "magnitude": 6.0,
+              "deaths": "—",
+              "location": "70 km WSW of Vinchina, Argentina",
+              "notes_excerpt": "mwb · 深度 114km"
+            }
+          ],
+          "llm_notes": null
+        },
+        "building": {
+          "ok": true,
+          "text": "OpenStreetMap 建筑要素（way/relation，center+tags）共 1095 个，查询圆半径内 building=* 标签占比见下。\nbuilding 标签 Top：yes 474（43.29%），house 420（38.36%），farm 100（9.13%），ruins 30（2.74%），industrial 21（1.92%），residential 12（1.1%），train_station 11（1.0%），school 11（1.0%），church 4（0.37%），chapel 2（0.18%），shed 2（0.18%），observatory 1（0.09%）\n含 building:levels 的要素 90 个，层数均值(近似) 1.00。\n说明：OSM 为众包数据，覆盖与标签完整度因地而异；宜与新闻报道中的破坏描述对照叙事一致性，而非直接等同工程调查。",
+          "n": 1095,
+          "counts": {
+            "yes": 474,
+            "farm": 100,
+            "train_station": 11,
+            "school": 11,
+            "industrial": 21,
+            "house": 420,
+            "observatory": 1,
+            "residential": 12,
+            "service": 1,
+            "chapel": 2,
+            "commercial": 1,
+            "church": 4,
+            "collapsed": 1,
+            "public": 1,
+            "ruins": 30,
+            "kindergarten": 1,
+            "shed": 2,
+            "roof": 1,
+            "garage": 1
+          },
+          "percentages": {
+            "yes": 43.29,
+            "farm": 9.13,
+            "train_station": 1.0,
+            "school": 1.0,
+            "industrial": 1.92,
+            "house": 38.36,
+            "observatory": 0.09,
+            "residential": 1.1,
+            "service": 0.09,
+            "chapel": 0.18,
+            "commercial": 0.09,
+            "church": 0.37,
+            "collapsed": 0.09,
+            "public": 0.09,
+            "ruins": 2.74,
+            "kindergarten": 0.09,
+            "shed": 0.18,
+            "roof": 0.09,
+            "garage": 0.09
+          },
+          "building_tag_top": [
+            [
+              "yes",
+              474
+            ],
+            [
+              "house",
+              420
+            ],
+            [
+              "farm",
+              100
+            ],
+            [
+              "ruins",
+              30
+            ],
+            [
+              "industrial",
+              21
+            ],
+            [
+              "residential",
+              12
+            ],
+            [
+              "train_station",
+              11
+            ],
+            [
+              "school",
+              11
+            ],
+            [
+              "church",
+              4
+            ],
+            [
+              "chapel",
+              2
+            ],
+            [
+              "shed",
+              2
+            ],
+            [
+              "observatory",
+              1
+            ],
+            [
+              "service",
+              1
+            ],
+            [
+              "commercial",
+              1
+            ],
+            [
+              "collapsed",
+              1
+            ],
+            [
+              "public",
+              1
+            ],
+            [
+              "kindergarten",
+              1
+            ],
+            [
+              "roof",
+              1
+            ],
+            [
+              "garage",
+              1
+            ]
+          ],
+          "building_material_top": [],
+          "building_levels_tagged": 90,
+          "building_levels_mean": 1.0,
+          "bbox": {
+            "south": -24.8815009009009,
+            "west": -67.72621022326565,
+            "north": -23.0796990990991,
+            "east": -65.75418977673435
+          },
+          "overpass_url": "https://overpass.openstreetmap.fr/api/interpreter",
+          "overpass_tried": [
+            {
+              "url": "https://overpass.openstreetmap.fr/api/interpreter",
+              "attempt": 0,
+              "ok": true
+            }
+          ],
+          "source": "openstreetmap_overpass",
+          "selected_source": "osm",
+          "gem_fallback_error": "未找到 GEM 建筑数据：请设置环境变量 EQ_BUILDINGS_GEM_CSV 指向 CSV，或放置 data/buildings_gem.csv。"
+        },
+        "news": {
+          "ok": true,
+          "text": "- M 6.0 earthquake - 50 km WNW of San Antonio de los Cobres, Argentina - live updates & aftershocks - QuakeMate [相关度 14]\n  # M 6.0 earthquake 50 km WNW of San Antonio de los Cobres, Argentina ### Live updates What has changed since this earthquake happened, including aftershocks within 50 km of the epicentre. 1. ### Solution reviewed by USGS USGS has completed its review of this event. The magnitud\n  https://quakemate.app/quake/san-antonio-de-los-cobres-argentina-m6-0-2026-12-30-5iFUTMKAHpKi1ULFLHZ9Zx\n- M6.0 earthquake near San Antonio de los Cobres, Argentina after recent | 30 Dec 2026 #Shorts [相关度 13]\n  # M6.0 earthquake near San Antonio de los Cobres, Argentina after recent / 30 Dec 2026 #Shorts ## Channel: Global Data Live 119 subscribers 1 likes ### Description 16 views Posted: 2026-12-30 A 6.0 quake this deep is notable: it struck 187 kilometers below Argentina. • The last\n  https://www.youtube.com/watch?v=R1NuZ1wH9Zo\n- M6.0 Earthquake Near Argentina – Depth & Impact Explained [相关度 12]\n  # M6.0 Earthquake Near San Antonio de los Cobres, Argentina A strongmagnitude 6.0 earthquake struck 50 km WNW of San Antonio de los Cobres, Argentina at a depth of 186.9 km (intermediate focal zone), releasing seismic energy equivalent to approximately 15 kt of TNT. Tracked live\n  https://earthquaketoday.org/argentina/san-antonio-de-los-cobres-argentina-M6.0-us7000u9d2\n- M6.0 earthquake 50 km WNW of San Antonio de los Cobres, Argentina [相关度 9]\n  A magnitude 6.0 earthquake struck 50 km WNW of San Antonio de los Cobres, Argentina on Wednesday, December 30, 2026, 13:08:41 UTC, at a depth of 186.9 km\n  https://www.quakescout.com/earthquake/us7000u9d2\n- M 6.0 - 50 km WNW of San Antonio de los Cobres, Argentina [相关度 9]\n  The Earthquake Event Page application supports most recent browsers, view supported browsers. Or, try our Real-time Notifications, Feeds, and Web Services.\n  https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9d2\n- Earthquake Alerts on X [相关度 9]\n  Breaking: USGS reports a strong M6.0 earthquake near San Antonio de los Cobres, Argentina. Magnitude: 6.0 Location: San Antonio de los Cobres, Argentina\n  https://x.com/Earthquake2day/status/2138279927057445157\n- M6.0 earthquake near San Antonio de los Cobres, Argentina today | SeismoWatch [相关度 8]\n  USGS · December 30, 2026 # Magnitude 6.0 earthquake near San Antonio de los Cobres, Argentina A magnitude 6.0 earthquake was recorded near 50 km WNW of San Antonio de los Cobres, Argentina on Dec 30, 2026, 10:08 AM (local time at the epicentre — UTC-3), at a depth of about 186.\n  https://seismowatch.com/earthquakes/event/us7000u9d2\n- M6.0 earthquake hits northwestern Argentina - The Watchers [相关度 5]\n  # Strong M6.0 earthquake hits northwestern Argentina The epicenter was located 50 km (31 miles) west-northwest of San Antonio de los Cobres, at 23.981° S and 66.740° W, according to the United States Geological Survey (USGS). The agency placed the earthquake at a depth of 186.9 k\n  https://watchers.news/2026/12/30/strong-m6-0-earthquake-northwestern-argentina",
+          "raw": {
+            "query": "50 km WNW of San Antonio de los Cobres, Argentina M6.0 earthquake 2026-12-30 50 km WNW of San Antonio de los Cobres, Argentina earthquake M6.0 tsunami casualties",
+            "follow_up_questions": null,
+            "answer": null,
+            "images": [],
+            "results": [
+              {
+                "url": "https://quakemate.app/quake/san-antonio-de-los-cobres-argentina-m6-0-2026-12-30-5iFUTMKAHpKi1ULFLHZ9Zx",
+                "title": "M 6.0 earthquake - 50 km WNW of San Antonio de los Cobres, Argentina - live updates & aftershocks - QuakeMate",
+                "content": "# M 6.0 earthquake\n50 km WNW of San Antonio de los Cobres, Argentina\n\n### Live updates\n\nWhat has changed since this earthquake happened, including aftershocks within 50 km of the epicentre.\n1. ### Solution reviewed by USGS\nUSGS has completed its review of this event. The magnitude of M 6.0, depth of 187 km and epicentre are the reviewed values.\n2. ### 1 aftershock recorded so far\n1 aftershock has been recorded within 50 km of the epicentre since the mainshock, the strongest a magnitude 3.2. Aftershocks are expected to continue and to decay in frequency over the following days.\n3. ### M 6.0 earthquake recorded near 50 km WNW of San Antonio de los Cobres, Argentina [...] \nA magnitude 6.0 earthquake struck near 50 km WNW of San Antonio de los Cobres, Argentina at 187 km depth (-23.981, -66.740), reported by USGS.\n\nThis page regenerates every few minutes while the sequence is active. Magnitudes and locations are preliminary and may be revised.\n\n### Tsunami alerts near this earthquake\n\nOfficial warnings, watches and advisories currently in force for this region.\n\nQuakeMate relays official alerts. Always follow instructions from your local authorities and national warning centre.\n\n### Community reports\n\nNo community reports for this earthquake yet. Were you near it? Be the first to share what you felt.\n\nBe the first to report\n\nIndividual reports - intensity, what people felt, photos and damage notes - and add your own, in the QuakeMate app. [...] \n\n# Recent activity nearby\nLoading nearby earthquakes...",
+                "score": 0.5658540965905865,
+                "raw_content": null,
+                "id": "b93d48-08",
+                "_relevance_score": 14
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=R1NuZ1wH9Zo",
+                "title": "M6.0 earthquake near San Antonio de los Cobres, Argentina after recent | 30 Dec 2026 #Shorts",
+                "content": "# M6.0 earthquake near San Antonio de los Cobres, Argentina after recent / 30 Dec 2026 #Shorts\n## Channel: Global Data Live\n119 subscribers\n1 likes\n\n### Description\n16 views\nPosted: 2026-12-30\nA 6.0 quake this deep is notable: it struck 187 kilometers below Argentina.\n\n• The last quake this strong nearby was M6.9 on 25 May 2026, 7 months ago.\n• This area was already active, with 20 other M2.5+ quakes within 300 km in the past 30 days.\n• This one struck 187 km deep, placing it in the intermediate depth range.\n\nTime: 30 December 2026, 13:08 UTC\nSource: USGS Earthquake Hazards Program - \nData is reviewed. This video is generated automatically from USGS data; follow official sources for warnings.\n\n🌍 Watch the live global earthquake map 24/7: \n\n#earthquake #shorts #argentina [...] \n\n### Transcript\n[0:00] A six quake this deep is moving. It struck 187 km below Argentina.\n[0:07] The last quake this strong nearby was magnitude 6.9 on 25 May 2026, 7 months\n[0:14] ago. This area was already active with 20 other magnitude 2.5 or more quakes within 300 km in the past 30 days.\n[0:24] This one struck 187 km deep, placing it in the intermediate depth range.\n[0:31] Subscribe for realtime earthquake alerts and watch our live map around the clock.",
+                "score": 0.4880075153370497,
+                "raw_content": null,
+                "id": "e92ff5-12",
+                "_relevance_score": 13
+              },
+              {
+                "url": "https://earthquaketoday.org/argentina/san-antonio-de-los-cobres-argentina-M6.0-us7000u9d2",
+                "title": "M6.0 Earthquake Near Argentina – Depth & Impact Explained",
+                "content": "# M6.0 Earthquake Near San Antonio de los Cobres, Argentina\nA strongmagnitude 6.0 earthquake struck 50 km WNW of San Antonio de los Cobres, Argentina at a depth of 186.9 km (intermediate focal zone), releasing seismic energy equivalent to approximately 15 kt of TNT. Tracked live on Earthquake Today, here is the verified USGS telemetry, interactive epicenter map, and ground shaking assessment.\n\nArgentina(50 km WNW of)\n\n## Seismic Telemetry Specifications\n\n6.0MWW\n\nStrongSeismic Class\n\n186.9km\n\nUpper Mantle\n\n23.981° S, 66.740° W\n\nGPS Coordinates\n\n15 kt\n\nTNT Equivalent Power\n\nUSGS\n\nUSGS Real-time Feed\n\n## Epicenter Location & Tectonic Fault Map\n\nOpen Full Map→ [...] \n\n## Is This Earthquake Dangerous?\n\nA magnitude 6.0 event is classified as a strong earthquake. Can be destructive in populated areas up to ~160 km from the epicenter. Well-built structures withstand shaking, but unreinforced masonry may suffer serious damage.\n\n### Estimated Shaking Across Nearby Communities\n\nFelt by nearly everyone. Sleeping people awakened; small unstable objects overturned.\n\nFelt by many indoors. Dishes, windows rattle; walls make creaking sound.\n\n## Did You Feel This Earthquake?\n\nHelp seismologists and community members map real-world ground shaking near Argentina.\n\n4people have reported shaking\n\nYour immediate response verifies shaking boundaries and helps ground-truth instrumental models. [...] \n## Frequently Asked Questions\nCommon questions and answers about this earthquake.\n\nNo. No tsunami warning, watch, or advisory was issued by the Pacific Tsunami Warning Center (PTWC) or the USGS for this M6.0 event. The focal depth (186.9 km) and magnitude did not generate sufficient vertical seafloor displacement to trigger a hazardous tsunami wave.\n\n## Explore Related Seismic Activity\n\nMonitor live earthquakes, historical magnitude leaders, and regional tectonic activity across the globe.\n\nView all Argentina earthquakes today\n\nArgentina\n\nRecent Earthquakes Worldwide\n\nBiggest Earthquakes Today\n\nLive Global Map\n\nEarthquakes Near Me",
+                "score": 0.5597305508960393,
+                "raw_content": null,
+                "id": "209d1a-09",
+                "_relevance_score": 12
+              },
+              {
+                "url": "https://www.quakescout.com/earthquake/us7000u9d2",
+                "title": "M6.0 earthquake 50 km WNW of San Antonio de los Cobres, Argentina",
+                "content": "A magnitude 6.0 earthquake struck 50 km WNW of San Antonio de los Cobres, Argentina on Wednesday, December 30, 2026, 13:08:41 UTC, at a depth of 186.9 km",
+                "score": 0.6186364490426917,
+                "raw_content": null,
+                "id": "5419db-07",
+                "_relevance_score": 9
+              },
+              {
+                "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9d2",
+                "title": "M 6.0 - 50 km WNW of San Antonio de los Cobres, Argentina",
+                "content": "The Earthquake Event Page application supports most recent browsers, view supported browsers. Or, try our Real-time Notifications, Feeds, and Web Services.",
+                "score": 0.4347149749914428,
+                "raw_content": null,
+                "id": "7cc39d-13",
+                "_relevance_score": 9
+              },
+              {
+                "url": "https://x.com/Earthquake2day/status/2138279927057445157",
+                "title": "Earthquake Alerts on X",
+                "content": "Breaking: USGS reports a strong M6.0 earthquake near San Antonio de los Cobres, Argentina. Magnitude: 6.0 Location: San Antonio de los Cobres, Argentina",
+                "score": 0.41155343714152204,
+                "raw_content": null,
+                "id": "81f1c5-14",
+                "_relevance_score": 9
+              },
+              {
+                "url": "https://seismowatch.com/earthquakes/event/us7000u9d2",
+                "title": "M6.0 earthquake near San Antonio de los Cobres, Argentina today | SeismoWatch",
+                "content": "USGS · December 30, 2026\n\n# Magnitude 6.0 earthquake near San Antonio de los Cobres, Argentina\n\nA magnitude 6.0 earthquake was recorded near 50 km WNW of San Antonio de los Cobres, Argentina on Dec 30, 2026, 10:08 AM (local time at the epicentre — UTC-3), at a depth of about 186.9 km, according to USGS.\n\nUSGSNo. 102 of 2026Felt by 5 people · community intensity III (weak)Shaking IVPAGER GreenIntermediate (70–300 km)Reviewed by a seismologist\n\nUpdated 2026-12-30 23:46 UTC\n\n## The full record\n\nMagnitude\n\nM 6.0 · moment magnitude (W-phase)\n\nLocation\n\n50 km WNW of San Antonio de los Cobres, Argentina\n\nLocal time at the epicentre\n\nDec 30, 2026, 10:08 AM — UTC-3\n\nTime (UTC)\n\n2026-12-30 13:08 UTC\n\nDepth\n\n186.9 km · Intermediate (70–300 km)\n\nCoordinates\n\n-23.981, -66.740\n\nFelt reports [...] \n## Earthquake history in this area\n12 earthquakes of magnitude 4.5+ have been recorded within 200 km of this epicentre since 1960, in Chile.\n\n## Other earthquakes near this epicentre\n\n132 other events within 100 km in the last 30 days.\n\n## Be first to know about the next earthquake near 50 km WNW of San Antonio de los Cobres, Argentina\n\nSeismoWatch pushes a notification to your Android phone within minutes of a matching earthquake — for the area and magnitude you choose.\n\n## Frequently asked questions\n\n### How strong was the 50 km WNW of San Antonio de los Cobres, Argentina earthquake?\n\nMagnitude 6.0 (moment magnitude (W-phase)), at a depth of 186.9 km. At this depth the energy spreads out before it reaches the surface, so shaking is usually weaker but felt over a wider area. [...] \n\n### Exactly when did it happen?\nDec 30, 2026, 10:08 AM (local time at the epicentre — UTC-3). In universal time: 2026-12-30 13:08 UTC.\n\n### Was it felt?\n\nFelt by 5 people · community intensity III (weak). Felt indoors by many; dishes and windows rattle and parked cars rock.\n\n### Was there a tsunami warning?\n\nNo tsunami evaluation was flagged for this earthquake.\n\n### Which towns are closest to the epicentre?\n\nThe closest is San Antonio de los Cobres, 50.3 km ESE (population 4,000).\n\n### Are earthquakes normal in this area?\n\nYes. The largest earthquake recorded within 200 km since 1960 was magnitude 7.4 (41 km ESE of San Pedro de Atacama, Chile, 2024), and 132 further events were recorded within 100 km in the last 30 days.",
+                "score": 0.7588682,
+                "raw_content": null,
+                "id": "12b7e8-00",
+                "_relevance_score": 8
+              },
+              {
+                "url": "https://watchers.news/2026/12/30/strong-m6-0-earthquake-northwestern-argentina",
+                "title": "M6.0 earthquake hits northwestern Argentina - The Watchers",
+                "content": "# Strong M6.0 earthquake hits northwestern Argentina\nThe epicenter was located 50 km (31 miles) west-northwest of San Antonio de los Cobres, at 23.981° S and 66.740° W, according to the United States Geological Survey (USGS). The agency placed the earthquake at a depth of 186.9 km (116.1 miles).\n\nClose-up satellite map marking the earthquake epicenter near San Antonio de los Cobres\n\nThe European-Mediterranean Seismological Centre (EMSC) reported the same magnitude and a depth of 195 km (121 miles), based on data provided by the GFZ Helmholtz Centre for Geosciences in Germany. [...] The USGS issued green PAGER alerts for both shaking-related fatalities and economic losses, indicating a low likelihood of casualties and damage. Its latest ShakeMap estimated a maximum intensity of IV (light shaking), while PAGER estimated approximately 3 000 people exposed to light shaking and 22 000 to weak shaking within the modeled area.\n\nUSGS PAGER population exposure map near San Antonio de los CobresUSGS PAGER exposure estimates: 22,000 people at intensity II–III and 3,000 at intensity IVEstimated shaking in selected cities: IV in Tolar Grande and III in San Antonio de los Cobres, Abdon Castro Tolay, Susques and Abra Laite\n\nNo casualties or damage had been independently confirmed at the time of reporting. [...] The earthquake occurred at an intermediate depth beneath the Andes, a region where the Nazca Plate descends beneath the South American Plate. Intermediate-depth earthquakes in this region can result from deformation within the descending plate, according to the USGS.\n\nReferences:\n\n1 M 6.0 – 50 km WNW of San Antonio de los Cobres, Argentina – USGS – December 30, 2026.\n\n2 M6.0 earthquake, Jujuy, Argentina – EMSC – December 30, 2026.\n\n3 Sismo sentido con epicentro en Salta – INPRES – December 30, 2026.\n\n4 PAGER – M6.0 earthquake, Argentina – USGS – December 30, 2026.\n\n5 ShakeMap – M6.0 earthquake, Argentina – USGS – December 30, 2026.\n\n6 Seismotectonics of South America (Nazca Plate Region) – USGS.\n\n7 Seismic Activity Monitor – TW SAM – December 30, 2026.",
+                "score": 0.7143049349104802,
+                "raw_content": null,
+                "id": "98835a-02",
+                "_relevance_score": 5
+              }
+            ],
+            "response_time": 2.66,
+            "request_id": "dd2c1d17-4403-4373-8fd9-fa1142278990"
+          },
+          "query_used": "50 km WNW of San Antonio de los Cobres, Argentina M6.0 earthquake 2026-12-30 50 km WNW of San Antonio de los Cobres, Argentina earthquake M6.0 tsunami casualties",
+          "topic": "general",
+          "relevance_note": "（已按事件相关度过滤：16 → 8 条）",
+          "filtered_count": 8,
+          "raw_count": 16,
+          "china_domestic": false
+        },
+        "pager": {
+          "ok": true,
+          "text": "USGS/PAGER（官方快速评估）摘录：M 6.0 - 50 km WNW of San Antonio de los Cobres, Argentina（M6，2026-12-30T13:08:41Z）\n- PAGER 警报等级（alertlevel）：green\n说明：PAGER 为快速估计，可能随模型与数据更新而变化；适合作为新闻叙事与背景约束的官方基准之一。",
+          "event": {
+            "title": "M 6.0 - 50 km WNW of San Antonio de los Cobres, Argentina",
+            "place": "50 km WNW of San Antonio de los Cobres, Argentina",
+            "time_utc": "2026-12-30T13:08:41Z",
+            "magnitude": 6,
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9d2",
+            "detail_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u9d2&format=geojson"
+          },
+          "pager": {
+            "alertlevel": "green",
+            "estimated_fatalities": null,
+            "estimated_economic_losses": null,
+            "exposures": null,
+            "source": "usgs_pager_product"
+          },
+          "has_pager": true,
+          "query": {
+            "format": "geojson",
+            "latitude": -23.9806,
+            "longitude": -66.7402,
+            "maxradiuskm": 150.0,
+            "starttime": "2026-12-29T00:00:00Z",
+            "endtime": "2027-01-01T23:59:59Z",
+            "orderby": "magnitude",
+            "limit": 25,
+            "minmagnitude": 5.5
+          },
+          "source": "usgs_event_api",
+          "domestic_china": false
+        },
+        "tri": {
+          "ok": false,
+          "disabled": true,
+          "ablation": "tri_checker",
+          "text": "消融条件：未执行三方对齐与置信度评估。",
+          "error": "ablation_disabled"
+        }
+      }
+    }
+  ]
+}

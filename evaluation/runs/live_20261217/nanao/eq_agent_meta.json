@@ -1,0 +1,58 @@
+{
+  "ran_at": "2026-12-17T12:22:36",
+  "elapsed_s": 175.98,
+  "raw": {
+    "region": {
+      "is_domestic_china": true,
+      "reason": "坐标位于中国范围"
+    },
+    "wiki": {
+      "ok": true,
+      "scope": "province",
+      "source_title": null,
+      "row_count": 1,
+      "error": null
+    },
+    "building": {
+      "ok": true,
+      "selected_source": "local",
+      "n": 91187,
+      "element_count": null,
+      "error": null,
+      "note": ""
+    },
+    "news": {
+      "ok": true,
+      "query_used": "汕头南澳海域 5.0级地震 M5.0 中国地震台网 CENC 2023年10月23日 广东汕头南澳县海域",
+      "topic": "general",
+      "relevance_note": "（已按事件相关度过滤：16 → 8 条）",
+      "result_count": 8,
+      "error": null
+    },
+    "pager": {
+      "ok": true,
+      "has_pager": false,
+      "alertlevel": null,
+      "domestic_china": true,
+      "has_cenc_baseline": true,
+      "usgs_id": null,
+      "error": null
+    },
+    "tri": {
+      "ok": true,
+      "parsed": {
+        "physical_consistency": "相容",
+        "historical_consistency": "数量级相符",
+        "official_consistency": "相容（实时报道与 CENC/国内官方通稿一致）",
+        "conflicts_or_alerts": "无",
+        "realtime_report_credibility_0_100": 85,
+        "confidence_0_100": 80,
+        "rationale": "本次汕头南澳海域5.0级地震事件中，实时报道内容与CENC官方通报一致，震级及震中位置符合历史震例的数量级，且未出现建筑背景与实时报道不一致的情况。虽然部分实时报道内容来源可能存在一定的主观性，但总体上信息较为可靠。\n【后处理修正】official_consistency: 国内事件以 CENC 为准；scores: 国内有 CENC 通稿与报道，置信度下限"
+      },
+      "postprocess_fixes": [
+        "official_consistency: 国内事件以 CENC 为准",
+        "scores: 国内有 CENC 通稿与报道，置信度下限"
+      ]
+    }
+  }
+}

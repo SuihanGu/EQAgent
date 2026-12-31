@@ -1,0 +1,182 @@
+{
+  "ran_at": "2026-12-30T09:53:59",
+  "elapsed_s": 251.33,
+  "raw": {
+    "ablation": {
+      "disabled_sources": [],
+      "use_tri_checker": false
+    },
+    "region": {
+      "is_domestic_china": true,
+      "reason": "坐标位于中国范围"
+    },
+    "wiki": {
+      "ok": true,
+      "scope": "province_empty",
+      "text": "范围模式：province_empty（省内无相近震级锚点（已禁止误用全国震例））\n未找到震级在 5.9–6.9 范围内的省内/区域历史记录。请勿将其他省份同级震例直接类比；可结合震区人口密度、建筑设防与实时通报研判。",
+      "rows": [],
+      "llm_notes": null
+    },
+    "building": {
+      "ok": true,
+      "text": "OpenStreetMap 建筑要素（way/relation，center+tags）共 5 个，查询圆半径内 building=* 标签占比见下。\nbuilding 标签 Top：yes 4（80.0%），roof 1（20.0%）\n说明：OSM 为众包数据，覆盖与标签完整度因地而异；宜与新闻报道中的破坏描述对照叙事一致性，而非直接等同工程调查。",
+      "n": 5,
+      "counts": {
+        "yes": 4,
+        "roof": 1
+      },
+      "percentages": {
+        "yes": 80.0,
+        "roof": 20.0
+      },
+      "building_tag_top": [
+        [
+          "yes",
+          4
+        ],
+        [
+          "roof",
+          1
+        ]
+      ],
+      "building_material_top": [],
+      "building_levels_tagged": 0,
+      "building_levels_mean": null,
+      "bbox": {
+        "south": 39.604774774774775,
+        "west": 76.83671822875466,
+        "north": 40.05522522522522,
+        "east": 77.42328177124533
+      },
+      "overpass_url": "https://overpass.openstreetmap.fr/api/interpreter",
+      "overpass_tried": [
+        {
+          "url": "https://overpass.openstreetmap.fr/api/interpreter",
+          "attempt": 0,
+          "ok": true
+        }
+      ],
+      "source": "openstreetmap_overpass",
+      "selected_source": "osm",
+      "local_fallback_note": "本地 CSV 无覆盖，已自动使用 OSM（半径 25.0 km）"
+    },
+    "news": {
+      "ok": true,
+      "text": "- 新疆喀什地区伽师县发生6.4级地震 救援仍在持续 - 中国日报网 [相关度 16]\n  来源：中国日报网 2020-01-20 19:01 来源： 中国日报网 2020-01-20 19:01 分享 分享到 分享到微信 中国日报1月20日电 1月20日，据新华社消息，从新疆维吾尔自治区党委宣传部获悉，截至20日9时，发生在新疆喀什地区伽师县境内的6.4级地震已造成1人死亡、2人轻伤，当地部分房屋、输电线路和交通设施受损。目前，各方救援力量正继续挨家挨户进行排查，清理倒塌房屋，集中转移安置受灾群众。 据中国地震台网正式测定：2020年1月19日21时27分，新疆喀什地区伽师县（北纬39.83度，东经77.21度）\n  https://cn.chinadaily.com.cn/a/202001/20/WS5e258899a3107bb6b579b095.html\n- 新疆获拨款3000万用于伽师地震救灾 - 中国日报网 [相关度 16]\n  关闭 来源：中国日报网 2020-01-20 17:27 分享到微信 中国日报1月20日电 1月19日，国家减灾委、应急管理部针对新疆伽师6.4级地震造成的严重影响，紧急启动响应机制。根据地方需求，会同国家粮食和物资储备局向新疆灾区紧急调拨5000顶棉帐篷、5000张折叠床、1万床棉被和2万件棉大衣等中央救灾物资。 1月20日，财政部、应急管理部紧急预拨新疆维吾尔自治区中央自然灾害救灾资金3000万元，全力支持帮助地方妥善保障受灾群众生活。 - 2026中国冰城故事共创会 - 学习贯彻党的二十届五中全会精神 - 人类命运共同体研究中心 - 中国有\n  https://cn.chinadaily.com.cn/a/202001/20/WS5e257275a3107bb6b579b068.html\n- 1 died in 6.4-magnitude earthquake in Xinjiang - Chinadaily.com.cn [相关度 11]\n  Share to ... # 1 died in 6.4-magnitude earthquake in Xinjiang Xinhua/chinadaily.com.cn | Updated: 2020-01-20 07:51 Share - WeChat Mobile phone photo taken on Jan 20, 2020 shows the broken walls of a residential house after an earthquake at a village in Jiashi county\n  https://global.chinadaily.com.cn/a/202001/20/WS5e245d5fa3101282172720f9.html\n- 新疆伽师地震_澎湃新闻-The Paper [相关度 11]\n  # #新疆伽师地震 # #新疆伽师地震 关注 卡片 列表 02:02 ## 喀什6.4级地震，武警震中为群众搭帐篷 喀什6.4级地震，武警震中为群众搭帐篷 01:11 ## 武警夜抵伽师震中，抢修道路疏散群众 武警夜抵伽师震中，抢修道路疏散群众 ## 新疆伽师6.4级地震致3人受伤，9趟旅客列车运行受影响 新疆伽师6.4级地震致3人受伤，9趟旅客列车运行受影响 ## 新疆伽师6.4级地震暂无伤亡报告，南疆铁路多趟列车受影响 新疆伽师6.4级地震暂无伤亡报告，南疆铁路多趟列车受影响 加载中 澎湃热榜澎湃早晚报澎湃财讯填字游戏要\n  https://www.thepaper.cn/tag/2257341\n- Xinjiang forecasts double-digit growth in air passengers - Chinadaily.com.cn [相关度 11]\n  Home | Society # Xinjiang forecasts double-digit growth in air passengers By Mao Weihua and Zheng Caixiong in Urumqi | chinadaily.com.cn | Updated: 2020-01-20 14:24 A passenger flight arrives at the Urumqi Diwopu International Airport, Northwest China's Xinjiang Uygur auton\n  https://global.chinadaily.com.cn/a/202001/20/WS5e2547b3a3101282172723b0.html\n- 江政办发〔2020〕4号柳州市柳江区人民政府办公室关于印发《柳州市柳江区柳江莲藕广西特色农产品优势区创建项目实施方案》的通知 - 猜你想看 - 智能推荐 - 广西柳州市柳江区人民政府门户网站 [相关度 6]\n  您访问的链接即将离开“柳州市柳江政府”门户网站 是否继续？ #### 门户网站 越南语/Tiếng Việt #### 区县网站 #### 市委部门 #### 市政府部门 市工业和信息化局 市教育局 市科技局 市民宗委 市公安局 市民政局 市司法局 市财政局 市人力资源社会保障局 市自然资源和规划局 市生态环境局 市住房城乡建设局 市交通运输局 市水利局 市农业农村局 市商务局 市文化广电旅游局 市卫生健康委 市退役军人事务局 市应急管理局 市审计局 市外事办 市市场监管局 市体育局 市统计局\n  http://www.liujiang.gov.cn/hdhy/zntj/rdgz/202106/t20210605_2770389.shtml\n- 政府信息公开平台 [相关度 6]\n  当前位置：首页 - 政务公开 > 部门信息公开 > 环保局 > 服务事项 > 环评拟审批 滦县天时矿山机械设备有限公司 技改项目等5个建设项目 发布时间：2020-01-19 16:55:35 浏览次数： 【字体：大 中 小 】 打印 根据建设项目环境影响评价审批程序的有关规定，我局拟对该建设项目环境影响评价文件作出准予审批意见。为保证审批意见的严肃性和公正性，现将该建设项目环境影响评价文件的基本情况予以公示。公示期为自公示之日起5个工作日。 电话：0315-7162819 （兼传真） [...] 地址：滦州市安康路2号。 |\n  http://www.luanxian.gov.cn/index.php?m=content&c=index&a=show&catid=854&id=36911\n- 【春运气象服务专报(第14期)】-国家发展和改革委员会 [相关度 4]\n  南方地区将有较强降雨过程 华北黄淮等地有雾和霾 一、全国天气实况 昨日（1月19日），吉林中东部、黑龙江东部、青海南部、川西高原北部、西藏东部等地部分地区出现小雪。今晨（20日），山东西南部、江苏中北部、安徽、浙江西部、湖北东南部、江西中北部及贵州西南部等地部分地区出现能见度不足1千米的大雾，局地能见度不足200米。 据交通运输部门信息：受大雾影响，山东、湖北境内共计43条高速52个路段封闭；受降雪及路面结冰影响，黑龙江、新疆境内3条高速4个路段封闭。 二、全国天气预报 南方地区将有较强降雨过程。预计21日至25日，江淮、江南、华南及贵州等地将\n  https://www.ndrc.gov.cn/xwdt/ztzl/cyzl/2020cy/cysj/202001/t20200121_1219577.html",
+      "raw": {
+        "query": "新疆喀什地区伽师县 6.4级地震 M6.4 中国地震台网 CENC 2020年1月19日 新疆喀什地区伽师县 6.4级地震",
+        "follow_up_questions": null,
+        "answer": null,
+        "images": [],
+        "results": [
+          {
+            "url": "https://cn.chinadaily.com.cn/a/202001/20/WS5e258899a3107bb6b579b095.html",
+            "title": "新疆喀什地区伽师县发生6.4级地震 救援仍在持续 - 中国日报网",
+            "content": "来源：中国日报网    2020-01-20 19:01\n\n来源： 中国日报网\n\n2020-01-20 19:01　\n\n分享\n\n分享到    \n\n分享到微信\n\n中国日报1月20日电 1月20日，据新华社消息，从新疆维吾尔自治区党委宣传部获悉，截至20日9时，发生在新疆喀什地区伽师县境内的6.4级地震已造成1人死亡、2人轻伤，当地部分房屋、输电线路和交通设施受损。目前，各方救援力量正继续挨家挨户进行排查，清理倒塌房屋，集中转移安置受灾群众。\n\n据中国地震台网正式测定：2020年1月19日21时27分，新疆喀什地区伽师县（北纬39.83度，东经77.21度）发生6.4级地震，震源深度16千米。地震发生后，应急管理部立即启动应急响应，并连夜派出工作组赶赴震区指导地方救援救灾工作。\n- 违法和不良信息举报\n- 互联网新闻信息服务许可证10120170006\n- 信息网络传播视听节目许可证0108263号\n- 京公网安备11010502032503号\n- 京网文\\0283-097号\n- 京ICP备13028878号-6\n中国日报网版权说明：凡注明来源为“中国日报网：XXX（署名）”，除与中国日报网签署内容授权协议的网站外，其他任何网站或单位未经允许禁止转载、使用，违者必究。如需使用，请与010-84883777联系；凡本网注明“来源：XXX（非中国日报网）”的作品，均转载自其它媒体，目的在于传播更多信息，其他媒体如需转载，请与稿件来源方联系，如产生任何问题与本网无关。\n\n版权保护：本网登载的内容（包括文字、图片、多媒体资讯等）版权属中国日报网（中报国际文化传媒（北京）有限公司）独家所有使用。 未经中国日报网事先协议授权，禁止转载使用。给中国日报网提意见：rx@chinadaily.com.cn",
+            "score": 0.78365755,
+            "raw_content": null,
+            "id": "6f817c-00",
+            "_relevance_score": 16
+          },
+          {
+            "url": "https://cn.chinadaily.com.cn/a/202001/20/WS5e257275a3107bb6b579b068.html",
+            "title": "新疆获拨款3000万用于伽师地震救灾 - 中国日报网",
+            "content": "关闭\n\n来源：中国日报网 2020-01-20 17:27\n\n分享到微信\n\n中国日报1月20日电 1月19日，国家减灾委、应急管理部针对新疆伽师6.4级地震造成的严重影响，紧急启动响应机制。根据地方需求，会同国家粮食和物资储备局向新疆灾区紧急调拨5000顶棉帐篷、5000张折叠床、1万床棉被和2万件棉大衣等中央救灾物资。\n\n1月20日，财政部、应急管理部紧急预拨新疆维吾尔自治区中央自然灾害救灾资金3000万元，全力支持帮助地方妥善保障受灾群众生活。\n- 2026中国冰城故事共创会\n- 学习贯彻党的二十届五中全会精神\n- 人类命运共同体研究中心\n- 中国有约\n<!--THE END-->\n- 违法和不良信息举报\n- 互联网新闻信息服务许可证10120170006\n- 信息网络传播视听节目许可证0108263号\n- 京公网安备11010502032503号\n- 京网文\\0283-097号\n- 京ICP备13028878号-6\n中国日报网版权说明：凡注明来源为“中国日报网：XXX（署名）”，除与中国日报网签署内容授权协议的网站外，其他任何网站或单位未经允许禁止转载、使用，违者必究。如需使用，请与010-84883777联系；凡本网注明“来源：XXX（非中国日报网）”的作品，均转载自其它媒体，目的在于传播更多信息，其他媒体如需转载，请与稿件来源方联系，如产生任何问题与本网无关。\n\n版权保护：本网登载的内容（包括文字、图片、多媒体资讯等）版权属中国日报网（中报国际文化传媒（北京）有限公司）独家所有使用。 未经中国日报网事先协议授权，禁止转载使用。给中国日报网提意见：rx@chinadaily.com.cn\n\n×",
+            "score": 0.5686445577062266,
+            "raw_content": null,
+            "id": "287707-01",
+            "_relevance_score": 16
+          },
+          {
+            "url": "https://global.chinadaily.com.cn/a/202001/20/WS5e245d5fa3101282172720f9.html",
+            "title": "1 died in 6.4-magnitude earthquake in Xinjiang - Chinadaily.com.cn",
+            "content": "Share to ...\n\n# 1 died in 6.4-magnitude earthquake in Xinjiang\n\nXinhua/chinadaily.com.cn | Updated: 2020-01-20 07:51      \n\nShare - WeChat\n\n \n\nMobile phone photo taken on Jan 20, 2020 shows the broken walls of a residential house after an earthquake at a village in Jiashi county of Kashgar prefecture in Northwest China's Xinjiang Uygur autonomous region. [Photo/Xinhua]\n\n \n\nOne was confirmed dead and two were injured after a 6.4-magnitude earthquake hit Northwest China's Xinjiang Uygur autonomous region on Sunday.\n\nThe quake jolted Jiashi county in Kashgar prefecture at 9:27 pm Sunday (Beijing Time) and was followed by at least eight aftershocks, according to the China Earthquake Networks Center. [...] Some residents in Jiashi told Xinhua that they felt strong tremors, especially for those who live in multi-story residential buildings. Some ran outside and stayed on the streets, unwilling to return home.\n\nThere were injuries at the epicenter, and medical staff were giving treatment to the injured, including two children, said on-site rescuers with the Xinjiang Division of the Chinese People's Armed Police.\n\n  \n\nPeople gather at an open space after an earthquake at Jiashi county of Kashgar prefecture in Northwest China's Xinjiang Uygur autonomous region, Jan 20, 2020. [Photo/Xinhua]\n\n \n\nPersonnel from emergency management, earthquake, civil affairs and health departments have been dispatched to the quake-hit area for relief work. Evacuation is underway in affected areas. [...] Nine passenger trains running in the quake-stricken zone were temporarily halted and railway staff have been dispatched for facility checkout.\n\nThe epicenter was monitored at 39.83 degrees north latitude and 77.21 degrees east longitude. The quake struck at a depth of 16 km, the CENC said in a statement.\n\nAnother 5.2-magnitude earthquake jolted the city of Artux, which is not far from Jiashi, at 10:23 pm Sunday (Beijing Time). The epicenter was monitored at 39.89 degrees north latitude and 77.46 degrees east longitude, according to the CENC.\n\nPhoto\n\n G331 National Highway road trip launches in Jilin and Xinjiang\n\n Young talents converge on Shanghai as WorldSkills nears\n\n Chinese farming model benefits Global South\n\n International media tour explores Shaanxi's historic sites and culture",
+            "score": 0.47689557165792384,
+            "raw_content": null,
+            "id": "63e169-02",
+            "_relevance_score": 11
+          },
+          {
+            "url": "https://www.thepaper.cn/tag/2257341",
+            "title": "新疆伽师地震_澎湃新闻-The Paper",
+            "score": 0.44082196919550476,
+            "content": "# #新疆伽师地震\n# #新疆伽师地震\n\n关注\n\n卡片\n\n列表\n\n02:02\n\n## 喀什6.4级地震，武警震中为群众搭帐篷\n\n喀什6.4级地震，武警震中为群众搭帐篷\n\n01:11\n\n## 武警夜抵伽师震中，抢修道路疏散群众\n\n武警夜抵伽师震中，抢修道路疏散群众\n\n## 新疆伽师6.4级地震致3人受伤，9趟旅客列车运行受影响\n\n新疆伽师6.4级地震致3人受伤，9趟旅客列车运行受影响\n\n## 新疆伽师6.4级地震暂无伤亡报告，南疆铁路多趟列车受影响\n\n新疆伽师6.4级地震暂无伤亡报告，南疆铁路多趟列车受影响\n\n加载中\n\n澎湃热榜澎湃早晚报澎湃财讯填字游戏要闻精选\n\n查看更多\n\n扫码下载澎湃新闻客户端\n\n#### 扫码下载澎湃新闻客户端\n\n澎湃矩阵\n- 澎湃新闻微博\n- 澎湃新闻公众号澎湃新闻微信公众号\n- 澎湃新闻抖音号\n- 派生万物开放平台\n- IP SHANGHAI\n- SIXTH TONE\n新闻报料\n- 报料热线: 021-962866\n- 报料邮箱: news@thepaper.cn\n互联网新闻信息服务许可证：31120170006\n\n增值电信业务经营许可证：沪B2-2017116\n\n© 2014-2026 上海东方报业有限公司\n\n可信网站验证无障碍阅读\n\n反馈",
+            "raw_content": null,
+            "id": "7e8003-03",
+            "_relevance_score": 11
+          },
+          {
+            "url": "https://global.chinadaily.com.cn/a/202001/20/WS5e2547b3a3101282172723b0.html",
+            "title": "Xinjiang forecasts double-digit growth in air passengers - Chinadaily.com.cn",
+            "content": "Home | Society\n\n# Xinjiang forecasts double-digit growth in air passengers\n\nBy Mao Weihua and Zheng Caixiong in Urumqi | chinadaily.com.cn | Updated: 2020-01-20 14:24\n\n \n\nA passenger flight arrives at the Urumqi Diwopu International Airport, Northwest China's Xinjiang Uygur autonomous region on May 9, 2019. [Photo/Xinhua]\n\n \n\nXinjiang Uygur autonomous region in Northwest China is projected to handle more than 41.34 million passengers and 234,000 metric tons of cargoes in 21 local airports this year.\n\nThe figures will witness a year-on-year growth of 10 percent in the number of passengers and 8 percent growth in goods compared to the previous year, according to the annual work conference of civil aviation in Xinjiang held last week. [...] The airports in Xinjiang have opened 27 international and 280 domestic routes, and are expected to play a bigger role in Xinjiang's economic construction in the coming years, said a statement released at the conference.\n\nThe airports will help link the inland Xinjiang that has abundant natural and tourism resource to other regions in China as well as across the world, according to the statement.\n\nIn terms of the international air routes, 13 were opened last year, including Urumqi-Chongqing-Sydney and Guangzhou-Urumqi-Vienna air routes.\n\nUrumqi international airport in the region's capital city is projected to handle more than 24.92 million passengers and 181,000 metric tons of cargoes in 2020, up year-on-year 4 percent and 5 percent, respectively. [...] Urumqi international airport handled more than 23.96 million passenger trips in 2019, up year-on-year 4.1 percent.\n\nXinjiang has invested 15.39 billion yuan ($2.2 billion) in construction of 15 civil aviation projects so far, during the region's five-year-development plan that ends in 2020.\n\nPhoto\n\nIP protection powers new quality productive forces\n\nRemains of 12 CPV martyrs buried in homeland\n\nRemains of 12 CPV martyrs return home\n\nReading in Transformation: Beyond Literacy\n\nDire straits provide China's shipbuilders great opportunities\n\nA collage poem from Kunming on World Book Day\n\nMost Popular\n\nColumnists\n\nSowing protection of environment in young minds\n\nAsia's energy pain is far from over\n\nChina's global approval speaks louder than false narratives\n\nEditor's Pick",
+            "score": 0.04968203090647064,
+            "raw_content": null,
+            "id": "50efaf-15",
+            "_relevance_score": 11
+          },
+          {
+            "url": "http://www.liujiang.gov.cn/hdhy/zntj/rdgz/202106/t20210605_2770389.shtml",
+            "title": "江政办发〔2020〕4号柳州市柳江区人民政府办公室关于印发《柳州市柳江区柳江莲藕广西特色农产品优势区创建项目实施方案》的通知 - 猜你想看 - 智能推荐 - 广西柳州市柳江区人民政府门户网站",
+            "score": 0.06071010589204846,
+            "content": "您访问的链接即将离开“柳州市柳江政府”门户网站 是否继续？\n\n#### 门户网站\n\n越南语/Tiếng Việt\n\n#### 区县网站\n\n#### 市委部门\n\n#### 市政府部门\n\n市工业和信息化局\n\n市教育局\n\n市科技局\n\n市民宗委\n\n市公安局\n\n市民政局\n\n市司法局\n\n市财政局\n\n市人力资源社会保障局\n\n市自然资源和规划局\n\n市生态环境局\n\n市住房城乡建设局\n\n市交通运输局\n\n市水利局\n\n市农业农村局\n\n市商务局\n\n市文化广电旅游局\n\n市卫生健康委\n\n市退役军人事务局\n\n市应急管理局\n\n市审计局\n\n市外事办\n\n市市场监管局\n\n市体育局\n\n市统计局\n\n市林业和园林局\n\n市国动办\n\n市园区办\n\n市数据局\n\n市医保局\n\n市城市管理局\n\n市行政审批局\n\n市国资委\n\n#### 园区/开发区\n\n柳东新区管委会（高新区管委会）\n\n北部生态新区管委会（阳和工业新区管委会）\n\n#### 事业机构部门\n\n市投资促进局\n\n市机关事务管理局\n\n市发展研究中心\n\n市接待办\n\n市地方志办\n\n市供销社\n\n市住房公积金中心\n\n#### 中央区直部门\n\n国家税务总局柳州市税务局\n\n#### 群团组织\n\n团市委\n\n市妇联\n\n市科协\n\n市社会科学界联合会\n\n市红十字会\n\n市文联\n\n市残联\n\n市总工会\n\n市工商业联合会\n\n市贸促会\n\n#### 民主党派\n\n柳州民进\n\n#### 事业单位\n\n公共资源交易服务中心\n\n市土地交易储备中心\n\n市档案信息网\n\n市莲花山保护中心\n\n网站支持IPv6\n* 政务微信\n* 手机版\n* 无障碍\n* 简繁切换\n* 智能问答\n* 用户空间\n广西柳州柳江区人民政府门户网站！ 今日是：\n\n \n\n模式切换\n* 长者模式\n* 企业模式\n* 旅游模式 [...] \n网站首页\n\n 走进柳江\n\n柳江人文 旅游专区 发布日历 城市日历\n\n 政府信息公开\n\n政策 政府信息公开指南 政府信息公开制度 政府信息公开目录 法定主动公开内容 政府信息公开年报 依申请公开\n\n 网上办事\n\n网上办事 公共服务 情景式一件事服务 查询服务 利企查询 知识库 龙城云APP\n\n 互动回应\n\n智能问答 区长信箱 常见问题汇编 征集调查 智能推荐 在线访谈 访谈预告 网上信访 网上举报 信件大数据分析\n\n 数据专题\n\n数据发布 数据开放 精彩专题 数据驾驶舱\n\n当前位置：\n\n首页 > 互动回应 > 智能推荐 > 猜你想看\n\n### 江政办发〔2020〕4号柳州市柳江区人民政府办公室关于印发《柳州市柳江区柳江莲藕广西特色农产品优势区创建项目实施方案》的通知\n\n发布日期： 2020-01-21 11:00   |\n\n江政办发〔2020〕4号\n\n柳州市柳江区人民政府办公室关于印发《柳州市\n\n柳江区柳江莲藕广西特色农产品优势区\n\n创建项目实施方案》的通知\n\n（空一行）\n\n各镇人民政府（管委会），区直各办、局，各有关单位：\n\n《柳州市柳江区柳江莲藕广西特色农产品优势区创建项目实施方案》已经区人民政府同意，现印发给你们，请认真组织实施。\n\n（空二行）\n\n \n\n                                                                                                                                            柳州市柳江区人民政府办公室 [...] 2020年1月19日\n\n柳州市柳江区柳江莲藕广西特色农产品\n\n优势区创建项目实施方案\n\n根据中农办、农业部、财政部等9部委《关于开展特色农产品优势区创建工作的通知》（农市发〔2017〕3号）、《广西壮族自治区农业厅、广西壮族自治区财政厅关于印发广西特色农产品优势",
+            "raw_content": null,
+            "id": "4dbe9d-11",
+            "_relevance_score": 6
+          },
+          {
+            "url": "http://www.luanxian.gov.cn/index.php?m=content&c=index&a=show&catid=854&id=36911",
+            "title": "政府信息公开平台",
+            "score": 0.05227644187962602,
+            "content": "当前位置：首页 - 政务公开 > 部门信息公开 > 环保局 > 服务事项 >\n\n环评拟审批 滦县天时矿山机械设备有限公司  \n技改项目等5个建设项目\n\n发布时间：2020-01-19 16:55:35    浏览次数：\n\n【字体：大 中 小 】    打印\n\n根据建设项目环境影响评价审批程序的有关规定，我局拟对该建设项目环境影响评价文件作出准予审批意见。为保证审批意见的严肃性和公正性，现将该建设项目环境影响评价文件的基本情况予以公示。公示期为自公示之日起5个工作日。\n\n电话：0315-7162819 （兼传真） [...] 地址：滦州市安康路2号。\n|  |  |  |  |  |  |\n| --- | --- | --- | --- | --- | --- |\n| 序号 | 项目名称 | 建设单位 | 建设地点 | 公示日期 | 其他 |\n| 1 | 滦县天时矿山机械设备有限公司技改项目 | 滦县天时矿山机械设备有限公司 | 滦州市响嘡街道办事处响嘡村南 | 2020年1月19日 | 1天时技改项目报告表.doc |\n| 2 | 滦州市益通冶金矿山机械厂技改项目 | 滦州市益通冶金矿山机械厂 | 滦州市响嘡街道办事处三里庄村北 | 2020年1月19日 | 1益通技改项目报告表.doc |\n| 3 | 河北壳牌石油销售有限公司唐山滦县站西加油站项目 | 河北壳牌石油销售有限公司唐山滦县站西加油站 | 滦县木料场西 | 2020年1月19日 | 滦县站西加油站.docx |\n| 4 | 唐山佳山实业有限公司年加工10万吨兰炭粉项目 | 唐山佳山实业有限公司 | 滦州市茨榆坨镇大石佛庄三村 | 2020年1月19日 | 佳山报告表.docx |\n| 5 |  |  |  | 2020年1月19日 | 20200119045842374.doc | [...] \n设为首页 | 加入收藏 | 联系我们 | 网站地图\n\nCopyright©2020 All Rights Reserved 滦州市人民政府 版权所有 冀ICP备11006499号-1 冀公网安备 13022302000251号 网站标识码：1302230001",
+            "raw_content": null,
+            "id": "537ece-14",
+            "_relevance_score": 6
+          },
+          {
+            "url": "https://www.ndrc.gov.cn/xwdt/ztzl/cyzl/2020cy/cysj/202001/t20200121_1219577.html",
+            "title": "【春运气象服务专报(第14期)】-国家发展和改革委员会",
+            "score": 0.3067440900783839,
+            "content": "南方地区将有较强降雨过程 华北黄淮等地有雾和霾\n\n一、全国天气实况\n\n昨日（1月19日），吉林中东部、黑龙江东部、青海南部、川西高原北部、西藏东部等地部分地区出现小雪。今晨（20日），山东西南部、江苏中北部、安徽、浙江西部、湖北东南部、江西中北部及贵州西南部等地部分地区出现能见度不足1千米的大雾，局地能见度不足200米。\n\n据交通运输部门信息：受大雾影响，山东、湖北境内共计43条高速52个路段封闭；受降雪及路面结冰影响，黑龙江、新疆境内3条高速4个路段封闭。\n\n二、全国天气预报\n\n南方地区将有较强降雨过程。预计21日至25日，江淮、江南、华南及贵州等地将有中到大雨，湖南、广西、江西、浙江等地局地暴雨，累计降水量有40～80毫米，局地100毫米以上。\n\n华北黄淮等地将有雾和霾天气。预计21日至23日白天，华北中南部、黄淮、汾渭平原等地霾天气发展，以中度霾为主，河北南部、河南北部及山东北部有重度霾；夜间至早晨时段，河北东南部、山东西部和南部、河南东北部、江苏、上海、浙江北部等地部分地区有大雾天气，局地有浓雾；23日夜间至24日，受冷空气影响霾或雾天气逐渐减弱消散。\n\n未来两天具体预报：\n\n20日，新疆北部、西藏南部和东部、青海东部、西北地区东南部、川西高原、云南西北部等地有小到中雪或雨夹雪，西藏东部有大雪；西藏东南部、云南西北部等地部分地区有大雨（见图1）。\n\n21日，内蒙古东北部、黑龙江西北部、新疆北疆北部、西藏大部、青海南部、川西高原等地有小到中雪或雨夹雪，其中，新疆阿勒泰山区、西藏东部和西部山区的部分地区有大雪。江淮南部、江汉东部和南部、江南北部及贵州东部、广西北部等地有中到大雨，其中，湖南北部局地有暴雨（见图2）。\n\n图1 全国降水量预报图（1月20日08时-21日08时）\n\n图2 全国降水量预报图（1月21日08时-22日08时）\n\n三、北京地区天气预报 [...] 四、全国道路交通影响预报\n\n预计1月20日08时至21日08时，吉林东部、新疆北部、西藏南部和东部、青海东部、西北地区东南部、川西高原等地部分道路将受降雪或雨夹雪影响；20日夜间至21日早晨，河北东南部、河南东北部、山东西部和南部、江苏、上海西部、安徽东部、浙江北部等地部分道路将受大雾影响。\n\n新疆喀什地区伽师县震区附近吐和高速（G3012）、麦喀高速（S16）、三莎高速（S13）公路路段未来三天以晴到多云为主，有利于救援工作开展。\n\n图3  全国公路气象预报图（1月20日08时至21日08时）\n\n \n\n受大到暴雪影响的主要路段有：\n\n214国道西藏类乌齐境内路段\n\n317国道西藏青泥洞境内路段、西藏类乌齐境内路段\n\n受小到中雪或雨夹雪影响的主要路段有：\n\n京昆高速(G5)陕西宁强境内路段\n\n京新高速(G7)新疆达坂城—乌鲁木齐段\n\n绥满高速(G10)黑龙江尚志境内路段\n\n珲乌高速(G12)吉林—魁元屯—九台段\n\n青兰高速(G22)甘肃定西—榆中—兰州段\n\n连霍高速(G30)甘肃北道—天水段、甘肃定西—兰州段\n\n沪陕高速(G40)豫陕省界境内路段\n\n包茂高速(G65)陕西柞水境内路段\n\n福银高速(G70)宁甘省界—宁夏固原—同心段\n\n兰海高速(G75)兰州—甘肃临洮段\n\n郑石高速河南南召境内路段\n\n108国道陕西佛坪境内路段、陕西宁强境内路段\n\n201国道吉林敦化—白山段\n\n214国道青海河卡—花石峡—玛多段、青藏省界境内路段、西藏昌都境内路段、西藏左贡—云南香格里拉段\n\n317国道四川理县—马尔康—甘孜—西藏江达段、西藏昌都境内路段、西藏丁青—巴达段\n\n318国道四川泸定境内路段、四川雅江境内路段、西藏然乌—玉普段、西藏林芝—百巴—工布江达段\n\n受雾影响的主要路段有：\n\n京沪高速(G2)江苏新沂—淮安段、江苏高邮—江都—泰兴—江阴段、江苏苏州—上海段",
+            "raw_content": null,
+            "id": "f9ab22-04",
+            "_relevance_score": 4
+          }
+        ],
+        "response_time": 1.79,
+        "request_id": "8a28f345-7a5d-43dd-b6d4-f072d5282698"
+      },
+      "query_used": "新疆喀什地区伽师县 6.4级地震 M6.4 中国地震台网 CENC 2020年1月19日 新疆喀什地区伽师县 6.4级地震",
+      "topic": "general",
+      "relevance_note": "（已按事件相关度过滤：16 → 8 条）",
+      "filtered_count": 8,
+      "raw_count": 16,
+      "china_domestic": true
+    },
+    "pager": {
+      "ok": true,
+      "domestic_china": true,
+      "has_pager": false,
+      "has_cenc_baseline": true,
+      "source": "cenc_domestic",
+      "text": "中国地震台网（CENC）正式测定摘要\n- 发震时间（北京时间）：2020-01-19 21:27（北京时间）\n- 震中位置：新疆喀什地区伽师县（39.83°N, 77.13°E）\n- 震级：M6.4，震源深度 16.0 km\n- 信息类型：正式测定通稿\n\n权威通稿摘录（新华社 / 中国地震局 / 应急管理部等）\n1. 江政办发〔2020〕4号柳州市柳江区人民政府办公室关于印发《柳州市柳江区柳江莲藕广西特色农产品优势区创建项目实施方案》的通知 - 猜你想看 - 智能推荐 - 广西柳州市柳江区人民政府门户网站：您访问的链接即将离开“柳州市柳江政府”门户网站 是否继续？ #### 门户网站 越南语/Tiếng Việt #### 区县网站 #### 市委部门 #### 市政府部门 市工业和信息化局 市教育局 市科技局 市民宗委 市公安局 市民政局 市司法局 市财政局 市人力资源社会保障局 市自然资源和规划局 市生态环境局 市住房城乡建设局 市交通运输局 市水利局 市农业农村局 市商务局 市文化广电旅游（http://www.liujiang.gov.cn/hdhy/zntj/rdgz/202106/t20210605_2770389.shtml）\n2. 政府信息公开平台：当前位置：首页 - 政务公开 > 部门信息公开 > 环保局 > 服务事项 > 环评拟审批 滦县天时矿山机械设备有限公司 技改项目等5个建设项目 发布时间：2020-01-19 16:55:35 浏览次数： 【字体：大 中 小 】 打印 根据建设项目环境影响评价审批程序的有关规定，我局拟对该建设项目环境影响评价文件作出准予审批意见。为保证审批意见的严肃性和公正性，现将该建设项目环境影响评价文件的基本情况予以公示。公（http://www.luanxian.gov.cn/index.php?m=content&c=index&a=show&catid=854&id=36911）\n3. 【春运气象服务专报(第14期)】-国家发展和改革委员会：南方地区将有较强降雨过程 华北黄淮等地有雾和霾 一、全国天气实况 昨日（1月19日），吉林中东部、黑龙江东部、青海南部、川西高原北部、西藏东部等地部分地区出现小雪。今晨（20日），山东西南部、江苏中北部、安徽、浙江西部、湖北东南部、江西中北部及贵州西南部等地部分地区出现能见度不足1千米的大雾，局地能见度不足200米。 据交通运输部门信息：受大雾影响，山东、湖北境内共计43条高速52个路段封闭；受降雪及路面结冰影响，黑龙江、新疆境内（https://www.ndrc.gov.cn/xwdt/ztzl/cyzl/2020cy/cysj/202001/t20200121_1219577.html）",
+      "pager": {},
+      "event": {
+        "location": "新疆喀什地区伽师县",
+        "magnitude": 6.4,
+        "lat": 39.83,
+        "lon": 77.13,
+        "depth_km": 16.0,
+        "event_time": "2020-01-19 21:27（北京时间）",
+        "response_levels": []
+      },
+      "official_excerpt_count": 3
+    },
+    "tri": {
+      "ok": false,
+      "disabled": true,
+      "ablation": "tri_checker",
+      "text": "消融条件：未执行三方对齐与置信度评估。",
+      "error": "ablation_disabled"
+    }
+  }
+}

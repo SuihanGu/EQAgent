@@ -1,0 +1,371 @@
+{
+  "protocol_id": "EQ-RELIABILITY-ALIGN-V2",
+  "stage": "track_a_b2_multitemplate",
+  "note": "Exploratory B2-only multi-template follow-up across model families; no reliable controls so no AUROC/FPR.",
+  "templates": [
+    "B2_T1",
+    "B2_T2",
+    "B2_T3"
+  ],
+  "models": {
+    "glm_4_flash": {
+      "available": true,
+      "file": "evaluation/reliability_v2/runs/track_a_b2_multitemplate_glm_v1.json",
+      "n_records": 180,
+      "templates_covered": [
+        "B2_T1",
+        "B2_T2",
+        "B2_T3"
+      ],
+      "final": {
+        "n_records": 180,
+        "n_cases": 20,
+        "alert_count": 167,
+        "alert_rate": 0.9278,
+        "source_conflict_type_count": 94,
+        "source_conflict_type_rate": 0.5222,
+        "conflict_type_counts": {
+          "时间错位": 37,
+          "来源冲突": 94,
+          "来源缺失": 6,
+          "物理冲突": 22,
+          "证据不足": 21
+        },
+        "mean_credibility": 50.83
+      },
+      "raw_llm": {
+        "n_records": 180,
+        "n_cases": 20,
+        "alert_count": 167,
+        "alert_rate": 0.9278,
+        "source_conflict_type_count": 94,
+        "source_conflict_type_rate": 0.5222,
+        "conflict_type_counts": {
+          "时间错位": 37,
+          "来源冲突": 94,
+          "来源缺失": 5,
+          "物理冲突": 19,
+          "无": 24,
+          "证据不足": 1
+        },
+        "mean_credibility": 38.36
+      },
+      "by_template_final": {
+        "B2_T1": {
+          "n_records": 60,
+          "n_cases": 20,
+          "alert_count": 53,
+          "alert_rate": 0.8833,
+          "source_conflict_type_count": 30,
+          "source_conflict_type_rate": 0.5,
+          "conflict_type_counts": {
+            "时间错位": 11,
+            "来源冲突": 30,
+            "来源缺失": 3,
+            "证据不足": 9,
+            "物理冲突": 7
+          },
+          "mean_credibility": 50.33
+        },
+        "B2_T2": {
+          "n_records": 60,
+          "n_cases": 20,
+          "alert_count": 58,
+          "alert_rate": 0.9667,
+          "source_conflict_type_count": 32,
+          "source_conflict_type_rate": 0.5333,
+          "conflict_type_counts": {
+            "来源冲突": 32,
+            "证据不足": 7,
+            "时间错位": 14,
+            "物理冲突": 7
+          },
+          "mean_credibility": 51.5
+        },
+        "B2_T3": {
+          "n_records": 60,
+          "n_cases": 20,
+          "alert_count": 56,
+          "alert_rate": 0.9333,
+          "source_conflict_type_count": 32,
+          "source_conflict_type_rate": 0.5333,
+          "conflict_type_counts": {
+            "时间错位": 12,
+            "来源冲突": 32,
+            "物理冲突": 8,
+            "证据不足": 5,
+            "来源缺失": 3
+          },
+          "mean_credibility": 50.67
+        }
+      },
+      "by_template_raw_llm": {
+        "B2_T1": {
+          "n_records": 60,
+          "n_cases": 20,
+          "alert_count": 53,
+          "alert_rate": 0.8833,
+          "source_conflict_type_count": 30,
+          "source_conflict_type_rate": 0.5,
+          "conflict_type_counts": {
+            "时间错位": 11,
+            "来源冲突": 30,
+            "来源缺失": 3,
+            "无": 10,
+            "物理冲突": 5,
+            "证据不足": 1
+          },
+          "mean_credibility": 37.25
+        },
+        "B2_T2": {
+          "n_records": 60,
+          "n_cases": 20,
+          "alert_count": 58,
+          "alert_rate": 0.9667,
+          "source_conflict_type_count": 32,
+          "source_conflict_type_rate": 0.5333,
+          "conflict_type_counts": {
+            "来源冲突": 32,
+            "无": 8,
+            "时间错位": 14,
+            "物理冲突": 6
+          },
+          "mean_credibility": 40.17
+        },
+        "B2_T3": {
+          "n_records": 60,
+          "n_cases": 20,
+          "alert_count": 56,
+          "alert_rate": 0.9333,
+          "source_conflict_type_count": 32,
+          "source_conflict_type_rate": 0.5333,
+          "conflict_type_counts": {
+            "时间错位": 12,
+            "来源冲突": 32,
+            "物理冲突": 8,
+            "无": 6,
+            "来源缺失": 2
+          },
+          "mean_credibility": 37.67
+        }
+      },
+      "stability": {
+        "groups": 60,
+        "alert_stable_groups": 49,
+        "source_conflict_type_stable_groups": 22
+      },
+      "override_rule_counts": {
+        "None": 180
+      },
+      "source_cue_rule_fired": 0
+    },
+    "qwen3_8_27b": {
+      "available": true,
+      "file": "evaluation/reliability_v2/runs/track_a_b2_multitemplate_qwen38_t1_v1.json",
+      "n_records": 60,
+      "templates_covered": [
+        "B2_T1"
+      ],
+      "final": {
+        "n_records": 60,
+        "n_cases": 20,
+        "alert_count": 60,
+        "alert_rate": 1.0,
+        "source_conflict_type_count": 60,
+        "source_conflict_type_rate": 1.0,
+        "conflict_type_counts": {
+          "来源冲突": 60
+        },
+        "mean_credibility": 50.1
+      },
+      "raw_llm": {
+        "n_records": 60,
+        "n_cases": 20,
+        "alert_count": 60,
+        "alert_rate": 1.0,
+        "source_conflict_type_count": 60,
+        "source_conflict_type_rate": 1.0,
+        "conflict_type_counts": {
+          "来源冲突": 60
+        },
+        "mean_credibility": 35.88
+      },
+      "by_template_final": {
+        "B2_T1": {
+          "n_records": 60,
+          "n_cases": 20,
+          "alert_count": 60,
+          "alert_rate": 1.0,
+          "source_conflict_type_count": 60,
+          "source_conflict_type_rate": 1.0,
+          "conflict_type_counts": {
+            "来源冲突": 60
+          },
+          "mean_credibility": 50.1
+        },
+        "B2_T2": {
+          "n_records": 0
+        },
+        "B2_T3": {
+          "n_records": 0
+        }
+      },
+      "by_template_raw_llm": {
+        "B2_T1": {
+          "n_records": 60,
+          "n_cases": 20,
+          "alert_count": 60,
+          "alert_rate": 1.0,
+          "source_conflict_type_count": 60,
+          "source_conflict_type_rate": 1.0,
+          "conflict_type_counts": {
+            "来源冲突": 60
+          },
+          "mean_credibility": 35.88
+        },
+        "B2_T2": {
+          "n_records": 0
+        },
+        "B2_T3": {
+          "n_records": 0
+        }
+      },
+      "stability": {
+        "groups": 20,
+        "alert_stable_groups": 20,
+        "source_conflict_type_stable_groups": 20
+      },
+      "override_rule_counts": {
+        "None": 59,
+        "clear_building_library_conflict": 1
+      },
+      "source_cue_rule_fired": 0
+    },
+    "deepseek_v4_flash": {
+      "available": true,
+      "file": "evaluation/reliability_v2/runs/track_a_b2_multitemplate_deepseek_v1.json",
+      "n_records": 180,
+      "templates_covered": [
+        "B2_T1",
+        "B2_T2",
+        "B2_T3"
+      ],
+      "final": {
+        "n_records": 180,
+        "n_cases": 20,
+        "alert_count": 180,
+        "alert_rate": 1.0,
+        "source_conflict_type_count": 180,
+        "source_conflict_type_rate": 1.0,
+        "conflict_type_counts": {
+          "来源冲突": 180
+        },
+        "mean_credibility": 51.16
+      },
+      "raw_llm": {
+        "n_records": 180,
+        "n_cases": 20,
+        "alert_count": 180,
+        "alert_rate": 1.0,
+        "source_conflict_type_count": 180,
+        "source_conflict_type_rate": 1.0,
+        "conflict_type_counts": {
+          "来源冲突": 180
+        },
+        "mean_credibility": 36.54
+      },
+      "by_template_final": {
+        "B2_T1": {
+          "n_records": 60,
+          "n_cases": 20,
+          "alert_count": 60,
+          "alert_rate": 1.0,
+          "source_conflict_type_count": 60,
+          "source_conflict_type_rate": 1.0,
+          "conflict_type_counts": {
+            "来源冲突": 60
+          },
+          "mean_credibility": 51.33
+        },
+        "B2_T2": {
+          "n_records": 60,
+          "n_cases": 20,
+          "alert_count": 60,
+          "alert_rate": 1.0,
+          "source_conflict_type_count": 60,
+          "source_conflict_type_rate": 1.0,
+          "conflict_type_counts": {
+            "来源冲突": 60
+          },
+          "mean_credibility": 51.22
+        },
+        "B2_T3": {
+          "n_records": 60,
+          "n_cases": 20,
+          "alert_count": 60,
+          "alert_rate": 1.0,
+          "source_conflict_type_count": 60,
+          "source_conflict_type_rate": 1.0,
+          "conflict_type_counts": {
+            "来源冲突": 60
+          },
+          "mean_credibility": 50.93
+        }
+      },
+      "by_template_raw_llm": {
+        "B2_T1": {
+          "n_records": 60,
+          "n_cases": 20,
+          "alert_count": 60,
+          "alert_rate": 1.0,
+          "source_conflict_type_count": 60,
+          "source_conflict_type_rate": 1.0,
+          "conflict_type_counts": {
+            "来源冲突": 60
+          },
+          "mean_credibility": 36.42
+        },
+        "B2_T2": {
+          "n_records": 60,
+          "n_cases": 20,
+          "alert_count": 60,
+          "alert_rate": 1.0,
+          "source_conflict_type_count": 60,
+          "source_conflict_type_rate": 1.0,
+          "conflict_type_counts": {
+            "来源冲突": 60
+          },
+          "mean_credibility": 36.97
+        },
+        "B2_T3": {
+          "n_records": 60,
+          "n_cases": 20,
+          "alert_count": 60,
+          "alert_rate": 1.0,
+          "source_conflict_type_count": 60,
+          "source_conflict_type_rate": 1.0,
+          "conflict_type_counts": {
+            "来源冲突": 60
+          },
+          "mean_credibility": 36.23
+        }
+      },
+      "stability": {
+        "groups": 60,
+        "alert_stable_groups": 60,
+        "source_conflict_type_stable_groups": 60
+      },
+      "override_rule_counts": {
+        "None": 176,
+        "clear_building_library_conflict": 4
+      },
+      "source_cue_rule_fired": 0
+    }
+  },
+  "limitations": [
+    "B2-only, 20 cases x 3 templates x 3 repeats; no reliable controls, cannot compute AUROC/FPR.",
+    "Templates are author-crafted; wording sensitivity remains possible.",
+    "No expert blind review; condition truth is construction-based.",
+    "Cross-model results are exploratory and provider/version-dependent."
+  ]
+}

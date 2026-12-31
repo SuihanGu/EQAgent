@@ -1,0 +1,499 @@
+{
+  "ran_at": "2026-12-30T10:09:56",
+  "elapsed_s": 196.32,
+  "raw": {
+    "ablation": {
+      "disabled_sources": [],
+      "use_tri_checker": false
+    },
+    "region": {
+      "is_domestic_china": false,
+      "reason": "wiki_mode=global"
+    },
+    "wiki": {
+      "ok": true,
+      "scope": "country_matched",
+      "source_title": "USGS ComCat (local)",
+      "text": "数据源：USGS ComCat（本地缓存）\n范围模式：country_matched\n2020-12-29 11:19:54 | M6.4 | 2 km WSW of Petrinja, Croatia\n1962-01-11 05:05:03 | M6.23 | 4 km ENE of Baška Voda, Croatia\n1942-12-29 03:42:22 | M6.17 | 2 km SE of Grabovci, Croatia\n1962-01-07 10:03:13 | M6.16 | 4 km SW of Tu?epi, Croatia\n1996-09-05 20:44:09 | M6.0 | 9 km ESE of Podgora, Croatia\n1909-10-08 09:59:11 | M5.96 | 7 km ESE of Pokupsko, Croatia\n1938-03-27 11:16:26 | M5.9 | 7 km ESE of Legrad, Croatia\n1916-03-12 03:24:00 | M5.9 | 7 km NE of Novi Vinodolski, Croatia",
+      "rows": [
+        {
+          "date": "2020-12-29 11:19:54",
+          "magnitude": 6.4,
+          "deaths": "—",
+          "location": "2 km WSW of Petrinja, Croatia",
+          "notes_excerpt": "mww · 深度 10km"
+        },
+        {
+          "date": "1962-01-11 05:05:03",
+          "magnitude": 6.23,
+          "deaths": "—",
+          "location": "4 km ENE of Baška Voda, Croatia",
+          "notes_excerpt": "mw · 深度 15km"
+        },
+        {
+          "date": "1942-12-29 03:42:22",
+          "magnitude": 6.17,
+          "deaths": "—",
+          "location": "2 km SE of Grabovci, Croatia",
+          "notes_excerpt": "mw · 深度 15km"
+        },
+        {
+          "date": "1962-01-07 10:03:13",
+          "magnitude": 6.16,
+          "deaths": "—",
+          "location": "4 km SW of Tu?epi, Croatia",
+          "notes_excerpt": "mw · 深度 15km"
+        },
+        {
+          "date": "1996-09-05 20:44:09",
+          "magnitude": 6.0,
+          "deaths": "—",
+          "location": "9 km ESE of Podgora, Croatia",
+          "notes_excerpt": "mwc · 深度 10km"
+        },
+        {
+          "date": "1909-10-08 09:59:11",
+          "magnitude": 5.96,
+          "deaths": "—",
+          "location": "7 km ESE of Pokupsko, Croatia",
+          "notes_excerpt": "mw · 深度 15km"
+        },
+        {
+          "date": "1938-03-27 11:16:26",
+          "magnitude": 5.9,
+          "deaths": "—",
+          "location": "7 km ESE of Legrad, Croatia",
+          "notes_excerpt": "mw · 深度 10km"
+        },
+        {
+          "date": "1916-03-12 03:24:00",
+          "magnitude": 5.9,
+          "deaths": "—",
+          "location": "7 km NE of Novi Vinodolski, Croatia",
+          "notes_excerpt": "mw · 深度 15km"
+        }
+      ],
+      "llm_notes": null
+    },
+    "building": {
+      "ok": true,
+      "text": "OpenStreetMap 建筑要素（way/relation，center+tags）共 111389 个，查询圆半径内 building=* 标签占比见下。\nbuilding 标签 Top：yes 87358（78.43%），house 21847（19.61%），greenhouse 414（0.37%），shed 241（0.22%），barn 233（0.21%），industrial 198（0.18%），ruins 127（0.11%），maybe 119（0.11%），container 108（0.1%），roof 87（0.08%），church 75（0.07%），school 60（0.05%）\nbuilding:material Top：concrete(15)，wood(13)，brick(8)，plaster(3)，cement_block(3)，plastic(2)，glass(2)，bricks(1)\n含 building:levels 的要素 2053 个，层数均值(近似) 1.75。\n说明：OSM 为众包数据，覆盖与标签完整度因地而异；宜与新闻报道中的破坏描述对照叙事一致性，而非直接等同工程调查。",
+      "n": 111389,
+      "counts": {
+        "house": 21847,
+        "yes": 87358,
+        "church": 75,
+        "hotel": 2,
+        "apartments": 48,
+        "garages": 33,
+        "industrial": 198,
+        "college": 1,
+        "garage": 34,
+        "retail": 41,
+        "commercial": 19,
+        "public": 5,
+        "school": 60,
+        "train_station": 12,
+        "residential": 57,
+        "fire_station": 7,
+        "roof": 87,
+        "manufacture": 1,
+        "maybe": 119,
+        "kindergarten": 8,
+        "shed": 241,
+        "bridge": 1,
+        "kiosk": 5,
+        "construction": 14,
+        "gate": 1,
+        "ruins": 127,
+        "hospital": 22,
+        "chapel": 42,
+        "pavilion": 3,
+        "dormitory": 1,
+        "sports_hall": 2,
+        "library": 1,
+        "stadium": 1,
+        "farm_auxiliary": 11,
+        "outbuilding": 2,
+        "sport_facility": 1,
+        "service": 17,
+        "hangar": 3,
+        "detached": 30,
+        "meadow": 1,
+        "grandstand": 3,
+        "gazebo": 2,
+        "greenhouse": 414,
+        "stage": 1,
+        "civic": 1,
+        "toilets": 1,
+        "barn": 233,
+        "poultry_house": 1,
+        "shelter": 11,
+        "na": 1,
+        "hut": 16,
+        "transformer_tower": 2,
+        "stable": 1,
+        "sty": 1,
+        "manor": 1,
+        "tent": 1,
+        "farm": 2,
+        "container": 108,
+        "government": 1,
+        "bakehouse": 1,
+        "demolished": 2,
+        "warehouse": 2,
+        "religious": 1,
+        "tower": 1,
+        "railway": 1,
+        "transformer": 3,
+        "guardhouse": 2,
+        "terrace": 35,
+        "castle": 2
+      },
+      "percentages": {
+        "house": 19.61,
+        "yes": 78.43,
+        "church": 0.07,
+        "hotel": 0.0,
+        "apartments": 0.04,
+        "garages": 0.03,
+        "industrial": 0.18,
+        "college": 0.0,
+        "garage": 0.03,
+        "retail": 0.04,
+        "commercial": 0.02,
+        "public": 0.0,
+        "school": 0.05,
+        "train_station": 0.01,
+        "residential": 0.05,
+        "fire_station": 0.01,
+        "roof": 0.08,
+        "manufacture": 0.0,
+        "maybe": 0.11,
+        "kindergarten": 0.01,
+        "shed": 0.22,
+        "bridge": 0.0,
+        "kiosk": 0.0,
+        "construction": 0.01,
+        "gate": 0.0,
+        "ruins": 0.11,
+        "hospital": 0.02,
+        "chapel": 0.04,
+        "pavilion": 0.0,
+        "dormitory": 0.0,
+        "sports_hall": 0.0,
+        "library": 0.0,
+        "stadium": 0.0,
+        "farm_auxiliary": 0.01,
+        "outbuilding": 0.0,
+        "sport_facility": 0.0,
+        "service": 0.02,
+        "hangar": 0.0,
+        "detached": 0.03,
+        "meadow": 0.0,
+        "grandstand": 0.0,
+        "gazebo": 0.0,
+        "greenhouse": 0.37,
+        "stage": 0.0,
+        "civic": 0.0,
+        "toilets": 0.0,
+        "barn": 0.21,
+        "poultry_house": 0.0,
+        "shelter": 0.01,
+        "na": 0.0,
+        "hut": 0.01,
+        "transformer_tower": 0.0,
+        "stable": 0.0,
+        "sty": 0.0,
+        "manor": 0.0,
+        "tent": 0.0,
+        "farm": 0.0,
+        "container": 0.1,
+        "government": 0.0,
+        "bakehouse": 0.0,
+        "demolished": 0.0,
+        "warehouse": 0.0,
+        "religious": 0.0,
+        "tower": 0.0,
+        "railway": 0.0,
+        "transformer": 0.0,
+        "guardhouse": 0.0,
+        "terrace": 0.03,
+        "castle": 0.0
+      },
+      "building_tag_top": [
+        [
+          "yes",
+          87358
+        ],
+        [
+          "house",
+          21847
+        ],
+        [
+          "greenhouse",
+          414
+        ],
+        [
+          "shed",
+          241
+        ],
+        [
+          "barn",
+          233
+        ],
+        [
+          "industrial",
+          198
+        ],
+        [
+          "ruins",
+          127
+        ],
+        [
+          "maybe",
+          119
+        ],
+        [
+          "container",
+          108
+        ],
+        [
+          "roof",
+          87
+        ],
+        [
+          "church",
+          75
+        ],
+        [
+          "school",
+          60
+        ],
+        [
+          "residential",
+          57
+        ],
+        [
+          "apartments",
+          48
+        ],
+        [
+          "chapel",
+          42
+        ],
+        [
+          "retail",
+          41
+        ],
+        [
+          "terrace",
+          35
+        ],
+        [
+          "garage",
+          34
+        ],
+        [
+          "garages",
+          33
+        ],
+        [
+          "detached",
+          30
+        ]
+      ],
+      "building_material_top": [
+        [
+          "concrete",
+          15
+        ],
+        [
+          "wood",
+          13
+        ],
+        [
+          "brick",
+          8
+        ],
+        [
+          "plaster",
+          3
+        ],
+        [
+          "cement_block",
+          3
+        ],
+        [
+          "plastic",
+          2
+        ],
+        [
+          "glass",
+          2
+        ],
+        [
+          "bricks",
+          1
+        ]
+      ],
+      "building_levels_tagged": 2053,
+      "building_levels_mean": 1.7506088650754992,
+      "bbox": {
+        "south": 45.19477477477478,
+        "west": 15.939122678289817,
+        "north": 45.645225225225225,
+        "east": 16.580877321710187
+      },
+      "overpass_url": "https://overpass-api.de/api/interpreter",
+      "overpass_tried": [
+        {
+          "url": "https://overpass.openstreetmap.fr/api/interpreter",
+          "attempt": 0,
+          "ok": false,
+          "error": "HTTPSConnectionPool(host='overpass.openstreetmap.fr', port=443): Max retries exceeded with url: /api/interpreter (Caused by ConnectTimeoutError(<HTTPSConnection(host='overpass.openstreetmap.fr', port=443) at 0x1a082680950>, 'Connection to overpass.openstreetmap.fr timed out. (connect timeout=240)'))"
+        },
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "attempt": 0,
+          "ok": true
+        }
+      ],
+      "source": "openstreetmap_overpass",
+      "selected_source": "osm",
+      "local_fallback_note": "本地 CSV 无覆盖，已自动使用 OSM（半径 25.0 km）"
+    },
+    "news": {
+      "ok": true,
+      "text": "- Croatia hit by 6.4 magnitude earthquake, leaving at least 7 dead | CNN [相关度 13]\n  A building destroyed in the earthquake in Petrinja. Prime Minister Andrej Plenkovic said the death toll was expected to rise. And he appealed to private citizens not to go to the worst-hit town, Petrinja, which was near the epicenter. “At this moment, we don’t know exactly how\n  https://www.cnn.com/2020/12/29/europe/croatia-earthquake-6-3-magnitude-petrinja-intl\n- Destructive M6.4 earthquake hits central Croatia, the strongest on record - The Watchers [相关度 13]\n  # Destructive M6.4 earthquake hits central Croatia, the strongest on record The epicenter was located just north of the city of Petrinja (population 24 641), 12 km (7.4 miles) WSW of Sisak (population 35 700), and 44 km (27.3 miles) SE of capital Zagreb (population 698 000), Croa\n  https://watchers.news/2020/12/29/croatia-petrinja-zagreb-earthquake-december-29-2020\n- 6.4 Magnitude Earthquake Hits Croatia, Killing At Least 6 : NPR [相关度 13]\n  # 6.4 Magnitude Earthquake Hits Croatia, Killing At Least 6 Croatian soldiers walk next to damaged buildings Tuesday in Petrinja, some 30 miles from the capital, Zagreb, after the town was hit by a 6.4 magnitude earthquake. Denis Lovrovic/AFP via Getty Images hide caption Croati\n  https://www.npr.org/2020/12/29/951120833/6-4-magnitude-earthquake-hits-croatia-killing-5\n- 2020 Petrinja earthquake [相关度 13]\n  # 2020 Petrinja earthquake - UTC time: 2020-12-29 11:19:54 - ISC event: 621237334 - USGS-ANSS: ComCat - Local date: 29 December 2020 - Local time: 12:19 p.m. CET (UTC+1) - Duration: 26 seconds - Magnitude: 6.4 Mw; 6.2 ML - Depth: 10 km (6.2 mi) - Epicentre: 45°24′01″N 16°13′07″E﻿\n  https://en.wikipedia.org/wiki/2020_Petrinja_earthquake\n- At least seven killed as strong earthquake rattles Croatia | News | Al Jazeera [相关度 13]\n  # At least seven killed as strong earthquake rattles Croatia ## Petrinja in ruins Al Jazeera reporter Marin Versic, reporting from Petrinja, described scenes of chaos as emergency services rushed to find survivors and treat the injured. A woman reacts next to buildings damaged i\n  https://www.aljazeera.com/news/2020/12/29/strong-6-3-magnitude-earthquake-hits-central-croatia\n- Terremoto en Croacia: la ayuda de Kovacic y Lovren :: Olé - ole.com.ar [相关度 9]\n  Fuera de juego CROACIA # Terremoto en Croacia: la ayuda de Kovacic y Lovren ## Luego del sismo que dejó al menos siete muertos y docenas de heridos, dos de los referentes de la selección balcánica se movieron para darle una mano a los afectados. Lovren y Mateo Kovacic Croaci\n  https://ole.com.ar/fuera-de-juego/terremoto-croacia-lovren-kovacic_0_TveWTile0.html\n- 7 Killed As Powerful 6.4 Magnitude Earthquake Hits Croatia [相关度 9]\n  # \"A Catastrophe\": 7 Killed As Powerful 6.4 Magnitude Earthquake Hits Croatia \"A Catastrophe\": 7 Killed As Powerful 6.4 Magnitude Earthquake Hits Croatia People gather on a street after an earthquake near Zagreb, Croatia. Zagreb: A search for survivors in Croatia stretched int\n  https://www.ndtv.com/world-news/powerful-6-4-magnitude-earthquake-hits-croatia-rescue-teams-deployed-2345201\n- Croatia hit by M6.4 earthquake, strongest recorded to hit the country - Artemis.bm [相关度 9]\n  # Croatia hit by M6.4 earthquake, strongest recorded to hit the country Seven people are known to have been killed by the quake, with that number thought likely to rise as the damage is assessed. The town of Petrinja was particularly badly hit, with local officials saying that a\n  https://www.artemis.bm/news/croatia-hit-by-m6-4-earthquake-strongest-recorded-to-hit-the-country",
+      "raw": {
+        "query": "克罗地亚佩特里尼亚附近 M6.4 earthquake 2020 Petrinja Croatia earthquake M6.4 tsunami casualties",
+        "follow_up_questions": null,
+        "answer": null,
+        "images": [],
+        "results": [
+          {
+            "url": "https://www.cnn.com/2020/12/29/europe/croatia-earthquake-6-3-magnitude-petrinja-intl",
+            "title": "Croatia hit by 6.4 magnitude earthquake, leaving at least 7 dead | CNN",
+            "content": "A building destroyed in the earthquake in Petrinja.\n\nPrime Minister Andrej Plenkovic said the death toll was expected to rise. And he appealed to private citizens not to go to the worst-hit town, Petrinja, which was near the epicenter.\n\n“At this moment, we don’t know exactly how many people have died. The latest information before the core cabinet meeting was seven people,” Plenkovic said. “We have some indication that this number may be higher, so we’ll wait and see for the police’s official report.”\n\nA girl in the town of Petrinja, a man found inside a collapsed church in the village of Žažina, and five men in the village of Majske Poljane, were among the dead, according to Croatia’s Interior Ministry and local media reports. [...] “We are doing everything we can to help the citizens of Petrinja and surrounding areas in this dramatic and tragic situation,” Interior Minister Davor Bozinovic said in a tweet.\n\n“The destructive earthquake has taken human lives, destroyed homes, and we deeply sympathise with every person and every family that has been harmed.”\n\n## Croatian town ‘going through hell’\n\nPetrinja Mayor Darinko Dumbovic told CNN affiliate N1 that the town of nearly 25,000 residents was “going through hell” after the tremor, and had no running water or electricity. He has requested emergency aid.\n\n“I feel that both its center and its soul have been destroyed,” Dumbovic said. “We have no electricity, no water. Everything is broken. We are here in darkness, in ruin, searching for people,” he added. [...] HEP, the state electricity provider, said it had managed to restore power to parts of the quake-hit area; however Petrinja and its hospital remain dark, N1 reported. HEP said it was hoping to restore some power during the evening.\n\nFootage from inside the hospital showed medical staff working by torchlight as they awaited the evacuation of some patients.\n\nAll the patients in Petrinja hospital have now been evacuated, as well as 80% of those who were in Sisak hospital, the Prime Minister said Tuesday evening. The patients were evacuated by the military – mostly to Zagreb.\n\nMore than 250 members of the Croatian armed forces are on the ground, according to a statement from Defense Minister Mario Banozic, shared by the Croatian government’s official Twitter account.",
+            "score": 0.7195311682890749,
+            "raw_content": null,
+            "id": "c6e052-01",
+            "_relevance_score": 13
+          },
+          {
+            "url": "https://watchers.news/2020/12/29/croatia-petrinja-zagreb-earthquake-december-29-2020",
+            "title": "Destructive M6.4 earthquake hits central Croatia, the strongest on record - The Watchers",
+            "score": 0.7132000288911071,
+            "content": "# Destructive M6.4 earthquake hits central Croatia, the strongest on record\nThe epicenter was located just north of the city of Petrinja (population 24 641), 12 km (7.4 miles) WSW of Sisak (population 35 700), and 44 km (27.3 miles) SE of capital Zagreb (population 698 000), Croatia.\n\nThere are about 2 820 000 people living within 100 km (62 miles).\n\n38 000 people are estimated to have felt severe shaking, 73 000 very strong, 1 168 000 strong, 1 261 000 moderate and 17 142 000 light.\n\nImage credit: TW/SAM, Google\n\nNumerous homes and buildings have been damaged / collapsed, in and around the city of Petrinja.\n\nRescue teams are searching through the rubble.\n\nMany people have been injured. The first confirmed victim was a 12-year-old girl from the city of Petrinja. [...] Power outages have been reported, internet and telecommunication services near the epicenter are down.\n\nReports from a village near Petrinja say 9 out of 10 homes in the village have collapsed.\n\nPeople across the region are still in the streets, including in the capital Zagreb — still suffering from a series of destructive earthquakes in March 2020 (the strongest since 1880).\n\n> Petrinja pic.twitter.com/lT9GTMBs2h\n>\n> — tercbela (@\\_antens) December 29, 2020\n\n> Croatian town of Petrinja suffered a lot of damage in the earthquake today pic.twitter.com/W7ypSFj5vR\n>\n> — Based Croatia (@Based\\_Croatia) December 29, 2020 [...] \n## Updates\nThis is one of the images we received:\n\nImage credit: TW. Acquired at around 07:00 UTC on December 29, 2020, in Velika Gorica. View direction: SW\n\nThe Croatian Seismological Service acknowledged numerous comments about unusual lights, adding that earthquakes have no connection to lights in the sky.\n\n\"More earthquakes are possible. If you live in the affected area stay away from damaged buildings and take care.\"\n\n12:56 UTC\n\nMultimedia\n\n## January 17, 2021\n\nThe worst affected cities are Petrinja, Sisak, and Glina, and rural areas around them.\n\n116 000 people were directly affected by the earthquake.\n\n35 000 homes, 4 550 b",
+            "raw_content": null,
+            "id": "92c8e7-02",
+            "_relevance_score": 13
+          },
+          {
+            "url": "https://www.npr.org/2020/12/29/951120833/6-4-magnitude-earthquake-hits-croatia-killing-5",
+            "title": "6.4 Magnitude Earthquake Hits Croatia, Killing At Least 6 : NPR",
+            "score": 0.6867954823237572,
+            "content": "# 6.4 Magnitude Earthquake Hits Croatia, Killing At Least 6\nCroatian soldiers walk next to damaged buildings Tuesday in Petrinja, some 30 miles from the capital, Zagreb, after the town was hit by a 6.4 magnitude earthquake. Denis Lovrovic/AFP via Getty Images hide caption\n\nCroatian soldiers walk next to damaged buildings Tuesday in Petrinja, some 30 miles from the capital, Zagreb, after the town was hit by a 6.4 magnitude earthquake.\n\nDenis Lovrovic/AFP via Getty Images\n\nA powerful earthquake sent shockwaves through Croatia on Tuesday, causing major damage to a town south of the country's capital, Zagreb, and killing at least six, according to news reports quoting officials and residents. [...] The earthquake, with a magnitude 6.4, struck at about 6:20 a.m. ET., according to the European Mediterranean Seismological Center. The initial tremor was followed by a series of weaker aftershocks.\n\n\"This is the largest earthquake to occur in Croatia since the advent of modern seismic instrumentation,\" according to the U.S. Geological Survey. A slightly smaller earthquake shook Zagreb in 1880.\n\nTuesday's tremors hit Petrinja the hardest. The central Croatian town has a population of around 24,000.\n\nBuildings collapsed. Debris filled the streets. A woman was trapped under rubble, according to government-owned news website HINA.\n\nCroatian soldiers clean rubble next to damaged buildings Tuesday in Petrinja, a town of about 24,000 residents. Denis Lovrovic/AFP via Getty Images hide caption [...] Croatian soldiers clean rubble next to damaged buildings Tuesday in Petrinja, a town of about 24,000 residents.\n\nDenis Lovrovic/AFP via Getty Images\n\nA 12-year-old girl was killed in Petrinja and another four people in villages near the town, The Associated Press reported. Officials said at least 20 people were hospitalized — two with serious injuries.\n\n\"My town has been completely destroyed. We have dead children,\" Petrinja Mayor Darinko Dumbovic said, according to the AP. \"This is like Hiroshima — half of the city no longer exists.\"\n\nDumbovic said town residents were pulling people out of cars and did not know of further deaths or injuries. A kindergarten collapsed, but there were no children inside, he said.",
+            "raw_content": null,
+            "id": "165b4a-05",
+            "_relevance_score": 13
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/2020_Petrinja_earthquake",
+            "title": "2020 Petrinja earthquake",
+            "content": "# 2020 Petrinja earthquake\n- UTC time: 2020-12-29 11:19:54\n- ISC event: 621237334\n- USGS-ANSS: ComCat\n- Local date: 29 December 2020\n- Local time: 12:19 p.m. CET (UTC+1)\n- Duration: 26 seconds\n- Magnitude: 6.4 Mw; 6.2 ML\n- Depth: 10 km (6.2 mi)\n- Epicentre: 45°24′01″N 16°13′07″E﻿ / ﻿45.4002°N 16.2187°E\n- Type: Strike-slip\n- Areas affected: Croatia (Sisak-Moslavina County, Karlovac County, Zagreb County, City of Zagreb); Northwestern Bosnia and Herzegovina; Slovenia; Southern Hungary, Austria, Northern Italy\n- Total damage: 5–5.5 billion euros\n- Max. intensity: MMI IX (Violent)\n- Peak acceleration: 0.4 g\n- Foreshocks: 3 with a ML 4.0 or greater; Largest: Mw 5.2 at 05:28 UTC, 28 December 2020\n- Aftershocks: Numerous; Largest: Mw 4.9 at 17:01 UTC, 6 January 2021\n- Casualties: 9 fatalities (2 indirect), 26 injuries [...] \nAt 12:19 PM CET (11:19 UTC) on 29 December 2020, an earthquake of magnitude 6.4 Mw (6.2 ML) hit central Croatia, with an epicenter located roughly 3 km (1.9 mi) west-southwest of Petrinja. The maximum felt intensity was estimated at VIII (Heavily damaging) to IX (Destructive) on the European macroseismic scale. Before this event there were three foreshocks, the strongest of which had a magnitude of 5.2 Mw on the day before. The earthquake was followed by numerous aftershocks, the strongest of which had a magnitude of 4.9 Mw. [...] \n## Earthquake\nThe earthquake had a magnitude of 6.4 Mw and a depth of 10 kilometres (6.2 mi) according to Advanced National Seismic System (ANSS) and European-Mediterranean Seismological Centre (EMSC), while the Seismological Survey of Croatia recorded 6.2 ML. The maximum felt intensity was VIII (heavily damaging) to IX (destructive) on the European macroseismic scale (EMS) and IX (Violent) on the Modified Mercalli intensity scale (MMI).\n\nThe location and depth of this event show that it was an intraplate earthquake that occurred as a result of shallow strike-slip faulting within the Eurasian plate. The calculated focal mechanism for the event indicates that rupture occurred on a nearly vertical fault striking either to the southeast or southwest.",
+            "score": 0.6808611522550947,
+            "raw_content": null,
+            "id": "8cebe3-06",
+            "_relevance_score": 13
+          },
+          {
+            "url": "https://www.aljazeera.com/news/2020/12/29/strong-6-3-magnitude-earthquake-hits-central-croatia",
+            "title": "At least seven killed as strong earthquake rattles Croatia | News | Al Jazeera",
+            "score": 0.6460349825046497,
+            "content": "# At least seven killed as strong earthquake rattles Croatia\n## Petrinja in ruins\nAl Jazeera reporter Marin Versic, reporting from Petrinja, described scenes of chaos as emergency services rushed to find survivors and treat the injured.\n\nA woman reacts next to buildings damaged in a 6.4 magnitude earthquake in Petrinja in Croatia on Tuesday. Police says at least 20 people were injured\n\n“More victims are feared,” he said. “Army, firefighters, ambulance – everyone is here. I’ve seen firefighters and ambulance cars arrive, emergency workers checked a child for a pulse and transferred them to hospital.\n\n“They are trying to organise themselves. People are shouting, saying that the nursing home should be attended to first.”\n\nPolice said at least 20 people were slightly injured and six more severely wounded. Most of the injuries were broken bones and concussions. [...] “The search through the rubble is continuing,” police said in a statement.\n\nThe Croatian Mountain Rescue Service is also involved in search and rescue operations and said it had recovered six people in Petrinja, which is home to about 20,000 people.\n\n“During the night, teams of CMRS members will inspect the terrain and visit the villages between Petrinja and Sisak to see what the situation is like,” the deputy head of the Croatian Mountain Rescue Service, Neven Putar told Hina news agency.\n\nFirefighters arrive after an earthquake in Petrinja, Croatia December 29, 2020\n\nPetrinja Mayor Darinko Dumbovic said in a statement broadcast by HRT TV: “My town has been completely destroyed, we have dead children.\n\n“This is like Hiroshima – half of the city no longer exists.” [...] Croatian Prime Minister Andrej Plenkovic and other government ministers arrived in Petrinja and Glina after the earthquake.\n\nHe said the army has 500 places ready in barracks to house people, while others will be accommodated in nearby hotels and other places.\n\n“No one must stay out in the cold tonight,” the prime minister said.\n\nAl Jazeera reporters in the town witnessed a boy and his father being pulled from a car buried in the rubble.\n\nThe European Mediterranean Seismological Center said the 6.4 magnitude earthquake hit 46km (17 miles) southeast of Zagreb.\n\nBlanka, a resident of Sisak city, about 14km (8.5 miles) from Petrinja, was inside a shop when the earthquake struck.",
+            "raw_content": null,
+            "id": "d5d291-10",
+            "_relevance_score": 13
+          },
+          {
+            "url": "https://ole.com.ar/fuera-de-juego/terremoto-croacia-lovren-kovacic_0_TveWTile0.html",
+            "title": "Terremoto en Croacia: la ayuda de Kovacic y Lovren :: Olé - ole.com.ar",
+            "score": 0.7010640568063136,
+            "content": "Fuera de juego\n\nCROACIA\n\n# Terremoto en Croacia: la ayuda de Kovacic y Lovren\n\n## Luego del sismo que dejó al menos siete muertos y docenas de heridos, dos de los referentes de la selección balcánica se movieron para darle una mano a los afectados.\n\nLovren y Mateo Kovacic\n\nCroacia está viviendo horas de terror luego del terremoto de 6,4 de magnitud que tuvo su epicentro en la ciudad de Petrinja, a unos 50 kilómetros al sur de Zagreb, este martes. El fenómeno, lamentablemente, dejó al menos siete muertos y docenas de heridos. En ese complicado contexto, Dejan Lovren y Mateo Kovacic, integrantes de la selección del país balcánico, ofrecieron de distintas formas su ayuda a los afectados.\n\nMirá también [...] \n## Solari firmó en América y debuta en 10 días\nPetrinja (Croatia), 29/12/2020.- Croatian soldiers and officials walk through the rubble from buildings damaged in an earthquake in Petrinja, Croatia, 29 December 2020. A 6.4 magnitude earthquake struck around 3km west south west of the town with reports of many injuries and at least one death. (Terremoto/sismo, Croacia) EFE/EPA/ANTONIO BATPetrinja (Croatia), 29/12/2020.- Croatian soldiers and officials walk through the rubble from buildings damaged in an earthquake in Petrinja, Croatia, 29 December 2020. A 6.4 magnitude earthquake struck around 3km west south west of the town with reports of many injuries and at least one death. (Terremoto/sismo, Croacia) EFE/EPA/ANTONIO BAT [...] Petrinja (Croatia), 29/12/2020.- A view of remains of a car covered by debris and buildings damaged in an earthquake in Petrinja, Croatia, 29 December 2020. A 6.4 magnitude earthquake struck around 3km west south west of the town with reports of many injuries and at least one death. (Terremoto/sismo, Croacia) EFE/EPA/ANTONIO BATPetrinja (Croatia), 29/12/2020.- A view of remains of a car covered by debris and buildings damaged in an earthquake in Petrinja, Croatia, 29 December 2020. A 6.4 magnitude earthquake struck around 3km west south west of the town with reports of many injuries and at least one death. (Terremoto/sismo, Croacia) EFE/EPA/ANTONIO BAT\n\nMirá también",
+            "raw_content": null,
+            "id": "c931a4-03",
+            "_relevance_score": 9
+          },
+          {
+            "url": "https://www.ndtv.com/world-news/powerful-6-4-magnitude-earthquake-hits-croatia-rescue-teams-deployed-2345201",
+            "title": "7 Killed As Powerful 6.4 Magnitude Earthquake Hits Croatia",
+            "score": 0.6986343554462303,
+            "content": "# \"A Catastrophe\": 7 Killed As Powerful 6.4 Magnitude Earthquake Hits Croatia\n\"A Catastrophe\": 7 Killed As Powerful 6.4 Magnitude Earthquake Hits Croatia\n\nPeople gather on a street after an earthquake near Zagreb, Croatia.\n\nZagreb:\n\nA search for survivors in Croatia stretched into the night Tuesday after a powerful earthquake killed at least seven people in the country's interior, tearing down rooftops and piling bricks in the streets.\n\nThe 6.4-magnitude quake was felt as far afield as Vienna but the heavy damage was concentrated in and around Petrinja, a town of around 20,000 some 50 kilometres (30 miles) south of Croatia's capital Zagreb.\n\nRescue teams shovelled away debris in search of victims as night fell after the mid-day tremor, while the European Union announced that more help was on its way. [...] Prime Minister Andrej Plenkovic said late Tuesday that seven victims had been found so far and that there would \"probably be more\".\n\nAmong the dead was a young girl in Petrinja, reported to be 12 years old, and at least five people in a nearby village, according to Croatian police, who said that around 20 people were injured.\n\nSix people were rescued from the rubble with the help of dogs, Croatia's Mountain Rescue Service said.\n\nMany in Petrinja were afraid to return home at night in fear of aftershocks, while damage from the quake left most of the buildings in the downtown area \"unfit for use\", according to construction experts. [...] \"At the moment, mostly winter tents, electric heaters, sleeping beds and sleeping bags are needed as well as housing containers\", Lenarcic wrote on Twitter.\n\n'A huge ruin'\n\nPetrinja's mayor Darinko Dumbovic said a kindergarten was among the buildings that collapsed from the force of the quake. Luckily, it was empty at the time.\n\n\"The city is actually a huge ruin,\" Dumbovic told national radio. \"We are saving people, we are saving lives. We have dead people, we have missing people, injured people... it is a catastrophe.\"\n\nThe earthquake, which hit around 1130 GMT according to the US Geological Survey, rattled Petrinja and the surrounding area just a day after a smaller earthquake struck in the same vicinity, causing some damage to buildings.",
+            "raw_content": null,
+            "id": "89555b-04",
+            "_relevance_score": 9
+          },
+          {
+            "url": "https://www.artemis.bm/news/croatia-hit-by-m6-4-earthquake-strongest-recorded-to-hit-the-country",
+            "title": "Croatia hit by M6.4 earthquake, strongest recorded to hit the country - Artemis.bm",
+            "content": "# Croatia hit by M6.4 earthquake, strongest recorded to hit the country\nSeven people are known to have been killed by the quake, with that number thought likely to rise as the damage is assessed.\n\nThe town of Petrinja was particularly badly hit, with local officials saying that around half of the buildings in the town have been badly damaged or destroyed.\n\nA magnitude 5.2 quake struck the same region on Monday as well and there are fears that more could hit the area.\n\nEarlier this year, Croatia’s capital city Zagreb was affected by a magnitude 5.3 earthquake which became the largest to affect the region since 1880 at the time.\n\nYesterday’s quake now takes this position and in damage terms appears to have been more impactful.",
+            "score": 0.6699507781560498,
+            "raw_content": null,
+            "id": "d08ff5-09",
+            "_relevance_score": 9
+          }
+        ],
+        "response_time": 2.08,
+        "request_id": "895884e0-a694-4750-924c-5ac0f4b33767"
+      },
+      "query_used": "克罗地亚佩特里尼亚附近 M6.4 earthquake 2020 Petrinja Croatia earthquake M6.4 tsunami casualties",
+      "topic": "general",
+      "relevance_note": "（已按事件相关度过滤：16 → 8 条）",
+      "filtered_count": 8,
+      "raw_count": 16,
+      "china_domestic": false
+    },
+    "pager": {
+      "ok": true,
+      "text": "USGS/PAGER（官方快速评估）摘录：M 6.4 - 2 km WSW of Petrinja, Croatia（M6.4，2020-12-29T11:19:54Z）\n- PAGER 警报等级（alertlevel）：orange\n说明：PAGER 为快速估计，可能随模型与数据更新而变化；适合作为新闻叙事与背景约束的官方基准之一。",
+      "event": {
+        "title": "M 6.4 - 2 km WSW of Petrinja, Croatia",
+        "place": "2 km WSW of Petrinja, Croatia",
+        "time_utc": "2020-12-29T11:19:54Z",
+        "magnitude": 6.4,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000d3zh",
+        "detail_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000d3zh&format=geojson"
+      },
+      "pager": {
+        "alertlevel": "orange",
+        "estimated_fatalities": null,
+        "estimated_economic_losses": null,
+        "exposures": null,
+        "source": "usgs_pager_product"
+      },
+      "has_pager": true,
+      "query": {
+        "format": "geojson",
+        "latitude": 45.42,
+        "longitude": 16.26,
+        "maxradiuskm": 150.0,
+        "starttime": "2020-12-28T00:00:00Z",
+        "endtime": "2020-12-31T23:59:59Z",
+        "orderby": "magnitude",
+        "limit": 25,
+        "minmagnitude": 5.9
+      },
+      "source": "usgs_event_api",
+      "domestic_china": false
+    },
+    "tri": {
+      "ok": false,
+      "disabled": true,
+      "ablation": "tri_checker",
+      "text": "消融条件：未执行三方对齐与置信度评估。",
+      "error": "ablation_disabled"
+    }
+  }
+}

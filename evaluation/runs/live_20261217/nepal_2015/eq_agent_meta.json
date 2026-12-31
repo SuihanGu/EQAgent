@@ -1,0 +1,58 @@
+{
+  "ran_at": "2026-12-17T14:13:16",
+  "elapsed_s": 137.87,
+  "raw": {
+    "region": {
+      "is_domestic_china": false,
+      "reason": "wiki_mode=global"
+    },
+    "wiki": {
+      "ok": false,
+      "scope": null,
+      "source_title": null,
+      "row_count": 0,
+      "error": "候选页面均未解析到可用表格（最后错误：ReadTimeout: HTTPSConnectionPool(host='en.wikipedia.org', port=443): Read timed out. (read timeout=8)）。"
+    },
+    "building": {
+      "ok": true,
+      "selected_source": "local",
+      "n": 0,
+      "element_count": null,
+      "error": null,
+      "note": ""
+    },
+    "news": {
+      "ok": true,
+      "query_used": "尼泊尔加德满都 M7.8 earthquake 2015 Nepal earthquake Gorkha Kathmandu M7.8 damage tsunami casualties",
+      "topic": "general",
+      "relevance_note": "（已按事件相关度过滤：16 → 8 条）",
+      "result_count": 8,
+      "error": null
+    },
+    "pager": {
+      "ok": true,
+      "has_pager": true,
+      "alertlevel": "red",
+      "domestic_china": false,
+      "has_cenc_baseline": null,
+      "usgs_id": null,
+      "error": null
+    },
+    "tri": {
+      "ok": true,
+      "parsed": {
+        "physical_consistency": "无数据",
+        "historical_consistency": "无法对齐（缺少国家/区域维基锚点）",
+        "official_consistency": "一致",
+        "conflicts_or_alerts": "",
+        "realtime_report_credibility_0_100": 50,
+        "confidence_0_100": 60,
+        "rationale": "由于建筑库无本地覆盖，无法判断建筑结构背景与破坏描述是否相容；维基历史锚点候选页面未解析到可用表格，无法进行数量级对比；USGS/PAGER 官方快速评估与实时报道震级一致；实时报道可信度中等，存在夸大现象；对整份三方对齐结论有一定信心，但需考虑数据有限性。\n【后处理修正】historical_consistency: 按维基锚点语境重写；conflicts_or_alerts: 无建筑覆盖时清除建筑库矛盾"
+      },
+      "postprocess_fixes": [
+        "historical_consistency: 按维基锚点语境重写",
+        "conflicts_or_alerts: 无建筑覆盖时清除建筑库矛盾"
+      ]
+    }
+  }
+}

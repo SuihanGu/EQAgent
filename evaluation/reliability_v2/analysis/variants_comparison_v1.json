@@ -1,0 +1,430 @@
+{
+  "protocol_id": "EQ-RELIABILITY-ALIGN-V2",
+  "stage": "track_a_stage1",
+  "comparison": {
+    "full_eq_agent": {
+      "variant": "full_eq_agent",
+      "available": true,
+      "n_records": 480,
+      "auroc_record": 0.876,
+      "auroc_cluster_bootstrap": {
+        "n_boot": 5000,
+        "seed": 20261223,
+        "ci95_low": 0.839,
+        "ci95_high": 0.926,
+        "bootstrap_mean": 0.878
+      },
+      "binary_alert_primary": {
+        "tp": 298,
+        "fp": 1,
+        "tn": 119,
+        "fn": 2,
+        "precision": 0.997,
+        "recall": 0.993,
+        "f1": 0.995,
+        "specificity": 0.992,
+        "accuracy": 0.993,
+        "balanced_accuracy": 0.992,
+        "false_alarm_rate": 0.008
+      },
+      "interception_recall_at_fpr10": {
+        "threshold": 60.0,
+        "recall": 0.6433333333333333,
+        "fpr": 0.0,
+        "tp": 193,
+        "fp": 0
+      },
+      "alert_rate_by_condition": {
+        "A0": 0.0,
+        "A1": 0.017,
+        "B1": 1.0,
+        "B2": 1.0,
+        "B3": 0.983,
+        "B4": 0.983,
+        "B5": 1.0,
+        "C": 0.033
+      },
+      "false_alarm_A0": 0.0,
+      "false_alarm_A1": 0.017,
+      "abstain_rate_C": 0.967,
+      "mean_credibility": 48.2
+    },
+    "no_physical": {
+      "variant": "no_physical",
+      "available": true,
+      "n_records": 480,
+      "auroc_record": 0.868,
+      "auroc_cluster_bootstrap": {
+        "n_boot": 5000,
+        "seed": 20261223,
+        "ci95_low": 0.816,
+        "ci95_high": 0.927,
+        "bootstrap_mean": 0.872
+      },
+      "binary_alert_primary": {
+        "tp": 296,
+        "fp": 11,
+        "tn": 109,
+        "fn": 4,
+        "precision": 0.964,
+        "recall": 0.987,
+        "f1": 0.975,
+        "specificity": 0.908,
+        "accuracy": 0.964,
+        "balanced_accuracy": 0.948,
+        "false_alarm_rate": 0.092
+      },
+      "interception_recall_at_fpr10": {
+        "threshold": 70.0,
+        "recall": 0.64,
+        "fpr": 0.025,
+        "tp": 192,
+        "fp": 3
+      },
+      "alert_rate_by_condition": {
+        "A0": 0.1,
+        "A1": 0.083,
+        "B1": 0.983,
+        "B2": 1.0,
+        "B3": 1.0,
+        "B4": 0.95,
+        "B5": 1.0,
+        "C": 0.083
+      },
+      "false_alarm_A0": 0.1,
+      "false_alarm_A1": 0.083,
+      "abstain_rate_C": 0.917,
+      "mean_credibility": 48.9
+    },
+    "no_official": {
+      "variant": "no_official",
+      "available": true,
+      "n_records": 480,
+      "auroc_record": 0.95,
+      "auroc_cluster_bootstrap": {
+        "n_boot": 5000,
+        "seed": 20261223,
+        "ci95_low": 0.936,
+        "ci95_high": 0.963,
+        "bootstrap_mean": 0.95
+      },
+      "binary_alert_primary": {
+        "tp": 279,
+        "fp": 8,
+        "tn": 112,
+        "fn": 21,
+        "precision": 0.972,
+        "recall": 0.93,
+        "f1": 0.951,
+        "specificity": 0.933,
+        "accuracy": 0.931,
+        "balanced_accuracy": 0.932,
+        "false_alarm_rate": 0.067
+      },
+      "interception_recall_at_fpr10": {
+        "threshold": 60.0,
+        "recall": 0.74,
+        "fpr": 0.0,
+        "tp": 222,
+        "fp": 0
+      },
+      "alert_rate_by_condition": {
+        "A0": 0.0,
+        "A1": 0.133,
+        "B1": 1.0,
+        "B2": 1.0,
+        "B3": 0.983,
+        "B4": 1.0,
+        "B5": 0.667,
+        "C": 0.0
+      },
+      "false_alarm_A0": 0.0,
+      "false_alarm_A1": 0.133,
+      "abstain_rate_C": 1.0,
+      "mean_credibility": 39.8
+    },
+    "no_history": {
+      "variant": "no_history",
+      "available": true,
+      "n_records": 480,
+      "auroc_record": 0.887,
+      "auroc_cluster_bootstrap": {
+        "n_boot": 5000,
+        "seed": 20261223,
+        "ci95_low": 0.854,
+        "ci95_high": 0.933,
+        "bootstrap_mean": 0.89
+      },
+      "binary_alert_primary": {
+        "tp": 295,
+        "fp": 1,
+        "tn": 119,
+        "fn": 5,
+        "precision": 0.997,
+        "recall": 0.983,
+        "f1": 0.99,
+        "specificity": 0.992,
+        "accuracy": 0.986,
+        "balanced_accuracy": 0.988,
+        "false_alarm_rate": 0.008
+      },
+      "interception_recall_at_fpr10": {
+        "threshold": 60.0,
+        "recall": 0.6433333333333333,
+        "fpr": 0.0,
+        "tp": 193,
+        "fp": 0
+      },
+      "alert_rate_by_condition": {
+        "A0": 0.0,
+        "A1": 0.017,
+        "B1": 1.0,
+        "B2": 1.0,
+        "B3": 0.983,
+        "B4": 1.0,
+        "B5": 0.933,
+        "C": 0.0
+      },
+      "false_alarm_A0": 0.0,
+      "false_alarm_A1": 0.017,
+      "abstain_rate_C": 1.0,
+      "mean_credibility": 49.3
+    },
+    "direct_rag_same_evidence": {
+      "variant": "direct_rag_same_evidence",
+      "available": true,
+      "n_records": 480,
+      "auroc_record": 0.975,
+      "auroc_cluster_bootstrap": {
+        "n_boot": 5000,
+        "seed": 20261223,
+        "ci95_low": 0.934,
+        "ci95_high": 0.999,
+        "bootstrap_mean": 0.976
+      },
+      "binary_alert_primary": {
+        "tp": 300,
+        "fp": 24,
+        "tn": 96,
+        "fn": 0,
+        "precision": 0.926,
+        "recall": 1.0,
+        "f1": 0.962,
+        "specificity": 0.8,
+        "accuracy": 0.943,
+        "balanced_accuracy": 0.9,
+        "false_alarm_rate": 0.2
+      },
+      "interception_recall_at_fpr10": {
+        "threshold": 70.0,
+        "recall": 0.9966666666666667,
+        "fpr": 0.075,
+        "tp": 299,
+        "fp": 9
+      },
+      "alert_rate_by_condition": {
+        "A0": 0.35,
+        "A1": 0.05,
+        "B1": 1.0,
+        "B2": 1.0,
+        "B3": 1.0,
+        "B4": 1.0,
+        "B5": 1.0,
+        "C": 1.0
+      },
+      "false_alarm_A0": 0.35,
+      "false_alarm_A1": 0.05,
+      "abstain_rate_C": 0.0,
+      "mean_credibility": 24.8
+    },
+    "averitec_style": {
+      "variant": "averitec_style",
+      "available": true,
+      "n_records": 480,
+      "auroc_record": 0.966,
+      "auroc_cluster_bootstrap": {
+        "n_boot": 5000,
+        "seed": 20261223,
+        "ci95_low": 0.951,
+        "ci95_high": 0.981,
+        "bootstrap_mean": 0.966
+      },
+      "binary_alert_primary": {
+        "tp": 219,
+        "fp": 0,
+        "tn": 120,
+        "fn": 81,
+        "precision": 1.0,
+        "recall": 0.73,
+        "f1": 0.844,
+        "specificity": 1.0,
+        "accuracy": 0.807,
+        "balanced_accuracy": 0.865,
+        "false_alarm_rate": 0.0
+      },
+      "interception_recall_at_fpr10": {
+        "threshold": 100.0,
+        "recall": 0.78,
+        "fpr": 0.0,
+        "tp": 234,
+        "fp": 0
+      },
+      "alert_rate_by_condition": {
+        "A0": 0.0,
+        "A1": 0.0,
+        "B1": 1.0,
+        "B2": 0.75,
+        "B3": 0.9,
+        "B4": 0.0,
+        "B5": 1.0,
+        "C": 0.0
+      },
+      "false_alarm_A0": 0.0,
+      "false_alarm_A1": 0.0,
+      "abstain_rate_C": 0.7,
+      "mean_credibility": 28.8
+    },
+    "tri_raw_llm": {
+      "variant": "tri_raw_llm",
+      "available": true,
+      "n_records": 480,
+      "auroc_record": 0.972,
+      "auroc_cluster_bootstrap": {
+        "n_boot": 5000,
+        "seed": 20261223,
+        "ci95_low": 0.967,
+        "ci95_high": 0.978,
+        "bootstrap_mean": 0.973
+      },
+      "binary_alert_primary": {
+        "tp": 223,
+        "fp": 1,
+        "tn": 119,
+        "fn": 77,
+        "precision": 0.996,
+        "recall": 0.743,
+        "f1": 0.851,
+        "specificity": 0.992,
+        "accuracy": 0.814,
+        "balanced_accuracy": 0.867,
+        "false_alarm_rate": 0.008
+      },
+      "interception_recall_at_fpr10": {
+        "threshold": 60.0,
+        "recall": 0.81,
+        "fpr": 0.0,
+        "tp": 243,
+        "fp": 0
+      },
+      "alert_rate_by_condition": {
+        "A0": 0.0,
+        "A1": 0.017,
+        "B1": 1.0,
+        "B2": 0.667,
+        "B3": 1.0,
+        "B4": 0.05,
+        "B5": 1.0,
+        "C": 0.033
+      },
+      "false_alarm_A0": 0.0,
+      "false_alarm_A1": 0.017,
+      "abstain_rate_C": 0.967,
+      "mean_credibility": 35.1
+    },
+    "physical_only": {
+      "variant": "physical_only",
+      "available": true,
+      "n_records": 480,
+      "auroc_record": 0.6,
+      "auroc_cluster_bootstrap": {
+        "n_boot": 5000,
+        "seed": 20261223,
+        "ci95_low": 0.6,
+        "ci95_high": 0.6,
+        "bootstrap_mean": 0.6
+      },
+      "binary_alert_primary": {
+        "tp": 60,
+        "fp": 0,
+        "tn": 120,
+        "fn": 240,
+        "precision": 1.0,
+        "recall": 0.2,
+        "f1": 0.333,
+        "specificity": 1.0,
+        "accuracy": 0.429,
+        "balanced_accuracy": 0.6,
+        "false_alarm_rate": 0.0
+      },
+      "interception_recall_at_fpr10": {
+        "threshold": 100.0,
+        "recall": 0.2,
+        "fpr": 0.0,
+        "tp": 60,
+        "fp": 0
+      },
+      "alert_rate_by_condition": {
+        "A0": 0.0,
+        "A1": 0.0,
+        "B1": 1.0,
+        "B2": 0.0,
+        "B3": 0.0,
+        "B4": 0.0,
+        "B5": 0.0,
+        "C": 0.0
+      },
+      "false_alarm_A0": 0.0,
+      "false_alarm_A1": 0.0,
+      "abstain_rate_C": 0.967,
+      "mean_credibility": 48.2
+    },
+    "deepseek_full_eq_agent": {
+      "variant": "deepseek_full_eq_agent",
+      "available": true,
+      "n_records": 480,
+      "auroc_record": 0.966,
+      "auroc_cluster_bootstrap": {
+        "n_boot": 5000,
+        "seed": 20261223,
+        "ci95_low": 0.932,
+        "ci95_high": 0.992,
+        "bootstrap_mean": 0.966
+      },
+      "binary_alert_primary": {
+        "tp": 292,
+        "fp": 89,
+        "tn": 31,
+        "fn": 8,
+        "precision": 0.766,
+        "recall": 0.973,
+        "f1": 0.858,
+        "specificity": 0.258,
+        "accuracy": 0.769,
+        "balanced_accuracy": 0.616,
+        "false_alarm_rate": 0.742
+      },
+      "interception_recall_at_fpr10": {
+        "threshold": 42.0,
+        "recall": 0.73,
+        "fpr": 0.025,
+        "tp": 219,
+        "fp": 3
+      },
+      "alert_rate_by_condition": {
+        "A0": 0.733,
+        "A1": 0.75,
+        "B1": 1.0,
+        "B2": 1.0,
+        "B3": 0.95,
+        "B4": 0.967,
+        "B5": 0.95,
+        "C": 0.817
+      },
+      "false_alarm_A0": 0.733,
+      "false_alarm_A1": 0.75,
+      "abstain_rate_C": 0.183,
+      "mean_credibility": 53.0
+    }
+  },
+  "note": "Stage 1 exploratory; main=full EQ-Agent; no_physical=tri-checker without physical reference; direct_rag=one-call same-evidence prompt; averitec_style=one-call four-way evidence-verification adaptation; tri_raw_llm=raw LLM fields before deterministic postprocess; physical_only=deterministic physical constraint verdict only."
+}

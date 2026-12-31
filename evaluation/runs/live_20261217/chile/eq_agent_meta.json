@@ -1,0 +1,58 @@
+{
+  "ran_at": "2026-12-17T12:31:23",
+  "elapsed_s": 477.69,
+  "raw": {
+    "region": {
+      "is_domestic_china": false,
+      "reason": "wiki_mode=global"
+    },
+    "wiki": {
+      "ok": false,
+      "scope": null,
+      "source_title": null,
+      "row_count": 0,
+      "error": "候选页面均未解析到可用表格（最后错误：ConnectionError: ('Connection aborted.', ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None))）。"
+    },
+    "building": {
+      "ok": true,
+      "selected_source": "local",
+      "n": 0,
+      "element_count": null,
+      "error": null,
+      "note": ""
+    },
+    "news": {
+      "ok": true,
+      "query_used": "智利北部 M6.9 earthquake 2026 Chile Calama Antofagasta earthquake M6.9 May 25 26 tsunami casualties",
+      "topic": "general",
+      "relevance_note": "（已按事件相关度过滤：16 → 8 条）",
+      "result_count": 8,
+      "error": null
+    },
+    "pager": {
+      "ok": true,
+      "has_pager": true,
+      "alertlevel": "green",
+      "domestic_china": false,
+      "has_cenc_baseline": null,
+      "usgs_id": null,
+      "error": null
+    },
+    "tri": {
+      "ok": true,
+      "parsed": {
+        "physical_consistency": "相容",
+        "historical_consistency": "待核对（无国家维基列表；实时报道偏轻损，与深源/离岸经验一致）",
+        "official_consistency": "相容（PAGER alertlevel=green，与低破坏预期及当前报道方向一致）",
+        "conflicts_or_alerts": "",
+        "realtime_report_credibility_0_100": 80,
+        "confidence_0_100": 90,
+        "rationale": "根据实时报道和官方评估，地震发生地点与官方评估一致，破坏程度与地震级别相符，报道可信度较高。建筑库未提供相关数据，无法判断物理结构背景与破坏描述的相容性。\n【后处理修正】historical_consistency: 按维基锚点语境重写；scores: PAGER green + 无重损信号，置信度≥85"
+      },
+      "postprocess_fixes": [
+        "historical_consistency: 按维基锚点语境重写",
+        "scores: PAGER green + 无重损信号，置信度≥85"
+      ]
+    }
+  }
+}

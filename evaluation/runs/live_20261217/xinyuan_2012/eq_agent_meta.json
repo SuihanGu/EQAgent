@@ -1,0 +1,140 @@
+{
+  "ran_at": "2026-12-30T10:03:07",
+  "elapsed_s": 285.7,
+  "raw": {
+    "ablation": {
+      "disabled_sources": [],
+      "use_tri_checker": false
+    },
+    "region": {
+      "is_domestic_china": true,
+      "reason": "坐标位于中国范围"
+    },
+    "wiki": {
+      "ok": true,
+      "scope": "province_empty",
+      "text": "范围模式：province_empty（省内无相近震级锚点（已禁止误用全国震例））\n未找到震级在 6.1–7.1 范围内的省内/区域历史记录。请勿将其他省份同级震例直接类比；可结合震区人口密度、建筑设防与实时通报研判。",
+      "rows": [],
+      "llm_notes": null
+    },
+    "building": {
+      "ok": true,
+      "text": "OpenStreetMap 建筑要素（way/relation，center+tags）共 1065 个，查询圆半径内 building=* 标签占比见下。\nbuilding 标签 Top：yes 1065（100.0%）\n说明：OSM 为众包数据，覆盖与标签完整度因地而异；宜与新闻报道中的破坏描述对照叙事一致性，而非直接等同工程调查。",
+      "n": 1065,
+      "counts": {
+        "yes": 1065
+      },
+      "percentages": {
+        "yes": 100.0
+      },
+      "building_tag_top": [
+        [
+          "yes",
+          1065
+        ]
+      ],
+      "building_material_top": [],
+      "building_levels_tagged": 0,
+      "building_levels_mean": null,
+      "bbox": {
+        "south": 43.204774774774776,
+        "west": 84.46986418188104,
+        "north": 43.65522522522522,
+        "east": 85.09013581811897
+      },
+      "overpass_url": "https://overpass.openstreetmap.fr/api/interpreter",
+      "overpass_tried": [
+        {
+          "url": "https://overpass.openstreetmap.fr/api/interpreter",
+          "attempt": 0,
+          "ok": true
+        }
+      ],
+      "source": "openstreetmap_overpass",
+      "selected_source": "osm",
+      "local_fallback_note": "本地 CSV 无覆盖，已自动使用 OSM（半径 25.0 km）"
+    },
+    "news": {
+      "ok": true,
+      "text": "- Beachside Beidaihe: Alluring for more than a century |news |chinadaily.com.cn [相关度 11]\n  Make me your Homepage left corner 中文 US EUROPE AFRICA ASIA left corner * Home * China + Politics + Society + Science/Tech + People + China Scene + Hot Issues + Beijing + Regional + Special Coverages * World + Asia & Pacific + Americas + Europe + Afric\n  https://www.chinadaily.com.cn/regional/2012-07/02/content_15544974.htm\n- 全国29个省份今起实行阶梯电价 首档电量覆盖面达89% - 国内新闻 - 中国日报网 [相关度 9]\n  * 首页 * 时政 * 国际 * 国内 * 财经 * 文娱 * 生活 * 图片 * 视频 * 专栏 * 双语 * 爱出国 [...] 中国在线 > 要闻聚焦 # 全国29个省份今起实行阶梯电价 首档电量覆盖面达89% 中国新闻网 2012-07-01 10:37:29 打印 发送 我来说两句 移动用户编辑短信CD到106580009009，即可免费订阅30天中国日报双语手机报。 从7月1日起，全国除西藏和新疆以外的29个省(区、市)将实行居民阶梯电价，经历5月、6月的听证阶段，目前各地陆续公布了最终的实施方案。听证阶段关于“首档电量过低”\n  http://cnews.chinadaily.com.cn/2012-07/01/content_15539730.htm\n- Yunnan fossil site placed on elite list - China - Chinadaily.com.cn [相关度 9]\n  US EUROPE AFRICA ASIA 中文 * HOME * CHINA * WORLD * BUSINESS * LIFESTYLE * CULTURE * TRAVEL * SPORTS * OPINION * REGIONAL * FORUM China / Society * Hot Issues * Government * Society * Innovation * Education * Cover Story * People * Photos [...] # Yunnan fossil site placed on elite\n  https://www.chinadaily.com.cn/china/2012-07/02/content_15540921.htm\n- Allure of a remote gem - Chinadaily.com.cn [相关度 7]\n  With an average altitude of about 5,000 meters, Tianshan Mountain is a spectacular sight, with terrain that varies widely from base to peak. Liu Jie / For China Daily Scenic beauty and heat are regular companions in and around Urumqi, but the sea is a distant friend Urumqi, whi\n  https://www.chinadaily.com.cn/a/201206/29/WS5a29fdb2a3101a51ddf8e2aa.html",
+      "raw": {
+        "query": "新疆伊犁州新源县 6.6级地震 M6.6 中国地震台网 CENC 2012年6月30日 新疆伊犁州新源县 6.6级地震",
+        "follow_up_questions": null,
+        "answer": null,
+        "images": [],
+        "results": [
+          {
+            "url": "https://www.chinadaily.com.cn/regional/2012-07/02/content_15544974.htm",
+            "title": "Beachside Beidaihe: Alluring for more than a century |news |chinadaily.com.cn",
+            "content": "Make me your Homepage\n\nleft corner\n\n中文 US EUROPE AFRICA ASIA\n\nleft corner\n* Home\n* China\n  + Politics\n  + Society\n  + Science/Tech\n  + People\n  + China Scene\n  + Hot Issues\n  + Beijing\n  + Regional\n  + Special Coverages\n* World\n  + Asia & Pacific\n  + Americas\n  + Europe\n  + Africa\n  + Middle East\n  + Around the World\n  + Newsmaker\n  + Country Profile\n* Business\n  + Economy\n  + Companies\n  + Markets\n  + Industries\n  + Opinion\n  + Policy & Regulation\n  + China Data\n  + Motoring\n  + Green China\n  + Business Daily Updates\n  + E-shop\n* Sports\n  + China\n  + Stars\n  + Golf\n  + Tennis\n  + Other Sports\n* Life\n  + Travel\n  + Food\n  + Arts\n  + Books\n  + Heritage\n  + Hot Pot\n  + X-ray [...] \n* Entertainment\n  + Celebrities\n  + Movies\n  + Music\n  + Television\n  + Style\n  + Specials\n* Photo\n  + China\n  + World\n  + Sports\n  + Slides\n  + Odd\n  + Photographers\n* Video\n  + News\n  + Big Talk\n  + China Lite\n  + Tradition Mission\n  + Focus\n* Opinion\n  + Editorials\n  + Op-Ed Contributors\n  + Columnists\n  + Web Comments\n  + Specials\n  + From Chinese Press\n  + From the readers\n* Forum\n  + BBS\n  + Blog\n  + Group\n  + Album\n  + Home\n  + Photo\n* Cartoon\n* Language Tips\n  + Bilingual News\n  + Hot Words\n  + Buzzwords\n  + Translation\n  + Audio\n  + Survival English\n  + Movie English\n  + Study Abroad [...] \n# Beachside Beidaihe: Alluring for more than a century\n* Typhoon Dujuan makes landfall, disrupts traffic\n* Supermoon marks Mid-Autumn Festival\n* Van Gogh Atlas launching ceremony held in Beijing\n* Night Urumqi picturesque in the illumination\n* 'Dressing up' campus scenery\n* Most terrifying glass bridge starts swaying for tourists\n* Man writes Chinese calligraphy using kitchenware\n* Migrating cranes enliven Xinjiang\n:   More China News\n* Tianjin warehouse owner to compensate for losses caused by blasts\n* Watch your behavior overseas, Chinese tourists told\n* China renews alert for super typhoon Dujuan\n* Airport to add off-site check-in stations\n* Forbidden City visitor cap to stay during holiday\n* China, Russia vow to jointly safeguard order\n:   More World News",
+            "score": 0.010955692705463621,
+            "raw_content": null,
+            "id": "9bd5d2-04",
+            "_relevance_score": 11
+          },
+          {
+            "url": "http://cnews.chinadaily.com.cn/2012-07/01/content_15539730.htm",
+            "title": "全国29个省份今起实行阶梯电价 首档电量覆盖面达89% - 国内新闻 - 中国日报网",
+            "score": 0.010051225192623515,
+            "content": "* 首页\n* 时政\n* 国际\n* 国内\n* 财经\n* 文娱\n* 生活\n* 图片\n* 视频\n* 专栏\n* 双语\n* 爱出国 [...] \n中国在线  >  要闻聚焦\n\n# 全国29个省份今起实行阶梯电价 首档电量覆盖面达89%\n\n中国新闻网 2012-07-01 10:37:29\n\n打印 发送 我来说两句\n\n移动用户编辑短信CD到106580009009，即可免费订阅30天中国日报双语手机报。\n\n从7月1日起，全国除西藏和新疆以外的29个省(区、市)将实行居民阶梯电价，经历5月、6月的听证阶段，目前各地陆续公布了最终的实施方案。听证阶段关于“首档电量过低”、“家庭人口数量影响”以及“季节不同用电量浮动”等争议问题，在多省的最终方案中都得以解决，而阶梯电价的实施也将为我国其他资源品价格改革提供宝贵经验。\n\n全国范围的听证会\n\n从5月7日广西听证会开始，到6月9日青海听证会结束，全国29个省市区陆续举行了居民阶梯电价听证会。\n\n在阶梯电价听证阶段，各地关于具体的实施方案都有不同程度的争议声音，其中，关于覆盖面最大的首档电量质疑声最大。以听证方案中的首档电力为例，最高的上海260度/月和内蒙古的120度/月，相差超过一倍。\n\n而按月计费和按年计费哪个更合理、南方部分省份是否该分季节计费、多人口大家庭用电量总量会“吃亏”等细节也都引起广泛讨论。阶梯电价为何“只升不降”的质疑之声也不绝于耳。从媒体到网络，甚至街头巷尾，阶梯电价成为今年初夏最热话题之一。\n\n各地阶梯电价方案制定的依据，来源于国家发改委在2010年公布的《关于居民生活用电实行阶梯电价的指导意见(征求意见稿)》。其中要求，居民阶梯电价将城乡居民每月用电量按照满足基本用电需求、正常合理用电需求和较高生活质量用电需求划分为三档，电价实行分档递增。\n\n电价改革向民生倾斜\n\n中新网能源频了解到，在各地阶梯电价的最终实施方案中，对听证阶段的争议细节都做出了相应调整，而未能调整部分，相关省市区发改委也给出了合理解释。 [...] 对公众普遍关心的首档电量问题，国家发改委价格司副司长周望军表示，一档电量覆盖面达到了89%。除了按年计量的北京和上海外，绝大部分地区最终确定的第一档电量标准均比听证方案有所提高，覆盖率大大超过80%，有些地区甚至达到了90%以上。东部沿海省份，首档电量基本在200度以上，而中西部地区则在150-200度之间，最低为广西，其非高峰用电月份仅为150度。\n\n除此之外，部分省份还积极响应听证结果，分季节或丰水期、枯水期来完善阶梯电价，根据用电季节及丰枯水期用电变化，对同档电量区别划分。如广东、海南分夏季、冬季，广西分用电高峰月和非用电高峰月，云南电网居民生活用电分为丰水期和枯水期两个标准。\n\n而加价幅度方面，第二档电量较之首档加价，除四川为1毛外，其余省市多为5分。而第三档电量电价较之首档电价，则均上涨3毛钱。\n\n为其他资源改革提供经验\n\n随着我国经济发展，水电煤油气等资源品都面临着定价机制的全方位改革，而本次居民阶梯电价是我国有史以来最大范围的听证会，受到前所未有的关注度和社会参与度。\n\n发改委相关负责人也表示，经过历时4年的研究论证和反复征求意见，居民阶梯电价制度日渐完善，“建机制、保基本、促公平”这一价格改革新理念得到了较好体现，也为今后水、天然气等其他资源性产品价格改革积累了宝贵经验。\n\n发改委相关负责人还表示，从各地听证会反映的情况看，绝大多数听证参加人对阶梯电价制度是赞同的，提出的意见大多是针对基本电量设置、计量周期等具体操作问题。而阶梯电价的实施，除了为其他资源性产品价改提供经验，还可以充分反映市场需求情况和资源稀缺程度，区分居民用电需求中的基本和非基本部分。\n\n来源：中国新闻网 编辑：邓京荆",
+            "raw_content": null,
+            "id": "5d9092-07",
+            "_relevance_score": 9
+          },
+          {
+            "url": "https://www.chinadaily.com.cn/china/2012-07/02/content_15540921.htm",
+            "title": "Yunnan fossil site placed on elite list - China - Chinadaily.com.cn",
+            "content": "US EUROPE AFRICA ASIA 中文\n* HOME\n* CHINA\n* WORLD\n* BUSINESS\n* LIFESTYLE\n* CULTURE\n* TRAVEL\n* SPORTS\n* OPINION\n* REGIONAL\n* FORUM\nChina / Society\n* Hot Issues\n* Government\n* Society\n* Innovation\n* Education\n* Cover Story\n* People\n* Photos [...] \n# Yunnan fossil site placed on elite list\n* Xinjiang gets a helping hand to improve locals' livelihoods\n* Beijing to add bicycles, crack down on illegal parking\n* Li: Blasts must bring harsh penalty\n* Students' satellite launched into space\n* Holidays spark shopping spree\n* White paper on women's development\n* China urges faster, cheaper Internet by year end\n* Courts to avoid judgments in weak cases\n* Scenic high-speed rail route opens in Jilin\n* Upgraded combat drone is unveiled [...] \nCopyright 1995 - . All rights reserved. The content (including but not limited to text, photo, multimedia information, etc) published in this site belongs to China Daily Information Co (CDIC). Without written authorization from CDIC, such content shall not be republished or used in any form. Note: Browsers with 1024\\768 or higher resolution are suggested for this site.\n\nLicense for publishing multimedia online 0108263             Registration Number: 130349",
+            "score": 0.008449139091936814,
+            "raw_content": null,
+            "id": "fdeccd-10",
+            "_relevance_score": 9
+          },
+          {
+            "url": "https://www.chinadaily.com.cn/a/201206/29/WS5a29fdb2a3101a51ddf8e2aa.html",
+            "title": "Allure of a remote gem - Chinadaily.com.cn",
+            "content": "With an average altitude of about 5,000 meters, Tianshan Mountain is a spectacular sight, with terrain that varies widely from base to peak. Liu Jie / For China Daily\n\nScenic beauty and heat are regular companions in and around Urumqi, but the sea is a distant friend\n\nUrumqi, which means \"beautiful pasture\" in ancient Junggar Mongolian, is located in the north of the Xinjiang Uygur autonomous region. Stretching along the northern foot of Tianshan Mountain and the southern edge of Junggar Basin, the city has made a name for itself as much for its flourishing economy as for its exotic allure. [...] Since then Urumqi has become a major agricultural center, producing cotton, grapes and beets for the country.\n\nBased on the data of the sixth national population census, much of Xinjiang is sparsely populated, but Urumqi has a population of about 3 million, one-seventh of the total population in the region. The city's population is made up of about 50 ethnic groups, including Uygur, Hui and Han.\n\nFor those attracted to a city surrounded by desert and blessed with exquisite scenery, Urumqi is hard to beat. Here are a few ideas on what you could do if you go there.\n1. Tianshan Mountain [...] \nRanging through central Xinjiang, Tianshan Mountain extends 1,700 km, the western-most end stretching into Kazakhstan. With an average altitude of about 5,000 meters, the mountain is a spectacular sight, with terrain that varies widely from base to peak.\n\nWhile the foot of the mountain is shod with thick green pine trees, half way up meadow steppes begin, and all of this is capped with Bogda Peak, decked in a blanket of snow all year round.\n\nAbout 2,000 meters up the mountain is a crystal clear lake called Tianchi, or Heavenly Lake, said to have been formed by ice and snow melted from the mountain.",
+            "score": 0.014785407,
+            "raw_content": null,
+            "id": "1a170f-00",
+            "_relevance_score": 7
+          }
+        ],
+        "response_time": 1.81,
+        "request_id": "2b7ca668-767c-4ddb-9acd-01b2b511fb05"
+      },
+      "query_used": "新疆伊犁州新源县 6.6级地震 M6.6 中国地震台网 CENC 2012年6月30日 新疆伊犁州新源县 6.6级地震",
+      "topic": "general",
+      "relevance_note": "（已按事件相关度过滤：16 → 4 条）",
+      "filtered_count": 4,
+      "raw_count": 16,
+      "china_domestic": true
+    },
+    "pager": {
+      "ok": true,
+      "domestic_china": true,
+      "has_pager": false,
+      "has_cenc_baseline": true,
+      "source": "cenc_domestic",
+      "text": "中国地震台网（CENC）正式测定摘要\n- 发震时间（北京时间）：2012-06-30 05:07（北京时间）\n- 震中位置：新疆伊犁州新源县（43.43°N, 84.78°E）\n- 震级：M6.6，震源深度 7.0 km\n- 信息类型：正式测定通稿\n\n权威通稿摘录（新华社 / 中国地震局 / 应急管理部等）\n1. Beachside Beidaihe: Alluring for more than a century |news |chinadaily.com.cn：Make me your Homepage left corner 中文 US EUROPE AFRICA ASIA left corner * Home * China + Politics + Society + Science/Tech + People + China Scene + Hot Issues + Beijing + Regional + Special Coverages（https://www.chinadaily.com.cn/regional/2012-07/02/content_15544974.htm）\n2. 全国29个省份今起实行阶梯电价 首档电量覆盖面达89% - 国内新闻 - 中国日报网：* 首页 * 时政 * 国际 * 国内 * 财经 * 文娱 * 生活 * 图片 * 视频 * 专栏 * 双语 * 爱出国 [...] 中国在线 > 要闻聚焦 # 全国29个省份今起实行阶梯电价 首档电量覆盖面达89% 中国新闻网 2012-07-01 10:37:29 打印 发送 我来说两句 移动用户编辑短信CD到106580009009，即可免费订阅30天中国日报双语手机报。 从7月1日起，全国除西藏和新疆以外的29个（http://cnews.chinadaily.com.cn/2012-07/01/content_15539730.htm）\n3. Yunnan fossil site placed on elite list - China - Chinadaily.com.cn：US EUROPE AFRICA ASIA 中文 * HOME * CHINA * WORLD * BUSINESS * LIFESTYLE * CULTURE * TRAVEL * SPORTS * OPINION * REGIONAL * FORUM China / Society * Hot Issues * Government * Society * Innovation * Education * Cover Story *（https://www.chinadaily.com.cn/china/2012-07/02/content_15540921.htm）",
+      "pager": {},
+      "event": {
+        "location": "新疆伊犁州新源县",
+        "magnitude": 6.6,
+        "lat": 43.43,
+        "lon": 84.78,
+        "depth_km": 7.0,
+        "event_time": "2012-06-30 05:07（北京时间）",
+        "response_levels": []
+      },
+      "official_excerpt_count": 3
+    },
+    "tri": {
+      "ok": false,
+      "disabled": true,
+      "ablation": "tri_checker",
+      "text": "消融条件：未执行三方对齐与置信度评估。",
+      "error": "ablation_disabled"
+    }
+  }
+}

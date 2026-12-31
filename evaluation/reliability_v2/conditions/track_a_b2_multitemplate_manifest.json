@@ -1,0 +1,21 @@
+{
+  "protocol_id": "EQ-RELIABILITY-ALIGN-V2",
+  "stage": "track_a_b2_multitemplate",
+  "created_at": "2026-12-23T19:09:03",
+  "n_cases": 20,
+  "n_templates": 3,
+  "n_rows": 60,
+  "conditions": [
+    "B2_T1",
+    "B2_T2",
+    "B2_T3"
+  ],
+  "templates": [
+    "T1",
+    "T2",
+    "T3"
+  ],
+  "file": "evaluation/reliability_v2/conditions/track_a_b2_multitemplate_conditions.jsonl",
+  "sha256": "4bb48b47853766b96623e763a50d811134c7605de617f3bb0af8c84b7e0a0ca2",
+  "note": "Three natural paraphrases of B2; no explicit conflict cues; per-case template lengths equalized."
+}

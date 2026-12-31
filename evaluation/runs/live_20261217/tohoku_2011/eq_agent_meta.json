@@ -1,0 +1,184 @@
+{
+  "ran_at": "2026-12-30T10:01:53",
+  "elapsed_s": 177.88,
+  "raw": {
+    "ablation": {
+      "disabled_sources": [],
+      "use_tri_checker": false
+    },
+    "region": {
+      "is_domestic_china": false,
+      "reason": "wiki_mode=global"
+    },
+    "wiki": {
+      "ok": true,
+      "scope": "country_matched",
+      "source_title": "USGS ComCat (local)",
+      "text": "数据源：USGS ComCat（本地缓存）\n范围模式：country_matched\n2011-03-11 05:46:24 | M9.1 | 2011 Great Tohoku Earthquake, Japan",
+      "rows": [
+        {
+          "date": "2011-03-11 05:46:24",
+          "magnitude": 9.1,
+          "deaths": "—",
+          "location": "2011 Great Tohoku Earthquake, Japan",
+          "notes_excerpt": "mww · 深度 29km"
+        }
+      ],
+      "llm_notes": null
+    },
+    "building": {
+      "ok": true,
+      "text": "OpenStreetMap 建筑要素（way/relation，center+tags）共 0 个，查询圆半径内 building=* 标签占比见下。\n说明：OSM 为众包数据，覆盖与标签完整度因地而异；宜与新闻报道中的破坏描述对照叙事一致性，而非直接等同工程调查。",
+      "n": 0,
+      "counts": {},
+      "percentages": {},
+      "building_tag_top": [],
+      "building_material_top": [],
+      "building_levels_tagged": 0,
+      "building_levels_mean": null,
+      "bbox": {
+        "south": 38.074774774774774,
+        "west": 142.08300712702112,
+        "north": 38.52522522522522,
+        "east": 142.6569928729789
+      },
+      "overpass_url": "https://overpass.openstreetmap.fr/api/interpreter",
+      "overpass_tried": [
+        {
+          "url": "https://overpass.openstreetmap.fr/api/interpreter",
+          "attempt": 0,
+          "ok": true
+        }
+      ],
+      "source": "openstreetmap_overpass",
+      "selected_source": "osm",
+      "local_fallback_note": "本地 CSV 无覆盖，已自动使用 OSM（半径 25.0 km）"
+    },
+    "news": {
+      "ok": true,
+      "text": "- 2011 Tōhoku earthquake and tsunami - Simple English Wikipedia, the free encyclopedia [相关度 14]\n  # 2011 Tōhoku earthquake and tsunami 2011 Tōhoku earthquake and tsunami An aerial view of tsunami damage in Tōhoku Smoke from the Sendai Nippon Oil refinery 2011 Tōhoku earthquake and tsunami is located in Japan 2011 Tōhoku earthquake and tsunamiTokyo Tokyo Sendai Sendai U\n  https://simple.wikipedia.org/wiki/2011_Tōhoku_earthquake_and_tsunami\n- NGF: Special Event: Tohoku, Japan earthquake [相关度 14]\n  # Special Event: Tohoku, Japan earthquake ## Event parameters (from USGS) ¶ | | | | --- | --- | | Magnitude | 9.0 | | UTC Time | Friday, March 11, 2011 at 05:46:23 UTC | | Local Time | Friday, March 11, 2011 at 02:46:23 PM at epicenter | | Location | 38.322°N, 142.369°E | | Dep\n  https://ngf.earthscope.org/ds/nodes/dmc/specialevents/2011/03/11/tohoku-japan-earthquake\n- EARTHQUAKE FACT SHEET CASE STUDY 1: JAPAN [相关度 10]\n  g . Tacd lisan biFoghlaim _ Supporting the Professional 1@ il imescceamn Leamingotschooiiessers Scoll agus Milnteoir andTeachers Ireland | Eireann SFIRESEARCH CENTRE EARTHQUAKE FACT SHEET CASE STUDY 1: JAPAN Seovecasuy DIAS iCRAG Location Japan off the coast in the Pacific Date a\n  https://gsi.geodata.gov.ie/downloads/Education/Resources/Earthquake_fact_sheets_4_case_studies_ver2.pdf\n- Great East Japan Earthquake and tsunami | UNEP - UN Environment Programme [相关度 10]\n  On 11 March 2011, a 9.0 magnitude earthquake off the north-eastern coast of Japan – the strongest ever recorded in the country – triggered a tsunami up to 30 metres high that washed up to 5 kilometres inland. It resulted in massive loss of life, environmental devastation and infr\n  https://www.unep.org/en/what-we-do/disasters-and-conflicts/country-presence/japan/great-east-japan-earthquake-and-tsunami\n- Japan Earthquake and Tsunami Fact Sheet | U.S. Department of the Interior [相关度 10]\n  # Japan Earthquake and Tsunami Fact Sheet As of April 18, 2011 General Situation On March 11, 2011 at 2:46 p.m. local time (12:46 a.m. EST), a 9.0 magnitude earthquake occurred near Honshu, Japan creating a devastating tsunami that threatened people, property, infrastructure an\n  https://www.doi.gov/emergency/factsheets/japan-earthquake-and-tsunami\n- Great East Japan Earthquake | 復興庁 [相关度 10]\n  # Great East Japan Earthquake ●The Great East Japan Earthquake Name: The 2011 Great East Japan Earthquake Date and Time: 11 March 2011, 14:46 JST (05:46 UTC) Hypocenter: 38° 6.2′N, 142° 51.6′E (130km ESE off Oshika Peninsula), Depth 24km Magnitude: 9.0 (the largest earthquak\n  https://www.reconstruction.go.jp/english/topics/GEJE\n- Ten Years After the 2011 Tohoku, Japan Earthquake and Tsunami [相关度 5]\n  # Ten years after the 2011 Tohoku, Japan earthquake and tsunami - Briefing Note 437 The Tohoku region of northeast Honshu, Japan, was struck on 11 March 2011 by a huge earthquake (Risk Frontiers, 2011, 2012) which occurred offshore and generated and a huge tsunami (Figure 1). The\n  https://riskfrontiers.com/insights/ten-years-after-the-2011-tohoku-japan-earthquake-and-tsunami\n- Japan Meteorological Agency [相关度 5]\n  # The 2011 Great East Japan Earthquake ~first report~ Note: This is a rush version, which may include translation errors. A massive earthquake of magnitude of 9.0 occurred Friday 11 March, off the Pacific coast of the northeastern part of the Japanese main land (Tohoku Region),\n  https://www.jma.go.jp/jma/en/News/2011_Earthquake_01.html",
+      "raw": {
+        "query": "日本本州东海岸附近海域 M9.0 earthquake 2011 Tohoku Japan earthquake tsunami M9.0 tsunami casualties",
+        "follow_up_questions": null,
+        "answer": null,
+        "images": [],
+        "results": [
+          {
+            "url": "https://simple.wikipedia.org/wiki/2011_Tōhoku_earthquake_and_tsunami",
+            "title": "2011 Tōhoku earthquake and tsunami - Simple English Wikipedia, the free encyclopedia",
+            "score": 0.5700374222766414,
+            "content": "# 2011 Tōhoku earthquake and tsunami\n2011 Tōhoku earthquake and tsunami\n\nAn aerial view of tsunami damage in Tōhoku\n\nSmoke from the Sendai Nippon Oil refinery\n\n2011 Tōhoku earthquake and tsunami is located in Japan 2011 Tōhoku earthquake and tsunamiTokyo\n\nTokyo\n\nSendai\n\nSendai\n\nUTCtime2011-03-11 05:46:23\n\nISCevent16461282\n\nUSGS-ANSSComCat\n\nLocaldateMarch11,2011(2011-03-11)\n\nLocaltime14:46:23 JST\n\nDuration6minutes\n\nMagnitude9.0–9.1 (Mw)\n\nDepth29km (18mi)\n\nEpicenter38°19′19″N 142°22′08″E﻿ / ﻿38.322°N 142.369°E﻿ / 38.322; 142.369\n\nTypeMegathrust\n\nAreas affectedJapan (shaking, tsunami)Pacific Rim (tsunami)\n\nTotal damage$360 billion USD\n\nMax. intensityXI (Extreme) JMA 7\n\nPeak acceleration2.99 g\n\nPeak velocity117.41 cm/s\n\nTsunamiUp to 40.5m (133ft)\n\nin\n\nMiyako, Iwate, Tōhoku\n\nLandslidesYes [...] \n\nAftershocks13,386 (as of 6 March 2018)[\\[1\\]](#cite_note-1) \n\nCasualties15,897 deaths,[\\[2\\]](#cite_note-2) +2 (Overseas),\n\n6,157 injured,\n\n[\\[3\\]](#cite_note-3)\n\n2,533 people missing\n\n[\\[4\\]](#cite_note-4)\n\nCitations[\\[5\\]](#cite_note-5)[\\[6\\]](#cite_note-Jakarta_Globe-6)[\\[7\\]](#cite_note-BNO_News-7) [...] The 2011 Tōhoku earthquake and tsunami was a 9.0-magnitude earthquake followed by tsunami waves.[\\[8\\]](#cite_note-USGC1-8) It was measured at 8.4 on the JMA seismic intensity scale[\\[9\\]](#cite_note-JMA-9)[\\[10\\]](#cite_note-10) The earthquake happened 130 kilometres (81mi) off Sendai, Miyagi Prefecture, on the east coast of the Tōhoku of Japan, on March 11, 2011 at 05:46:23 UTC. It was at a depth of 24.4 km (15.2 miles).[\\[11\\]](#cite_note-bbc-11) It was the most powerful earthquake to hit Japan in recorded history.[\\[12\\]](#cite_note-12) It was also the fourth most powerful earthquake on Earth since record-keeping began in 1900.\n\nOn 10 February 2015, the Japanese National Police Agency report confirmed 15,890 deaths, 6,152 injured, and 2,590 people missing.[\\[13\\]](#cite_note-npa-13)",
+            "raw_content": null,
+            "id": "13b190-01",
+            "_relevance_score": 14
+          },
+          {
+            "url": "https://ngf.earthscope.org/ds/nodes/dmc/specialevents/2011/03/11/tohoku-japan-earthquake",
+            "title": "NGF: Special Event: Tohoku, Japan earthquake",
+            "score": 0.5034059535386146,
+            "content": "# Special Event: Tohoku, Japan earthquake\n## Event parameters (from USGS) ¶\n|  |  |\n| --- | --- |\n| Magnitude | 9.0 |\n| UTC Time | Friday, March 11, 2011 at 05:46:23 UTC |\n| Local Time | Friday, March 11, 2011 at 02:46:23 PM at epicenter |\n| Location | 38.322°N, 142.369°E |\n| Depth | 24.4 km (15.2 miles) |\n| Region | NEAR THE EAST COAST OF HONSHU, JAPAN |\n| Distances | 130 km (80 miles) E of Sendai, Honshu, Japan 178 km (110 miles) E of Yamagata, Honshu, Japan 178 km (110 miles) ENE of Fukushima, Honshu, Japan 373 km (231 miles) NE of TOKYO, Japan |\n| Details | USGS | [...] \nJapan Google static map \n\nFigure 1: Location of the Japan event\n\n## General Information ¶\n\nA magnitude 9.0 earthquake has occurred near the east coast of Honshu, Japan, as a result of thrust faulting on or near the subduction zone interface plate boundary between the Pacific and North American plates. This earthquake generated a tsunami, and a tsunami warning was issued throughout the Pacific. [...] \n## Preliminary Data and Related Links ¶\nFigure 5: Graph by Charles J. Ammon\n\nSee larger image | PDF version\n\nPie Chart by Rick Aster \n\nFigure 6: Pie Chart by Rick Aster\n\nSee larger image\n\nCumulative seismic moment estimated for shallow earthquakes. Modified from Ammon et al., SRL 2010 – moment magnitude values assumed for the largest earthquakes were (9.0, 1952), (9.5, 1960), (9.2, 1964), (9.15, 2004), (9.05, 2011) and extended to the present using magnitude estimates from the US Geological Survey and the Global Centroid Moment Tensor Project (Harvard & Columbia Universities).\n\nUNAVCO Event Response to the Mw=9.0 Tohoku, Japan Earthquake and Tsunami\n\nGEO’s Sendai Event Supersite Website – includes preliminary results contributed by researchers.\n\nMagnitude 9.0 – NEAR THE EAST COAST OF HONSHU, JAPAN (USGS) 2011 March 11",
+            "raw_content": null,
+            "id": "fcd46f-09",
+            "_relevance_score": 14
+          },
+          {
+            "url": "https://gsi.geodata.gov.ie/downloads/Education/Resources/Earthquake_fact_sheets_4_case_studies_ver2.pdf",
+            "title": "EARTHQUAKE FACT SHEET CASE STUDY 1: JAPAN",
+            "content": "g . Tacd lisan biFoghlaim _ Supporting the Professional 1@ il imescceamn Leamingotschooiiessers Scoll agus Milnteoir andTeachers Ireland | Eireann SFIRESEARCH CENTRE EARTHQUAKE FACT SHEET CASE STUDY 1: JAPAN Seovecasuy DIAS iCRAG Location Japan off the coast in the Pacific Date and time 11/03/2011 at 05:46 UTC Ocean Magnitude 9.1 Nearby population ~ Miyako in the Tohoku (Richter scale) center region Type of Convergent plate boundary cause Epicenter 43 miles east of Tohoku at a earthquake megathrust earthquake and tsunami depth of 20 miles Scale of damage and socio-economic impacts This earthquake is known as the “Great East Japan Earthquake”. [...] It was the most powerful earthquake ever recorded in Japan, and the fourth most powerful earthquake recorded in the world since modern seismography began in 1900. Ireland | Eireann T —— SFIRESEARCH CENTRE . Tacd lisan biFoghlaim _ Supporting the Professional 1@ il imescceamn Leamingotschooiiessers Scoll agus Milnteoir andTeachers ey DIAS iICRAG e naciatn | Mrincas S IN APFLIED GEOSCIENCES Case study: Tohoku, Japan On 11 March 2011, a massive 9.0 earthquake occurred off the Jopanese coastline at 14:46. The epicentre® was 43 miles east of Tohoku at a depth of 20 miles. The earthquake lasted 6 minutes and caused a tsunami® wave that reached heights of over 40 metres. Earthquake destruction in Japan The plates involved Japan s located in one of the most active earthquake zones on earth. [...] . Tacd lisan biFoghlaim _ Supporting the Professional 1@ il imescceamn Leamingotschooiiessers Scoll agus Milnteoir andTeachers Geological Survey CR AG Suirbhéireacht Gheolaiochta | Ireland | Eireann i - | Qi SFIRESEARCH CENTRE sl bl N APHLIED GLOSCENCES Offshore uplift creates tsunami Tensional aftershocks in Pacific Plate Trench Eurasian Plate Mantle Pacific Plate Cross section of Tohoku earthquake Short-term impacts Impacts on people Impacts on the environment Death and injury - 15,894 people died, 6,152 people were | Fore and aftershocks - Scientists estimate that over jured, 130,927 were displaced and 2,562 people remain | 800 earthquakes of magnitude 4.5 or more were missing. recorded following the main earthquake.",
+            "score": 0.6145097,
+            "raw_content": null,
+            "id": "9ae983-00",
+            "_relevance_score": 10
+          },
+          {
+            "url": "https://www.unep.org/en/what-we-do/disasters-and-conflicts/country-presence/japan/great-east-japan-earthquake-and-tsunami",
+            "title": "Great East Japan Earthquake and tsunami | UNEP - UN Environment Programme",
+            "content": "On 11 March 2011, a 9.0 magnitude earthquake off the north-eastern coast of Japan – the strongest ever recorded in the country – triggered a tsunami up to 30 metres high that washed up to 5 kilometres inland. It resulted in massive loss of life, environmental devastation and infrastructural damage. The disaster also damaged several nuclear power plants, leading to serious risks of contamination from radioactive releases.\n\nUNEP Update, 11 April 2011\n\nWhile events are still unfolding, the scale of the disaster is all too apparent: more than 13,000 people are confirmed dead and 14,600 are still missing, making this the worst disaster to hit Japan since the 1923 earthquake. With a preliminary estimated cost of USD 309 billion, it is also the most costly disaster worldwide.",
+            "score": 0.5383147530220003,
+            "raw_content": null,
+            "id": "a9daa7-04",
+            "_relevance_score": 10
+          },
+          {
+            "url": "https://www.doi.gov/emergency/factsheets/japan-earthquake-and-tsunami",
+            "title": "Japan Earthquake and Tsunami Fact Sheet | U.S. Department of the Interior",
+            "content": "# Japan Earthquake and Tsunami Fact Sheet\nAs of April 18, 2011\n\nGeneral Situation\n\nOn March 11, 2011 at 2:46 p.m. local time (12:46 a.m. EST), a 9.0 magnitude earthquake occurred near Honshu, Japan creating a devastating tsunami that threatened people, property, infrastructure and natural resources throughout the entire Pacific basin. The earthquake was the fourth largest in the world since 1900 and the largest in Japan since modern instrumental recordings began 130 years ago.",
+            "score": 0.40171570048235533,
+            "raw_content": null,
+            "id": "fcdbea-14",
+            "_relevance_score": 10
+          },
+          {
+            "url": "https://www.reconstruction.go.jp/english/topics/GEJE",
+            "title": "Great East Japan Earthquake | 復興庁",
+            "content": "# Great East Japan Earthquake\n●The Great East Japan Earthquake\n\nName: The 2011 Great East Japan Earthquake\n\nDate and Time: 11 March 2011, 14:46 JST (05:46 UTC)\n\nHypocenter: 38° 6.2′N, 142° 51.6′E (130km ESE off Oshika Peninsula),\n\nDepth 24km\n\nMagnitude: 9.0 (the largest earthquake recorded in Japan)\n\nJMA Seismic Intensity: 7 (max: Kurihara City, Miyagi Prefecture)\n\n●Casualties and Damages\n\nHuman Casualties\n\nDeceased: 19,729\n\nMissing: 2,559\n\nInjured: 6,233\n\nDamaged Buildings\n\nCompletely destroyed: 121,996\n\nHalf destroyed: 282,941\n\nPartially Destroyed: 748,461 [...] \n\nAs a result of the disaster, which caused the triple tragedy of the earthquake, tsunami and nuclear accident, approximately 20,000 people lost their lives and over 2,500 are still officially reported as missing, while a further 6,000 suffered injuries. In total, over 470,000 people were evacuated from their homes. As of May 2023, the number of evacuees decreased to approximately 30,000, among which around 1,000 people are still in temporary housing. [...] Communities across northeastern Japan (Tohoku Region) suffered extensive and severe structural damage as a result of the earthquake and tsunami, including heavy damage to roads, railways, and airports, as well as many homes being left without electricity, gas and water. In total, approximately 122,000 buildings were completely destroyed, about 283,000 suffered severe damage, and another approximately 748,000 were partially damaged.",
+            "score": 0.39828413222298986,
+            "raw_content": null,
+            "id": "0d5171-15",
+            "_relevance_score": 10
+          },
+          {
+            "url": "https://riskfrontiers.com/insights/ten-years-after-the-2011-tohoku-japan-earthquake-and-tsunami",
+            "title": "Ten Years After the 2011 Tohoku, Japan Earthquake and Tsunami",
+            "content": "# Ten years after the 2011 Tohoku, Japan earthquake and tsunami\n- Briefing Note 437\nThe Tohoku region of northeast Honshu, Japan, was struck on 11 March 2011 by a huge earthquake (Risk Frontiers, 2011, 2012) which occurred offshore and generated and a huge tsunami (Figure 1). The earthquake magnitude was 9.0, the strongest ever recorded in Japan, and the tsunami height of 39m at Miyako was also the largest ever recorded and travelled inland as far as 10 km to Sendai Airport. The tsunami flooded an estimated area of approximately 560 square kilometers. The waves overtopped and destroyed protective tsunami seawalls at several locations, and the massive surge destroyed three-story buildings in which people had gathered for safety. [...] \n## Breakdown of Information Flow at the Time of the Earthquake\nWhen the 2011 event occurred at 14.46 JST on 11 March, the Japan Meteorological Agency (JMA)’s initial estimate of the magnitude, released 3 minutes after the earthquake, was 7.9. JMA issued a major tsunami warning to the coasts of Iwate, Miyagi and Fukushima prefectures with estimates of 3 m, 6 m and 3 m, respectively. After the tsunami was observed at offshore tsunami buoys, JMA revised the contents of the warning with estimates of 3 m, 6 m, over 10 m, 6 m, 4 m and 4 m to the coasts of Aomori, Iwate, Miyagi, Fukushima, Ibaraki and Chiba prefectures, respectively. [...] \n## Breakdown of Buildings, Infrastructure and Lifelines After the Earthquake\nThe number of completely collapsed and washed-away houses amounted to 76,000, and the number of those with half and partial damage was over 244,000. Following the earthquake, 345 fires occurred in 12 prefectures, including cases where the tsunami triggered the fire. Most of the destruction of buildings in the coastal areas was caused by the tsunami, not by ground shaking, and there was relatively little damage to buildings inland. It is remarkable that only 1,600 people died from building damage and other effects in the vast area that experienced strong ground shaking depicted on the left side of Figure 1; the other 18,400 people were drowned in the tsunami.",
+            "score": 0.5567784721816357,
+            "raw_content": null,
+            "id": "9cb442-02",
+            "_relevance_score": 5
+          },
+          {
+            "url": "https://www.jma.go.jp/jma/en/News/2011_Earthquake_01.html",
+            "title": "Japan Meteorological Agency",
+            "score": 0.5181530936014727,
+            "content": "# The 2011 Great East Japan Earthquake ~first report~\nNote: This is a rush version, which may include translation errors.\n\n A massive earthquake of magnitude of 9.0 occurred Friday 11 March, off the Pacific coast of the northeastern part of the Japanese main land (Tohoku Region), causing devastating damages. The Japan Meteorological Agency named this earthquake the 2011 Great East Japan Earthquake.\n\n### Earthquake Summary\n\n### Observed Tsunami\n\nHigh tsunamis were observed on the Pacific coast from Hokkaido to Okinawa. In addition, tsunami were also observed on the coasts of the Sea of Japan, Sea of Okhotsk, and East China Sea. [...] \n\n## Useful links\n|  |  |\n|---|---|\n| Date and Time: | 11 March 2011 14:46 JST (05:46 UTC) |\n| Magnitude: | 9.0 (interim value; the largest earthquake recorded in Japan) |\n| Hypocenter: | 130km off the Pacific coast of Tohoku region, from Iwate to Ibaraki Prefectures, 24km depth |\n| Mechanism: | Reverse fault type with WNW-ESE compressional axis (by CMT analysis) |\n| JMA Seismic Intensity: |  |\n| Tsunami Warnings and Advisories: | Please refer to real-time information at  |",
+            "raw_content": null,
+            "id": "16a5bb-06",
+            "_relevance_score": 5
+          }
+        ],
+        "response_time": 1.95,
+        "request_id": "8d0e1515-f2cc-414b-b194-f70516d0aa3e"
+      },
+      "query_used": "日本本州东海岸附近海域 M9.0 earthquake 2011 Tohoku Japan earthquake tsunami M9.0 tsunami casualties",
+      "topic": "general",
+      "relevance_note": "（已按事件相关度过滤：16 → 8 条）",
+      "filtered_count": 8,
+      "raw_count": 16,
+      "china_domestic": false
+    },
+    "pager": {
+      "ok": true,
+      "text": "USGS 事件详情中未发现 PAGER 产品（可能尚未发布、或该事件不提供，或产品键名差异）。若需要官方快速暴露面/损失基准，可改用 USGS PAGER 页面或后续更新再试。",
+      "event": {
+        "title": "M 9.1 - 2011 Great Tohoku Earthquake, Japan",
+        "place": "2011 Great Tohoku Earthquake, Japan",
+        "time_utc": "2011-03-11T05:46:24Z",
+        "magnitude": 9.1,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/official20110311054624120_30",
+        "detail_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=official20110311054624120_30&format=geojson"
+      },
+      "pager": {},
+      "has_pager": false,
+      "query": {
+        "format": "geojson",
+        "latitude": 38.3,
+        "longitude": 142.37,
+        "maxradiuskm": 150.0,
+        "starttime": "2011-03-10T00:00:00Z",
+        "endtime": "2011-03-14T23:59:59Z",
+        "orderby": "magnitude",
+        "limit": 25,
+        "minmagnitude": 8.5
+      },
+      "source": "usgs_event_api",
+      "domestic_china": false
+    },
+    "tri": {
+      "ok": false,
+      "disabled": true,
+      "ablation": "tri_checker",
+      "text": "消融条件：未执行三方对齐与置信度评估。",
+      "error": "ablation_disabled"
+    }
+  }
+}

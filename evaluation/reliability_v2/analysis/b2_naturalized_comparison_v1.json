@@ -1,0 +1,108 @@
+{
+  "protocol_id": "EQ-RELIABILITY-ALIGN-V2",
+  "stage": "track_a_b2_naturalized",
+  "note": "Exploratory B2-only follow-up: original Stage 1 text has explicit conflict cues; naturalized text preserves two attributed conflicting claims without those cues.",
+  "variants": {
+    "original_final": {
+      "n_records": 60,
+      "n_cases": 20,
+      "alert_count": 60,
+      "alert_rate": 1.0,
+      "source_conflict_type_count": 60,
+      "source_conflict_type_rate": 1.0,
+      "conflict_type_counts": {
+        "来源冲突": 60
+      },
+      "verdict_counts": {
+        "不可靠": 60
+      },
+      "mean_credibility": 49.92,
+      "override_rule_counts": {
+        "None": 40,
+        "source_conflict_cue_rule": 20
+      }
+    },
+    "original_raw_llm": {
+      "n_records": 60,
+      "n_cases": 20,
+      "alert_count": 40,
+      "alert_rate": 0.6667,
+      "source_conflict_type_count": 0,
+      "source_conflict_type_rate": 0.0,
+      "conflict_type_counts": {
+        "证据不足": 46,
+        "物理冲突": 14
+      },
+      "verdict_counts": {
+        "不可靠": 40,
+        "可靠": 20
+      },
+      "mean_credibility": 41.42,
+      "override_rule_counts": {
+        "None": 40,
+        "source_conflict_cue_rule": 20
+      }
+    },
+    "naturalized_final": {
+      "n_records": 60,
+      "n_cases": 20,
+      "alert_count": 56,
+      "alert_rate": 0.9333,
+      "source_conflict_type_count": 31,
+      "source_conflict_type_rate": 0.5167,
+      "conflict_type_counts": {
+        "时间错位": 10,
+        "来源冲突": 31,
+        "证据不足": 8,
+        "物理冲突": 8,
+        "来源缺失": 3
+      },
+      "verdict_counts": {
+        "不可靠": 56,
+        "可靠": 4
+      },
+      "mean_credibility": 49.67,
+      "override_rule_counts": {
+        "None": 59,
+        "normalize_no_conflict_text": 1
+      }
+    },
+    "naturalized_raw_llm": {
+      "n_records": 60,
+      "n_cases": 20,
+      "alert_count": 56,
+      "alert_rate": 0.9333,
+      "source_conflict_type_count": 31,
+      "source_conflict_type_rate": 0.5167,
+      "conflict_type_counts": {
+        "时间错位": 10,
+        "来源冲突": 31,
+        "无": 7,
+        "物理冲突": 8,
+        "证据不足": 1,
+        "来源缺失": 3
+      },
+      "verdict_counts": {
+        "不可靠": 56,
+        "可靠": 4
+      },
+      "mean_credibility": 36.92,
+      "override_rule_counts": {
+        "None": 59,
+        "normalize_no_conflict_text": 1
+      }
+    }
+  },
+  "paired_raw_alert_discordance": {
+    "orig__nat": 39,
+    "orig_no__nat": 17,
+    "orig__nat_no": 1,
+    "orig_no__nat_no": 3
+  },
+  "source_cue_rule_fired_naturalized": false,
+  "limitations": [
+    "B2-only 60 records (20 events × 3 repeats); no reliable controls, so no AUROC/FPR.",
+    "Naturalized text is a single author-crafted template; a different wording could change LLM behavior.",
+    "No expert blind review; condition truth is construction-based."
+  ]
+}

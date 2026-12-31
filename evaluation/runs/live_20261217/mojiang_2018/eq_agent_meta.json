@@ -1,0 +1,267 @@
+{
+  "ran_at": "2026-12-30T09:54:31",
+  "elapsed_s": 200.6,
+  "raw": {
+    "ablation": {
+      "disabled_sources": [],
+      "use_tri_checker": false
+    },
+    "region": {
+      "is_domestic_china": true,
+      "reason": "坐标位于中国范围"
+    },
+    "wiki": {
+      "ok": true,
+      "scope": "province",
+      "text": "范围模式：province（省内匹配）\n2014-08-03 | M6.1 | 死亡:617 | Ludian County, Yunnan, China\n2021-05-21 | M6.4 | 死亡:3 | Yangbi, Yunnan, China",
+      "rows": [
+        {
+          "date": "2014-08-03",
+          "magnitude": 6.1,
+          "deaths": "617",
+          "location": "Ludian County, Yunnan, China",
+          "notes_excerpt": "Tens of thousands of buildings collapsed; severe damage in Ludian and Qiaojia."
+        },
+        {
+          "date": "2021-05-21",
+          "magnitude": 6.4,
+          "deaths": "3",
+          "location": "Yangbi, Yunnan, China",
+          "notes_excerpt": "Thousands of houses damaged; injuries reported; infrastructure disruption."
+        }
+      ],
+      "llm_notes": null
+    },
+    "building": {
+      "ok": true,
+      "text": "OpenStreetMap 建筑要素（way/relation，center+tags）共 206 个，查询圆半径内 building=* 标签占比见下。\nbuilding 标签 Top：yes 161（78.16%），roof 17（8.25%），dam 5（2.43%），office 4（1.94%），hotel 3（1.46%），temple 2（0.97%），commercial 2（0.97%），tower 2（0.97%），residential 2（0.97%），industrial 1（0.49%），museum 1（0.49%），train_station 1（0.49%）\nbuilding:material Top：glass(1)\n含 building:levels 的要素 1 个，层数均值(近似) 12.00。\n说明：OSM 为众包数据，覆盖与标签完整度因地而异；宜与新闻报道中的破坏描述对照叙事一致性，而非直接等同工程调查。",
+      "n": 206,
+      "counts": {
+        "dam": 5,
+        "yes": 161,
+        "roof": 17,
+        "industrial": 1,
+        "museum": 1,
+        "train_station": 1,
+        "temple": 2,
+        "retail": 1,
+        "transportation": 1,
+        "hotel": 3,
+        "office": 4,
+        "commercial": 2,
+        "tower": 2,
+        "public": 1,
+        "sports_hall": 1,
+        "hospital": 1,
+        "residential": 2
+      },
+      "percentages": {
+        "dam": 2.43,
+        "yes": 78.16,
+        "roof": 8.25,
+        "industrial": 0.49,
+        "museum": 0.49,
+        "train_station": 0.49,
+        "temple": 0.97,
+        "retail": 0.49,
+        "transportation": 0.49,
+        "hotel": 1.46,
+        "office": 1.94,
+        "commercial": 0.97,
+        "tower": 0.97,
+        "public": 0.49,
+        "sports_hall": 0.49,
+        "hospital": 0.49,
+        "residential": 0.97
+      },
+      "building_tag_top": [
+        [
+          "yes",
+          161
+        ],
+        [
+          "roof",
+          17
+        ],
+        [
+          "dam",
+          5
+        ],
+        [
+          "office",
+          4
+        ],
+        [
+          "hotel",
+          3
+        ],
+        [
+          "temple",
+          2
+        ],
+        [
+          "commercial",
+          2
+        ],
+        [
+          "tower",
+          2
+        ],
+        [
+          "residential",
+          2
+        ],
+        [
+          "industrial",
+          1
+        ],
+        [
+          "museum",
+          1
+        ],
+        [
+          "train_station",
+          1
+        ],
+        [
+          "retail",
+          1
+        ],
+        [
+          "transportation",
+          1
+        ],
+        [
+          "public",
+          1
+        ],
+        [
+          "sports_hall",
+          1
+        ],
+        [
+          "hospital",
+          1
+        ]
+      ],
+      "building_material_top": [
+        [
+          "glass",
+          1
+        ]
+      ],
+      "building_levels_tagged": 1,
+      "building_levels_mean": 12.0,
+      "bbox": {
+        "south": 23.094774774774773,
+        "west": 101.31473897326624,
+        "north": 23.545225225225227,
+        "east": 101.80526102673376
+      },
+      "overpass_url": "https://overpass.openstreetmap.fr/api/interpreter",
+      "overpass_tried": [
+        {
+          "url": "https://overpass.openstreetmap.fr/api/interpreter",
+          "attempt": 0,
+          "ok": true
+        }
+      ],
+      "source": "openstreetmap_overpass",
+      "selected_source": "osm",
+      "local_fallback_note": "本地 CSV 无覆盖，已自动使用 OSM（半径 25.0 km）"
+    },
+    "news": {
+      "ok": true,
+      "text": "- 云南普洱市墨江县发生5.9级地震 震源深度11千米 - 中国日报网 [相关度 16]\n  * China Daily Homepage * 中文网首页 * 时政 * 资讯 * 财经 * 生活 * 图片 * 视频 * 专栏 * 双语 中国频道 > 独家 移动新媒体 | --- # 云南普洱市墨江县发生5.9级地震 震源深度11千米 来源：中国日报网 2018-09-08 11:38:25 中国日报网9月8日电 中国地震台网正式测定：9月8日10时31分在云南普洱市墨江县(北纬23.28度，东经101.53度)发生5.9级地震，震源深度11千米。震中距墨江县城24公里，距普洱市区77公里，距昆明市区230公里。 （编辑：齐磊 李玲）\n  http://china.chinadaily.com.cn/2018-09/08/content_36881422.htm\n- 云南普洱市墨江县发生５．９级地震-新华网 [相关度 16]\n  图表：云南普洱市墨江县发生5.9级地震 新华社记者 孟丽静 编制 （社会）云南普洱市墨江县发生5.9级地震 （社会）云南普洱市墨江县发生5.9级地震 部分居民在墨江县太阳广场避险（9月8日摄）。新华社发 新华社北京９月８日电 据中国地震台网测定，北京时间２０１８年９月８日１０时３１分在云南省普洱市墨江县（北纬２３．２８度，东经１０１．５３度）发生５．９级地震，震源深度１１千米。 震中距离墨江县县城约２０千米，距普洱市市区约８０千米，距昆明市市区约２３０千米。 ９月８日１０时３５分，该地区附近发生４．７级地震。 （社会）（2\n  http://www.xinhuanet.com/politics/2018-09/08/c_1123399112.htm\n- 9月8日10时31分云南普洱市墨江县发生5.9级地震--中华人民共和国应急管理部 [相关度 16]\n  * * * 首页 * 机构 * 新闻 时政要闻 应急要闻 工作动态 地方应急 救援力量 灾害事故信息 新闻发布会 媒体信息 * 公开 政府信息公开 通知公告 政策解读 事故及灾害查处 人事信息 财务信息 计划规划 统计数据 建议提案办理 原国家安全监管总局文件 * 服务 政务服务 警示信息 法律法规标准 应急预案 应急管理部行政许可 行政执法公示 查询服务 业务系统 应急管理部电子证照 * 互动 在线访谈 征求意见 回应关切 公众留言 国家政务服务投诉与建议 * 党建 党建要闻 基层党建\n  https://www.mem.gov.cn/fw/jsxx/201809/t20180908_232423.shtml\n- Chinese American violinist bags $100,000 prize money - Chinadaily.com.cn [相关度 9]\n  Global Edition * China Edition * ASIA * 中文 * 双语 * Français Global Edition * HOME * OPINION * VIDEO * WORLD * TECH * CHINA * BUSINESS * CULTURE * TRAVEL * SPORTS * HOME * OPINION * VIDEO * WORLD * CHINA * TECHNOLOGY * BUSINESS * CULTURE * TRAVEL * SPORTS * SERVICE * NEWSPAPER +\n  https://global.chinadaily.com.cn/a/201809/08/WS5b933c68a31033b4f4654f4d.html\n- 云南墨江5.9级地震受伤人数升至14人-新华网 [相关度 4]\n  报告显示：2020年我国开放式缴费服务市场将达1500亿元第四届教博会教育创新成果申报启动厦门累计批准台资项目逾6500个王毅谈中巴外长达成十项重要共识张建宗：香港努力照顾弱势社群阿富汗南部发生严重车祸致１５人死亡2018未来科学大奖揭晓 李家洋、袁隆平等获奖王毅：中巴经济走廊建设成果实实在在，没有加重巴债务负担中国美术馆、中国美协等举办“质朴的精神——陈坚水彩作品展”郑商所：大力推进国际化发展 提升服务实体经济能力 * 客户端 * 搜索 * 频道 [...] 时政 地方 法治 高层 人事 理论 国际 军事 访谈 港澳\n  http://www.xinhuanet.com/politics/2018-09/08/c_1123399788.htm",
+      "raw": {
+        "query": "云南普洱市墨江县 5.9级地震 M5.9 中国地震台网 CENC 2018年9月8日 云南普洱市墨江县 5.9级地震",
+        "follow_up_questions": null,
+        "answer": null,
+        "images": [],
+        "results": [
+          {
+            "url": "http://china.chinadaily.com.cn/2018-09/08/content_36881422.htm",
+            "title": "云南普洱市墨江县发生5.9级地震 震源深度11千米 - 中国日报网",
+            "content": "* China Daily Homepage\n* 中文网首页\n* 时政\n* 资讯\n* 财经\n* 生活\n* 图片\n* 视频\n* 专栏\n* 双语\n中国频道 > 独家\n\n移动新媒体 | ---\n\n# 云南普洱市墨江县发生5.9级地震 震源深度11千米\n\n来源：中国日报网\n\n2018-09-08 11:38:25\n\n中国日报网9月8日电 中国地震台网正式测定：9月8日10时31分在云南普洱市墨江县(北纬23.28度，东经101.53度)发生5.9级地震，震源深度11千米。震中距墨江县城24公里，距普洱市区77公里，距昆明市区230公里。\n\n（编辑：齐磊 李玲）\n\n标签：\n\n震源深度 墨江县 普洱市 5.9级地震 中国地震台网\n\n专题\n\n40年40人\n\n伟大的变革\n\n中国国际进口博览会\n\n新边疆\n\n要闻\n* 改革开放40年基层行：宝山村里叙今昔\n* 改革开放40年：海南农垦 勇蹚改革深水区\n* 跨越40年的民心见证\n* 让群众用上质高价廉的药品\n* 菜价连月下跌致11月CPI涨幅回落\n* 新风拂面 南疆更美\n* 不怕事难干，就怕心不专\n* 梦里壮乡｜这里的河山比梦还美\n关于我们 | 联系我们\n* 首页\n* 时政\n* 资讯\n* 财经\n* 生活\n* 图片\n* 视频\n* 专栏\n* 双语\n* 地方频道：\n* 北京\n* 天津\n* 河北\n* 山西\n* 辽宁\n* 吉林\n* 黑龙江\n* 上海\n* 江苏\n* 浙江\n* 福建\n* 江西\n* 山东\n* 河南\n* 湖北\n* 湖南\n* 广东\n* 广西\n* 海南\n* 重庆\n* 四川\n* 云南\n* 贵州\n* 西藏\n* 陕西\n* 新疆\n* 深圳\n* 友情链接：\n* 人民网\n* 新华网\n* 中国网\n* 央视网\n* 国际在线\n* 中国青年网\n* 中国经济网\n* 中国台湾网\n* 中国西藏网\n* 央广网\n* 中国新闻网\n* 光明网 [...] \n* 互联网举报中心\n* 防范网络诈骗\n* 违法和不良信息举报电话\n* 视听节目许可证0108263\n* 京公网安备110105000081号\n* 京网文0283-097号\n* 京ICP备13028878号\n* 12300电信用户申诉受理中心\n* 12318全国文化市场举报\n* 网站网络110报警网站",
+            "score": 0.8316686003222863,
+            "raw_content": null,
+            "id": "c4af39-01",
+            "_relevance_score": 16
+          },
+          {
+            "url": "http://www.xinhuanet.com/politics/2018-09/08/c_1123399112.htm",
+            "title": "云南普洱市墨江县发生５．９级地震-新华网",
+            "content": "图表：云南普洱市墨江县发生5.9级地震 新华社记者 孟丽静 编制\n\n（社会）云南普洱市墨江县发生5.9级地震\n\n（社会）云南普洱市墨江县发生5.9级地震\n\n　　部分居民在墨江县太阳广场避险（9月8日摄）。新华社发\n\n　　新华社北京９月８日电  据中国地震台网测定，北京时间２０１８年９月８日１０时３１分在云南省普洱市墨江县（北纬２３．２８度，东经１０１．５３度）发生５．９级地震，震源深度１１千米。\n\n　　震中距离墨江县县城约２０千米，距普洱市市区约８０千米，距昆明市市区约２３０千米。\n\n　　９月８日１０时３５分，该地区附近发生４．７级地震。\n\n（社会）（2）云南普洱市墨江县发生5.9级地震\n\n（社会）（2）云南普洱市墨江县发生5.9级地震\n\n　　这是墨江县通关镇丙蚌村民居震后情况（9月8日手机拍摄）。新华社发",
+            "score": 0.7963029232496845,
+            "raw_content": null,
+            "id": "abec51-02",
+            "_relevance_score": 16
+          },
+          {
+            "url": "https://www.mem.gov.cn/fw/jsxx/201809/t20180908_232423.shtml",
+            "title": "9月8日10时31分云南普洱市墨江县发生5.9级地震--中华人民共和国应急管理部",
+            "score": 0.7793724281153024,
+            "content": "* \n* \n* 首页\n* 机构\n* 新闻\n时政要闻 应急要闻 工作动态 地方应急 救援力量 灾害事故信息 新闻发布会 媒体信息\n* 公开\n政府信息公开 通知公告 政策解读 事故及灾害查处 人事信息 财务信息 计划规划 统计数据 建议提案办理 原国家安全监管总局文件\n* 服务 \n政务服务   警示信息   法律法规标准   应急预案   应急管理部行政许可   行政执法公示   查询服务   业务系统   应急管理部电子证照\n* 互动 \n在线访谈   征求意见   回应关切   公众留言   国家政务服务投诉与建议\n* 党建 \n党建要闻   基层党建   党建交流   党风廉政   巡视工作   公文公告   规章制度   群团统战   学习园地\n* 应急科普\n生活安全 自然灾害 安全生产 应急科普场馆\n\n首页>服务>警示信息\n\n## 9月8日10时31分云南普洱市墨江县发生5.9级地震\n\n2018-09-08 10:45来源：中国地震局\n+ 新浪微博\n+ QQ空间\n+ 微信\n+ QQ好友\n+ 更多\n*  打印\n* 字体：【大中小】\n据中国地震台网测定，北京时间2018年9月8日10时31分在云南普洱市墨江县（北纬23.28度，东经101.53度）发生5.9级地震，震源深度11千米。\n\n扫一扫在手机打开当前页面\n\n责任编辑：刘丽萍\n\n### 相关链接\n\n网站地图 | 联系我们\n\n网站技术支持电话: 010-64463685\n\n网站标识码bm34000001京ICP备18056520号-2京公网安备11040102700086号",
+            "raw_content": null,
+            "id": "0c7bfa-03",
+            "_relevance_score": 16
+          },
+          {
+            "url": "https://global.chinadaily.com.cn/a/201809/08/WS5b933c68a31033b4f4654f4d.html",
+            "title": "Chinese American violinist bags $100,000 prize money - Chinadaily.com.cn",
+            "content": "Global Edition\n* China Edition\n* ASIA\n* 中文\n* 双语\n* Français\nGlobal Edition\n* HOME\n* OPINION\n* VIDEO\n* WORLD\n* TECH\n* CHINA\n* BUSINESS\n* CULTURE\n* TRAVEL\n* SPORTS\n* HOME\n* OPINION\n* VIDEO\n* WORLD\n* CHINA\n* TECHNOLOGY\n* BUSINESS\n* CULTURE\n* TRAVEL\n* SPORTS\n* SERVICE\n* NEWSPAPER\n  + China Daily PDF\n  + China Daily E-paper\n  + Subscribe [...] \nHome | Music & Theater\n\n# Chinese American violinist bags $100,000 prize money\n\nBy Zhang Kun in Shanghai | China Daily | Updated: 2018-09-08 11:05\n\nMusician Nancy Zhou won the grand prize of the second Shanghai Isaac Stern International Violin Competition (SISIVC) on Sept 1.\n\nThe $100,000 prize money won by the 25-year-old Chinese American ranks among the highest monetary awards in international music competitions. Zhou said that she would use the money to further develop her music career. [...] The Isaac Stern Human Spirit Award was also presented during the competition. The prize of $10,000 went to two recipients this year: the Xiaoshuijing (Little Well) Chorus of Miao Farmers, a group from southwestern China's Yunnan province that combines unique ethnic characters with traditional classical choral music, and Kayhan Kalhor, an Iranian Kamancheh player, composer and master of classical Kurdish and Iranian music.\n\nThe laureates were selected by the president of the organization committee of SISIVC, Yu Long, and renowned cellist Yo-Yo Ma, as well as members of the Stern family, in recognition of their outstanding contributions to the understanding of humanity through music.\n\nRelated Stories",
+            "score": 0.07979575183581614,
+            "raw_content": null,
+            "id": "637126-14",
+            "_relevance_score": 9
+          },
+          {
+            "url": "http://www.xinhuanet.com/politics/2018-09/08/c_1123399788.htm",
+            "title": "云南墨江5.9级地震受伤人数升至14人-新华网",
+            "content": "报告显示：2020年我国开放式缴费服务市场将达1500亿元第四届教博会教育创新成果申报启动厦门累计批准台资项目逾6500个王毅谈中巴外长达成十项重要共识张建宗：香港努力照顾弱势社群阿富汗南部发生严重车祸致１５人死亡2018未来科学大奖揭晓 李家洋、袁隆平等获奖王毅：中巴经济走廊建设成果实实在在，没有加重巴债务负担中国美术馆、中国美协等举办“质朴的精神——陈坚水彩作品展”郑商所：大力推进国际化发展 提升服务实体经济能力\n* 客户端\n* 搜索\n* 频道 [...] \n时政   地方   法治   高层   人事  理论  国际   军事   访谈   港澳   台湾   华人   财经   汽车   房产   教育   科技   能源   论坛   思客   网评   图片   视频   彩票   娱乐   时尚   体育   食品   旅游   健康   信息化   数据   舆 情   VR/AR  微视评  公益   无人机   一带一路\n\n中国食品辟谣联盟官网正式上线驱走\"心灵感冒\"远离抑郁焦虑新红旗H7荣耀登场\n\n新华网  正文\n\n \n\n云南墨江5.9级地震受伤人数升至14人\n\n2018-09-08 17:13:33  来源： 新华网\n\n关注新华网\n\n微信\n\n微博\n\nQzone\n\n评论\n\n9月8日，救援人员在震中通关镇丙蚌村展开工作（无人机拍摄）。新华社记者 周磊 摄\n\n　　新华社云南墨江9月8日电（记者庞明广）记者从云南省墨江县抗震救灾指挥部了解到，截至8日15时，墨江5.9级地震受伤人数已增至14人，受伤人员均为轻伤。\n\n　　8日10时31分，云南省普洱市墨江县境内发生5.9级地震，墨江县城内震感强烈。地震发生后，国家和省市县相关部门启动抗震救灾应急响应，各路救援队伍紧急奔赴灾区。据通报，目前，各级部门已在灾区一线投入公安、消防官兵、武警和医护人员等各类救援力量600余人次，另有携带生命探测仪、热成像仪、单兵掘进装备等专业设备的救护队和搜救犬也赶赴一线开展搜救行动。\n\n这是墨江县通关镇丙蚌村民居震后情况（9月8日手机拍摄）。新华社发\n\n　　记者在震中通关镇丙蚌村看到，部分房屋瓦片掉落、墙体开裂，有的土坯墙倒塌，一些民警和武警正在进行房屋排危除危工作。通往震中的道路上，交通畅通有序，救援车辆正在将各类救援物资紧急运往灾区。\n\n　　普洱军分区百余名民兵紧急赶赴墨江灾区救援 [...] 按照普洱市抗震救灾指挥部要求，普洱军分区政委曾黎明带机关干部和宁洱县人武部５６名应急民兵，作为第一梯队紧急赶赴灾区，已于１３时３０分赶到墨江县通关镇灾区展开救援。地震发生后，墨江县人武部迅速派出５２名民兵在丙蚌村排查百余间危房，做好拆除准备。普洱市思茅区人武部迅速收拢应急民兵集结待命，随时准备出动。>>\n\n图集\n\n+1\n\n【纠错】\n\n 责任编辑： 邱丽芳\n\n殡葬管理条例时隔21年拟大修 严管豪华墓乱象证监会发布网络直播平台“非法荐股”活动风险警示两部门：10月后工资薪金所得按5000元起征点扣税是“消费降级”还是“结构升级”？数据有话说公安部拟推新规：这些情况，民警个人不担责人努力天帮忙 北京PM2.5浓度连续5天为个位数2018中国企业500强发布 榜单变化透露哪些信号？你的社保将有新变化！社保归税，账怎么算？伊俄土总统会晤强调政治解决叙利亚危机今日白露！夜从今日凉，勿忘添衣裳......\n\n时政   地方   法治   高层   人事  理论  国际   军事   访谈   港澳   台湾   华人   财经   汽车   房产   教育   科技   能源   论坛   思客   网评   图片   视频   彩票   娱乐   时尚   体育   食品   旅游   健康   信息化   数据   舆 情   VR/AR  微视评  公益   无人机   一带一路\n\n新华社简介 公司官网 联系我们 我要链接 版权声明 法律顾问 广告服务 技术服务中心",
+            "score": 0.6816583377530508,
+            "raw_content": null,
+            "id": "25807d-04",
+            "_relevance_score": 4
+          }
+        ],
+        "response_time": 2.77,
+        "request_id": "44028932-cbd6-40e3-86de-31250966a1d3"
+      },
+      "query_used": "云南普洱市墨江县 5.9级地震 M5.9 中国地震台网 CENC 2018年9月8日 云南普洱市墨江县 5.9级地震",
+      "topic": "general",
+      "relevance_note": "（已按事件相关度过滤：16 → 5 条）",
+      "filtered_count": 5,
+      "raw_count": 16,
+      "china_domestic": true
+    },
+    "pager": {
+      "ok": true,
+      "domestic_china": true,
+      "has_pager": false,
+      "has_cenc_baseline": true,
+      "source": "cenc_domestic",
+      "text": "中国地震台网（CENC）正式测定摘要\n- 发震时间（北京时间）：2018-09-08 10:31（北京时间）\n- 震中位置：云南普洱市墨江县（23.32°N, 101.56°E）\n- 震级：M5.9，震源深度 11.0 km\n- 信息类型：正式测定通稿\n- 应急响应：应急响应\n\n权威通稿摘录（新华社 / 中国地震局 / 应急管理部等）\n1. 云南普洱市墨江县发生５．９级地震-新华网：图表：云南普洱市墨江县发生5.9级地震 新华社记者 孟丽静 编制 （社会）云南普洱市墨江县发生5.9级地震 （社会）云南普洱市墨江县发生5.9级地震 部分居民在墨江县太阳广场避险（9月8日摄）。新华社发 新华社北京９月８日电 据中国地震台网测定，北京时间２０１８年９月８日１０时３１分在云南省普洱市墨江县（北纬２３．２８度，东经１０１．５３度）发生５．９级地震，震源深度１１千米。 震中距离墨江县县城约２０千米，距普（http://www.xinhuanet.com/politics/2018-09/08/c_1123399112.htm）\n2. 9月8日10时31分云南普洱市墨江县发生5.9级地震--中华人民共和国应急管理部：* * * 首页 * 机构 * 新闻 时政要闻 应急要闻 工作动态 地方应急 救援力量 灾害事故信息 新闻发布会 媒体信息 * 公开 政府信息公开 通知公告 政策解读 事故及灾害查处 人事信息 财务信息 计划规划 统计数据 建议提案办理 原国家安全监管总局文件 * 服务 政务服务 警示信息 法律法规标准 应急预案 应急管理部行政许可 行政执法公示 查询服务 业务系统 应急管理部电子证照 * 互动（https://www.mem.gov.cn/fw/jsxx/201809/t20180908_232423.shtml）\n3. 云南墨江5.9级地震受伤人数升至14人-新华网：报告显示：2020年我国开放式缴费服务市场将达1500亿元第四届教博会教育创新成果申报启动厦门累计批准台资项目逾6500个王毅谈中巴外长达成十项重要共识张建宗：香港努力照顾弱势社群阿富汗南部发生严重车祸致１５人死亡2018未来科学大奖揭晓 李家洋、袁隆平等获奖王毅：中巴经济走廊建设成果实实在在，没有加重巴债务负担中国美术馆、中国美协等举办“质朴的精神——陈坚水彩作品展”郑商所：大力推进国际化发展 提升服务实体经济能力 * 客户端 * 搜（http://www.xinhuanet.com/politics/2018-09/08/c_1123399788.htm）",
+      "pager": {},
+      "event": {
+        "location": "云南普洱市墨江县",
+        "magnitude": 5.9,
+        "lat": 23.32,
+        "lon": 101.56,
+        "depth_km": 11.0,
+        "event_time": "2018-09-08 10:31（北京时间）",
+        "response_levels": [
+          "应急响应"
+        ]
+      },
+      "official_excerpt_count": 3
+    },
+    "tri": {
+      "ok": false,
+      "disabled": true,
+      "ablation": "tri_checker",
+      "text": "消融条件：未执行三方对齐与置信度评估。",
+      "error": "ablation_disabled"
+    }
+  }
+}

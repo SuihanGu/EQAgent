@@ -1,0 +1,59 @@
+{
+  "ran_at": "2026-12-17T14:21:51",
+  "elapsed_s": 131.55,
+  "raw": {
+    "region": {
+      "is_domestic_china": true,
+      "reason": "坐标位于中国范围"
+    },
+    "wiki": {
+      "ok": true,
+      "scope": "province_empty",
+      "source_title": null,
+      "row_count": 0,
+      "error": null
+    },
+    "building": {
+      "ok": true,
+      "selected_source": "local",
+      "n": 0,
+      "element_count": null,
+      "error": null,
+      "note": "国内事件：本地 CSV 无覆盖（已跳过 OSM 回退）；震区可能为人口稀疏/荒漠，宜按低暴露研判。"
+    },
+    "news": {
+      "ok": true,
+      "query_used": "四川泸定 6.8级地震 M6.8 中国地震台网 CENC 2022年9月5日 四川泸定 M6.8 地震",
+      "topic": "general",
+      "relevance_note": "（已按事件相关度过滤：16 → 8 条）",
+      "result_count": 8,
+      "error": null
+    },
+    "pager": {
+      "ok": true,
+      "has_pager": false,
+      "alertlevel": null,
+      "domestic_china": true,
+      "has_cenc_baseline": true,
+      "usgs_id": null,
+      "error": null
+    },
+    "tri": {
+      "ok": true,
+      "parsed": {
+        "physical_consistency": "相容",
+        "historical_consistency": "待核对（省内无历史锚点，不可与其他省份震例直接对比）",
+        "official_consistency": "相容（实时报道与 CENC/国内官方通稿一致）",
+        "conflicts_or_alerts": "无",
+        "realtime_report_credibility_0_100": 90,
+        "confidence_0_100": 80,
+        "rationale": "历史震例参数表显示，本次地震与省内历史震例在数量级上相容。实时报道与CENC/新华社/应急管理部通稿内容一致，故判定官方一致。无发现报道之间的冲突或警报，故无冲突或警报。根据以上信息，判定实时报道可信度为90%，整体置信度为80%。\n【后处理修正】official_consistency: 国内事件以 CENC 为准；historical_consistency: 按维基锚点语境重写；scores: 国内有 CENC 通稿与报道，置信度下限"
+      },
+      "postprocess_fixes": [
+        "official_consistency: 国内事件以 CENC 为准",
+        "historical_consistency: 按维基锚点语境重写",
+        "scores: 国内有 CENC 通稿与报道，置信度下限"
+      ]
+    }
+  }
+}

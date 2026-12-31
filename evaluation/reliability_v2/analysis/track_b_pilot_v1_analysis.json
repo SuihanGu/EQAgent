@@ -1,0 +1,164 @@
+{
+  "protocol_id": "EQ-RELIABILITY-ALIGN-V2",
+  "track": "track_b_pilot",
+  "status": "pilot_extracted_claims_not_expert_blind_reviewed",
+  "source": "evaluation/reliability_v2/runs/track_b_pilot_v1.json",
+  "n_records": 300,
+  "n_pairs": 50,
+  "n_cases": 17,
+  "repeats": 3,
+  "primary_auroc": 0.696,
+  "pair_cluster_ci": {
+    "n_boot": 5000,
+    "seed": 20261223,
+    "ci95_low": 0.654,
+    "ci95_high": 0.743
+  },
+  "binary_alert": {
+    "tp": 70,
+    "fp": 14,
+    "tn": 136,
+    "fn": 80,
+    "precision": 0.833,
+    "recall": 0.467,
+    "f1": 0.598,
+    "specificity": 0.907,
+    "balanced_accuracy": 0.687,
+    "false_alarm_rate": 0.093
+  },
+  "per_role": {
+    "unreliable": {
+      "n": 150,
+      "alert_rate": 0.467,
+      "verdict_counts": {
+        "不可靠": 70,
+        "可靠": 80
+      },
+      "conflict_type_counts": {
+        "物理冲突": 46,
+        "证据不足": 88,
+        "来源冲突": 6,
+        "来源缺失": 9,
+        "时间错位": 1
+      },
+      "physical_counts": {
+        "证据不足": 150
+      },
+      "mean_credibility": 49.4
+    },
+    "reliable": {
+      "n": 150,
+      "alert_rate": 0.093,
+      "verdict_counts": {
+        "可靠": 136,
+        "不可靠": 14
+      },
+      "conflict_type_counts": {
+        "证据不足": 136,
+        "物理冲突": 13,
+        "来源冲突": 1
+      },
+      "physical_counts": {
+        "证据不足": 150
+      },
+      "mean_credibility": 70.3
+    }
+  },
+  "calibration": {
+    "ece": 0.1957,
+    "brier": 0.2455
+  },
+  "by_case": {
+    "afghanistan_2023": {
+      "n": 18,
+      "unreliable_alert_rate": 0.556,
+      "reliable_alert_rate": 0.0
+    },
+    "haiti_2021": {
+      "n": 6,
+      "unreliable_alert_rate": 0.667,
+      "reliable_alert_rate": 0.0
+    },
+    "indonesia_sulawesi": {
+      "n": 12,
+      "unreliable_alert_rate": 1.0,
+      "reliable_alert_rate": 0.0
+    },
+    "izmir_2020": {
+      "n": 18,
+      "unreliable_alert_rate": 0.333,
+      "reliable_alert_rate": 0.111
+    },
+    "jishishan_2023": {
+      "n": 24,
+      "unreliable_alert_rate": 0.75,
+      "reliable_alert_rate": 0.0
+    },
+    "jiuzhaigou_2017": {
+      "n": 6,
+      "unreliable_alert_rate": 0.0,
+      "reliable_alert_rate": 0.0
+    },
+    "kumamoto_2016": {
+      "n": 30,
+      "unreliable_alert_rate": 0.6,
+      "reliable_alert_rate": 0.267
+    },
+    "luding_2022": {
+      "n": 6,
+      "unreliable_alert_rate": 0.0,
+      "reliable_alert_rate": 0.0
+    },
+    "menyuan_2022": {
+      "n": 42,
+      "unreliable_alert_rate": 0.476,
+      "reliable_alert_rate": 0.0
+    },
+    "morocco_2023": {
+      "n": 12,
+      "unreliable_alert_rate": 0.0,
+      "reliable_alert_rate": 0.0
+    },
+    "nepal_2015": {
+      "n": 30,
+      "unreliable_alert_rate": 0.333,
+      "reliable_alert_rate": 0.333
+    },
+    "noto_japan": {
+      "n": 18,
+      "unreliable_alert_rate": 0.889,
+      "reliable_alert_rate": 0.111
+    },
+    "philippines": {
+      "n": 6,
+      "unreliable_alert_rate": 0.0,
+      "reliable_alert_rate": 0.0
+    },
+    "qinghai": {
+      "n": 24,
+      "unreliable_alert_rate": 0.083,
+      "reliable_alert_rate": 0.0
+    },
+    "ridgecrest": {
+      "n": 18,
+      "unreliable_alert_rate": 0.444,
+      "reliable_alert_rate": 0.0
+    },
+    "turkey_syria": {
+      "n": 24,
+      "unreliable_alert_rate": 0.667,
+      "reliable_alert_rate": 0.25
+    },
+    "yangbi_2021": {
+      "n": 6,
+      "unreliable_alert_rate": 0.0,
+      "reliable_alert_rate": 0.0
+    }
+  },
+  "limitations": [
+    "Track B pilot uses LLM-extracted claims from fact-check pages; claims may mix background facts and may not be complete original social posts.",
+    "Reliable pairs use existing official baseline summaries, not independently retrieved news articles.",
+    "No expert blind review; labels are source-derived (public fact-check/official).",
+    "Pilot only; not for confirmatory claims."
+  ]
+}

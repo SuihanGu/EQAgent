@@ -1,0 +1,350 @@
+{
+  "ran_at": "2026-12-30T10:08:09",
+  "elapsed_s": 300.71,
+  "raw": {
+    "ablation": {
+      "disabled_sources": [],
+      "use_tri_checker": false
+    },
+    "region": {
+      "is_domestic_china": false,
+      "reason": "wiki_mode=global"
+    },
+    "wiki": {
+      "ok": true,
+      "scope": "country_matched",
+      "source_title": "USGS ComCat (local)",
+      "text": "数据源：USGS ComCat（本地缓存）\n范围模式：country_matched\n2017-09-19 18:14:38 | M7.1 | 1 km S of Matzaco, Mexico\n1996-02-25 03:08:15 | M7.1 | 24 km SSW of Santa María Chico Ometepec, Mexico\n1950-12-14 14:15:54 | M7.1 | 0 km SW of Igualapa, Mexico\n1902-12-12 23:10:00 | M7.1 | Baja California, Mexico\n1909-10-31 10:23:21 | M7.07 | 66 km SSW of Nuxco, Mexico\n1944-06-28 07:58:55 | M7.04 | 70 km SW of Puerto Madero, Mexico\n1934-11-30 02:05:16 | M7.04 | 102 km SW of Barra de Navidad, Mexico\n1917-12-29 22:50:39 | M7.18 | 31 km S of San Francisco Cozoaltepec, Mexico",
+      "rows": [
+        {
+          "date": "2017-09-19 18:14:38",
+          "magnitude": 7.1,
+          "deaths": "—",
+          "location": "1 km S of Matzaco, Mexico",
+          "notes_excerpt": "mww · 深度 48km"
+        },
+        {
+          "date": "1996-02-25 03:08:15",
+          "magnitude": 7.1,
+          "deaths": "—",
+          "location": "24 km SSW of Santa María Chico Ometepec, Mexico",
+          "notes_excerpt": "mw · 深度 21.1km"
+        },
+        {
+          "date": "1950-12-14 14:15:54",
+          "magnitude": 7.1,
+          "deaths": "—",
+          "location": "0 km SW of Igualapa, Mexico",
+          "notes_excerpt": "mw · 深度 35km"
+        },
+        {
+          "date": "1902-12-12 23:10:00",
+          "magnitude": 7.1,
+          "deaths": "—",
+          "location": "Baja California, Mexico",
+          "notes_excerpt": "mw · 深度 —"
+        },
+        {
+          "date": "1909-10-31 10:23:21",
+          "magnitude": 7.07,
+          "deaths": "—",
+          "location": "66 km SSW of Nuxco, Mexico",
+          "notes_excerpt": "mw · 深度 10km"
+        },
+        {
+          "date": "1944-06-28 07:58:55",
+          "magnitude": 7.04,
+          "deaths": "—",
+          "location": "70 km SW of Puerto Madero, Mexico",
+          "notes_excerpt": "mw · 深度 25km"
+        },
+        {
+          "date": "1934-11-30 02:05:16",
+          "magnitude": 7.04,
+          "deaths": "—",
+          "location": "102 km SW of Barra de Navidad, Mexico",
+          "notes_excerpt": "mw · 深度 15km"
+        },
+        {
+          "date": "1917-12-29 22:50:39",
+          "magnitude": 7.18,
+          "deaths": "—",
+          "location": "31 km S of San Francisco Cozoaltepec, Mexico",
+          "notes_excerpt": "mw · 深度 20km"
+        }
+      ],
+      "llm_notes": null
+    },
+    "building": {
+      "ok": true,
+      "text": "OpenStreetMap 建筑要素（way/relation，center+tags）共 39660 个，查询圆半径内 building=* 标签占比见下。\nbuilding 标签 Top：yes 39269（99.01%），house 190（0.48%），industrial 71（0.18%），greenhouse 33（0.08%），commercial 23（0.06%），residential 20（0.05%），school 10（0.03%），apartments 8（0.02%），construction 7（0.02%），ruins 6（0.02%），church 5（0.01%），shed 4（0.01%）\n含 building:levels 的要素 376 个，层数均值(近似) 1.01。\n说明：OSM 为众包数据，覆盖与标签完整度因地而异；宜与新闻报道中的破坏描述对照叙事一致性，而非直接等同工程调查。",
+      "n": 39660,
+      "counts": {
+        "yes": 39269,
+        "no": 1,
+        "house": 190,
+        "construction": 7,
+        "residential": 20,
+        "commercial": 23,
+        "greenhouse": 33,
+        "industrial": 71,
+        "hospital": 2,
+        "church": 5,
+        "apartments": 8,
+        "hotel": 1,
+        "shed": 4,
+        "school": 10,
+        "roof": 2,
+        "line": 4,
+        "temple": 4,
+        "ruins": 6
+      },
+      "percentages": {
+        "yes": 99.01,
+        "no": 0.0,
+        "house": 0.48,
+        "construction": 0.02,
+        "residential": 0.05,
+        "commercial": 0.06,
+        "greenhouse": 0.08,
+        "industrial": 0.18,
+        "hospital": 0.01,
+        "church": 0.01,
+        "apartments": 0.02,
+        "hotel": 0.0,
+        "shed": 0.01,
+        "school": 0.03,
+        "roof": 0.01,
+        "line": 0.01,
+        "temple": 0.01,
+        "ruins": 0.02
+      },
+      "building_tag_top": [
+        [
+          "yes",
+          39269
+        ],
+        [
+          "house",
+          190
+        ],
+        [
+          "industrial",
+          71
+        ],
+        [
+          "greenhouse",
+          33
+        ],
+        [
+          "commercial",
+          23
+        ],
+        [
+          "residential",
+          20
+        ],
+        [
+          "school",
+          10
+        ],
+        [
+          "apartments",
+          8
+        ],
+        [
+          "construction",
+          7
+        ],
+        [
+          "ruins",
+          6
+        ],
+        [
+          "church",
+          5
+        ],
+        [
+          "shed",
+          4
+        ],
+        [
+          "line",
+          4
+        ],
+        [
+          "temple",
+          4
+        ],
+        [
+          "hospital",
+          2
+        ],
+        [
+          "roof",
+          2
+        ],
+        [
+          "no",
+          1
+        ],
+        [
+          "hotel",
+          1
+        ]
+      ],
+      "building_material_top": [],
+      "building_levels_tagged": 376,
+      "building_levels_mean": 1.0106382978723405,
+      "bbox": {
+        "south": 18.324774774774774,
+        "west": -98.72756772532054,
+        "north": 18.775225225225228,
+        "east": -98.25243227467945
+      },
+      "overpass_url": "https://overpass.openstreetmap.fr/api/interpreter",
+      "overpass_tried": [
+        {
+          "url": "https://overpass.openstreetmap.fr/api/interpreter",
+          "attempt": 0,
+          "ok": true
+        }
+      ],
+      "source": "openstreetmap_overpass",
+      "selected_source": "osm",
+      "local_fallback_note": "本地 CSV 无覆盖，已自动使用 OSM（半径 25.0 km）"
+    },
+    "news": {
+      "ok": true,
+      "text": "- Extremely dangerous M7.1 earthquake hits Puebla, Mexico - more than 300 killed - The Watchers [相关度 14]\n  # Extremely dangerous M7.1 earthquake hits Puebla, Mexico – more than 300 killed puebla-mexico-earthquake-september-19-2017 Image credit: USGS A major earthquake registered by the USGS as M7.1 hit Puebla, Mexico at 18:14 UTC (13:14 local time) on September 19, 2017. The agency\n  https://watchers.news/2017/09/19/puebla-mexico-earthquake-september-19-2017\n- Mexico City hit by deadly M7.1 quake, causes significant property damage - Artemis.bm [相关度 13]\n  # Mexico City hit by deadly M7.1 quake, causes significant property damage * 20th September 2017 - Author: Artemis Share Mexico has been hit by another major earthquake yesterday. The magnitude 7.1 temblor struck at 18:14:39 UTC (13:14 local) on Tuesday 19th September, with the\n  https://www.artemis.bm/news/2017/09/20/mexico-city-hit-by-deadly-m7-1-quake-causes-significant-property-damage\n- Mexico hit by powerful 7.1 magnitude earthquake, killing more than 225 [相关度 13]\n  Morelos Gov. Graco Ramirez reported on Twitter that at least 42 people had died in his state south of Mexico City. At least 11 others died in Puebla state, according to Francisco Sanchez, spokesman for the state's Interior Department. Gov. Alfredo del Mazo said at least eight h\n  https://www.cnbc.com/2017/09/19/southern-mexico-hit-by-powerful-7-point-4-magnitude-earthquake.html\n- Mexico: Earthquake Humanitarian Snapshot (as of 20 Sep 2017) | OCHA [相关度 9]\n  # Mexico: Earthquake Humanitarian Snapshot (as of 20 Sep 2017) OVERVIEW A 7.1 magnitude earthquake struck near Mexico City on 19 September, causing damage and loss of life throughout Mexico City and the state of Morelos and Puebla. National Civil Protection Protocols and the Na\n  https://www.unocha.org/publications/report/mexico/mexico-earthquake-humanitarian-snapshot-20-sep-2017\n- Magnitude 7.1 Earthquake in Mexico | U.S. Geological Survey [相关度 9]\n  # Magnitude 7.1 Earthquake in Mexico ## The USGS has up-to-date details on the September 19, 2017 event. Office of CommunicationsSeptember 19, 2017 The USGS has up-to-date details on the September 19, 2017 event. A magnitude 7.1earthquake struck the Puebla area of Mexico on Sep\n  https://www.usgs.gov/news/featured-story/magnitude-71-earthquake-mexico\n- M7.1 Puebla, Mexico Earthquake on September 19, 2017 - AWS [相关度 9]\n  EERI Earthquake Reconnaissance Team Report: M7.1 Puebla, Mexico Earthquake on September 19, 2017 Page 1 EERI Earthquake Reconnaissance Team Report: M7.1 Puebla, Mexico Earthquake on September 19, 2017 Deborah Weiser, Jeffrey Hunt, Ezra Jampole, and Maurizio Gobbato February 2018\n  https://lfestorage.s3.us-east-2.amazonaws.com/images/2017_09_19_Puebla_Mexico/pdfs/MexicoCity_EERI_LFEReport_M7.1PueblaMexicoEarthquake.pdf\n- Earthquake in Central Mexico kills scores, topples buildings | CNN [相关度 8]\n  # Story highlights NEW: 22 bodies were found in the debris of a school, president says Strong earthquake comes on anniversary of devastating 1985 quake Rescuers searched for survivors through the night after Tuesday’s powerful earthquake shook Mexico City and surrounding states\n  https://www.cnn.com/2017/09/19/americas/mexico-earthquake\n- Mexico City Airport Reopens Hours After 7.1 Earthquake | Fortune [相关度 8]\n  Mexico’s busiest international airport reopened at 4 p.m. CDT after closing for several hours following a powerful 7.1 earthquake in the central Mexican state of Puebla, southeast of Mexico City, that damaged buildings and killed at least 119 people, according to the Associated P\n  https://fortune.com/2017/09/19/mexico-city-airport-earthquake-reopens",
+      "raw": {
+        "query": "墨西哥普埃布拉州 M7.1 earthquake 2017 Mexico Puebla earthquake M7.1 tsunami casualties",
+        "follow_up_questions": null,
+        "answer": null,
+        "images": [],
+        "results": [
+          {
+            "url": "https://watchers.news/2017/09/19/puebla-mexico-earthquake-september-19-2017",
+            "title": "Extremely dangerous M7.1 earthquake hits Puebla, Mexico - more than 300 killed - The Watchers",
+            "score": 0.7480883073713662,
+            "content": "# Extremely dangerous M7.1 earthquake hits Puebla, Mexico – more than 300 killed\npuebla-mexico-earthquake-september-19-2017\n\nImage credit: USGS\n\nA major earthquake registered by the USGS as M7.1 hit Puebla, Mexico at 18:14 UTC (13:14 local time) on September 19, 2017. The agency is reporting a depth of 51 km (31.7 miles). EMSC is reporting M7.1 at a depth of 30 km (18.6 miles).\n\nThis earthquake comes just 12 days after major M8.1 quake near the coast of Chiapas, Mexico and on the anniversary of the devastating 1985 M8.0 Michoacan earthquake, which caused extensive damage to Mexico City and the surrounding region. The 1985 earthquake caused between 5 000 and 45 000 deaths (found and missing). However, the most commonly cited figures are around 10 000. [...] A red alert was issued for economic losses. Extensive damage is probable and the disaster is likely widespread. Estimated economic losses are less than 1% of GDP of Mexico. Past events with this alert level have required a national or international level response.\n\nOverall, the population in this region resides in structures that are a mix of vulnerable and earthquake resistant construction. The predominant vulnerable building types are adobe block with concrete bond beam and mud wall construction.\n\nRecent earthquakes in this area have caused secondary hazards such as tsunamis and landslides that might have contributed to losses.\n\n## Estimated population exposure to earthquake shaking\n\nMexico earthquake September 11, 2017 - Estimated population exposure [...] \n## Updates\n### September 20\n06:49 UTC\n\nAccording to 2017 Earthquake Impact Database (source), the death toll now stands at 248 (Mexico City 117, Puebla 43, Morelos 72, Oaxaca 1, Guerrero 3). At least 731 people were injured and 45 buildings collapsed.\n\nThe death toll is expected to rise.\n\n### September 22\n\n09:41 UTC\n\nAccording to EID, the death toll has risen to 308 and the number of injured to 1 192.\n\n## Multimedia\n\nM7.1 earthquake hits Mexico – September 19, 2017\n\n## Seismotectonics of Mexico\n\nLocated atop three of the large tectonic plates, Mexico is one of the world's most seismically active regions. The relative motion of these crustal plates causes frequent earthquakes and occasional volcanic eruptions. Most of the Mexican landmass is on the westward moving North American plate.",
+            "raw_content": null,
+            "id": "bb8b3d-01",
+            "_relevance_score": 14
+          },
+          {
+            "url": "https://www.artemis.bm/news/2017/09/20/mexico-city-hit-by-deadly-m7-1-quake-causes-significant-property-damage",
+            "title": "Mexico City hit by deadly M7.1 quake, causes significant property damage - Artemis.bm",
+            "score": 0.6492755507662418,
+            "content": "# Mexico City hit by deadly M7.1 quake, causes significant property damage\n* 20th September 2017 - Author: Artemis\nShare\n\nMexico has been hit by another major earthquake yesterday. The magnitude 7.1 temblor struck at 18:14:39 UTC (13:14 local) on Tuesday 19th September, with the epicentre near Atencingo in Puebla state, 75 miles from Mexico City. Extensive damage has been reported to buildings and the death toll stands at over 200 this morning.  \n   \n The earthquake will result in insurance and reinsurance claims given the region it has impacted includes the capital city of Mexico. However, this earthquake at M7.1 is not sufficiently high on the magnitude scale to trouble the IBRD / FONDEN 2017 catastrophe bond.\n\nMexico M7.1 earthquake\n\nMexico M7.1 earthquake location map from the BBC [...] \n\nBuildings have been reported toppled in Mexico City and other towns in the region, pictures and video footage show significant structural damage in the capital.\n\nAs of 08:00 UTC the latest reports suggest there have been 216 deaths due to the earthquake, a number which is likely to rise further.\n\nThe earthquake struck at a depth of 51km with shaking reported for a number of minutes. The geology of the region means shaking from quakes can be severe and in this case there has been a sideways motion that tore some buildings to the ground. [...] The BBC reports that 86 of the deaths are from Mexico City itself, with 71 people killed in Morelos state to the south of the capital, 43 reported dead in Puebla state, 12 in Mexico State, 3 in Guerrero and 1 in Oaxaca.\n\nIn Mexico City alone there are reports of over 44 locations where buildings have either collapsed or been badly damaged, including a school where the tragic deaths of at least 20 children have been reported, a six storey apartment block, a supermarket and a factory.\n\nThe recently issued FONDEN 2017 catastrophe bond, that provides the Mexico government with a $360 million source of earthquake and named storm disaster insurance protection, is likely safe from this quake event.",
+            "raw_content": null,
+            "id": "15dd2f-05",
+            "_relevance_score": 13
+          },
+          {
+            "url": "https://www.cnbc.com/2017/09/19/southern-mexico-hit-by-powerful-7-point-4-magnitude-earthquake.html",
+            "title": "Mexico hit by powerful 7.1 magnitude earthquake, killing more than 225",
+            "content": "Morelos Gov. Graco Ramirez reported on Twitter that at least 42 people had died in his state south of Mexico City.\n\nAt least 11 others died in Puebla state, according to Francisco Sanchez, spokesman for the state's Interior Department.\n\nGov. Alfredo del Mazo said at least eight had died in the State of Mexico, which also borders the capital.\n\nThere were no immediate official reports of deaths in the capital, but journalists witnessed some people who had apparently died.\n\nRescue workers rushed to the site of damaged or collapsed buildings in the capital, and reporters saw onlookers cheer as a woman was pulled from the rubble.  \nTranslated tweet: \"Terrible scene of building collapsing after the earthquake\"\n\nTweet of Mexico during earthquake\n\nTweet shows collapsed store in Mexico City [...] The quake caused buildings to sway sickeningly in Mexico City and sent people throughout the city fleeing from homes and offices, and many people remained in the streets for hours, fearful of returning to the structures.\n\nAlarms blared and traffic stopped around the Angel of Independence monument on the iconic Reforma Avenue.\n\nElectricity and cellphone service was interrupted in many areas and traffic was snarled as signal lights went dark.\n\nThe U.S. Geological Survey said the magnitude 7.1 hit at 1:14 p.m. (2:15 p.m. EDT) and it was centered near the Puebla state town of Raboso, about 76 miles (123 kilometers) southeast of Mexico City.\n\nPuebla Gov. Tony Gali tweeted that there had been damaged buildings in the city of Cholula including collapsed church steeples. [...] There have been 19 earthquakes of magnitude 6.5 or larger within 250 kilometers of Tuesday's quake in the past century, Earle said.\n\nEarth usually has about 15 to 20 earthquakes this size or larger each year, Earle said.\n\nInitial calculations show that more than 30 million people would have felt moderate shaking from Tuesday's quake. The US Geological Survey predicts \"significant casualty and damage are likely and the disaster is potentially widespread.\"\n\n—Reuters and CNBC's Michael Sheetz contributed to this report",
+            "score": 0.6356541431623874,
+            "raw_content": null,
+            "id": "f298ea-06",
+            "_relevance_score": 13
+          },
+          {
+            "url": "https://www.unocha.org/publications/report/mexico/mexico-earthquake-humanitarian-snapshot-20-sep-2017",
+            "title": "Mexico: Earthquake Humanitarian Snapshot (as of 20 Sep 2017) | OCHA",
+            "content": "# Mexico: Earthquake Humanitarian Snapshot (as of 20 Sep 2017)\nOVERVIEW\n\nA 7.1 magnitude earthquake struck near Mexico City on 19 September, causing damage and loss of life throughout Mexico City and the state of Morelos and Puebla.\n\nNational Civil Protection Protocols and the National Emergencies Committee have been activated. Urban search and rescue activities are still underway.\n\nFACTS AND FIGURES\n\n217 DEATHS ACCROSS ALL AFFECTED TERRITORIES\n\n23 AFTERSHOCKS HAVE BEEN REPORTED AS OF 5:00AM ON 20 SEPTEMBER\n\nAT LEAST 45 BUILDINGS COLLAPSED  \nAssessments on the number of collapsed buildings in other states are ongoing. After Mexico City, the most affected states are Morelos and Puebla.\n\n500 MEXICAN RED CROSS VOLUNTEERS ARE SUPPORTING RESPONSE ACTIVITIES.\n\nINITIAL RESPONSE [...] \n\n39 DAMAGED HEALTH FACILITIES throughout Mexico City as well as the states of Guerrero, Michoacán, Mexico State, Morelos, Puebla and Tlaxcala, but health services remain largely unaffected. Seven facilities suffered mild damage, 26 suffered moderate damage and six suffered grave damage. Of the 39 affected facilities, 30 are considered to be partially or completely operational.\n\n3.8 MILLION PEOPLE WITHOUT ELECTRICITY  \nPower was cut according to the national electricity company, CFE. Mobile phone signals were down across large parts of the country. 40% of the City of Mexico and 60% of the State of Morelos have no electricity although special measures have been taken to restore as soon as possible.",
+            "score": 0.5910860135427572,
+            "raw_content": null,
+            "id": "a9dac6-09",
+            "_relevance_score": 9
+          },
+          {
+            "url": "https://www.usgs.gov/news/featured-story/magnitude-71-earthquake-mexico",
+            "title": "Magnitude 7.1 Earthquake in Mexico | U.S. Geological Survey",
+            "content": "# Magnitude 7.1 Earthquake in Mexico\n## The USGS has up-to-date details on the September 19, 2017 event.\nOffice of CommunicationsSeptember 19, 2017\n\nThe USGS has up-to-date details on the September 19, 2017 event.\n\nA magnitude 7.1earthquake struck the Puebla area of Mexico on September 19, 2017 at 1:14pm local time (18:14UTC).\n\nVisit the USGS event page for more information. For estimates of casualties and damage, visit the USGS Prompt Assessment of Global Earthquakes for Response (PAGER) website.\n\nIf you felt this earthquake, report your experience on the “USGS Did You Feel It?” website for this event.\n\nThe USGS operates a 24/7 National Earthquake Information Center in Colorado that can be reached for more information at 303-273-8500. [...] Learn more about the USGS Earthquake Hazards Program.",
+            "score": 0.5794180452155633,
+            "raw_content": null,
+            "id": "d5226c-10",
+            "_relevance_score": 9
+          },
+          {
+            "url": "https://lfestorage.s3.us-east-2.amazonaws.com/images/2017_09_19_Puebla_Mexico/pdfs/MexicoCity_EERI_LFEReport_M7.1PueblaMexicoEarthquake.pdf",
+            "title": "M7.1 Puebla, Mexico Earthquake on September 19, 2017 - AWS",
+            "content": "EERI Earthquake Reconnaissance Team Report: M7.1 Puebla, Mexico Earthquake on September 19, 2017 Page 1 EERI Earthquake Reconnaissance Team Report: M7.1 Puebla, Mexico Earthquake on September 19, 2017 Deborah Weiser, Jeffrey Hunt, Ezra Jampole, and Maurizio Gobbato February 2018 A product of the EERI Learning From Earthquakes Program EERI / Ezra Jampole EERI Earthquake Reconnaissance Team Report: M7.1 Puebla, Mexico Earthquake on September 19, 2017 Page 2 1. RECONNAISSANCE TEAM OVERVIEW On September 19, 2017, a 48-km deep, magnitude 7.1 earthquake occurred near Ayutla, Puebla, Mexico. Two weeks after the earthquake, a multidisciplinary team, representing three different companies in partnership with EERI, travelled to Mexico City to study the impacts of the earthquake. [...] Assess both damaged and undamaged structures, and 5. Collect at least 700 data points. 2. SEISMICITY 2.1. Seismicity and Geotechnical Setting The Mw 7.1 Puebla, Mexico Earthquake of 19 September 2017 (18:14:38 UTC) was located at a depth of 48 km with epicentral coordinates 18.550°N, 98.489°W – approximately 1 km west of Ayutla in central Mexico (USGS, 2017). The epicenter was located approximately 150 km southeast of Mexico City. The earthquake occurred as a result of normal faulting near the plate boundary of the Cocos Plate and the North American Plate. The USGS indicates that the earthquake was likely an intraplate event within the Cocos plate because of the location, depth, and normal faulting mechanism (USGS, 2017). [...] Many of the observed damage states and failure modes are well known in the field earthquake engineering for vulnerable building construction such as URM infill buildings and non-ductile concrete. However, the extent of damage caused by the Puebla earthquake surprised many officials in Mexico considering that they had been planning for an event similar to the 1985 earthquake, which was higher magnitude and father away. The rigorous data collection method of the reconnaissance team of observing all buildings within a cluster around a recording station was developed to capture the performance of both damaged and undamaged structures of all heights and construction types. The observations can then be tied to reliable seismic intensity measures from the ground motion recordings.",
+            "score": 0.538656090373101,
+            "raw_content": null,
+            "id": "d15f17-15",
+            "_relevance_score": 9
+          },
+          {
+            "url": "https://www.cnn.com/2017/09/19/americas/mexico-earthquake",
+            "title": "Earthquake in Central Mexico kills scores, topples buildings | CNN",
+            "content": "# Story highlights\nNEW: 22 bodies were found in the debris of a school, president says\n\nStrong earthquake comes on anniversary of devastating 1985 quake\n\nRescuers searched for survivors through the night after Tuesday’s powerful earthquake shook Mexico City and surrounding states, killing scores and leaving many trapped under collapsed buildings.\n\nAt least 216 people died in Mexico City – the country’s capital – and in the states of Puebla, Mexico and Morelos, officials said. Previously, authorities had said that as many as 248 people had died. The death toll was later revised. [...] The epicenter of the 7.1-magnitude earthquake was 2.8 miles (4.5 kilometers) east-northeast of San Juan Raboso and 34.1 miles (55 km) south-southwest of the city of Puebla, in Puebla state, according to the US Geological Survey.\n\nPresident Enrique Peña Nieto said 22 bodies were found in the debris of an elementary school in Mexico City that collapsed due to the earthquake. At least 30 children were still missing Tuesday night, he said.\n\n“We are facing a new national emergency,” Peña Nieto told citizens earlier on his first address following the earthquake.\n\nTuesday’s earthquake came more than one week after a magnitude-8.1 earthquake struck off the southern coast of the country, killing at least 90, according to the governor of the hard-hit state of Oaxaca. [...] CNN\n\nRescuers work survivors amid the rubble of a collapsed building after a powerful quake in Mexico City on September 19, 2017. A powerful earthquake shook Mexico City on Tuesday, causing panic among the megalopolis' 20 million inhabitants on the 32nd anniversary of a devastating 1985 quake. The US Geological Survey put the quake's magnitude at 7.1 while Mexico's Seismological Institute said it measured 6.8 on its scale. The institute said the quake's epicenter was seven kilometers west of Chiautla de Tapia, in the neighboring state of Puebla.  / AFP PHOTO / Alfredo ESTRELLA        (Photo credit should read ALFREDO ESTRELLA/AFP/Getty Images)",
+            "score": 0.5933577885775678,
+            "raw_content": null,
+            "id": "a5f1f1-08",
+            "_relevance_score": 8
+          },
+          {
+            "url": "https://fortune.com/2017/09/19/mexico-city-airport-earthquake-reopens",
+            "title": "Mexico City Airport Reopens Hours After 7.1 Earthquake | Fortune",
+            "score": 0.5723085248319453,
+            "content": "Mexico’s busiest international airport reopened at 4 p.m. CDT after closing for several hours following a powerful 7.1 earthquake in the central Mexican state of Puebla, southeast of Mexico City, that damaged buildings and killed at least 119 people, according to the Associated Press. The death toll is expected to rise.\n\nWhile Aeropuerto Internacional de la Ciudad de México, or AICM, has since resumed service, dozens of flights operated by Aeroméxico, Copa, Delta, and WestJet have been canceled or delayed. AICM said 180 flights on their way in and out of the Mexico City airport were affected by the temporary closure. Officials are working on affected areas in the terminals but noted on Twitter that this was not a safety risk to travelers. [...] The earthquake in Puebla had a preliminary magnitude of 7.1, according to U.S. Geological Survey. The earthquake occurred on the anniversary of the devastating 8.0-magnitude earthquake in 1985 that caused extensive damage to Mexico City and the surrounding region. It also follows a 8.1-magnitude earthquake offshore Chiapas, in southern Mexico, that hit Sept. 7.",
+            "raw_content": null,
+            "id": "6f1254-11",
+            "_relevance_score": 8
+          }
+        ],
+        "response_time": 2.3,
+        "request_id": "9dd907ef-db10-459a-ade1-1c5b94ef2b7d"
+      },
+      "query_used": "墨西哥普埃布拉州 M7.1 earthquake 2017 Mexico Puebla earthquake M7.1 tsunami casualties",
+      "topic": "general",
+      "relevance_note": "（已按事件相关度过滤：16 → 8 条）",
+      "filtered_count": 8,
+      "raw_count": 16,
+      "china_domestic": false
+    },
+    "pager": {
+      "ok": true,
+      "text": "USGS/PAGER（官方快速评估）摘录：M 7.1 - 1 km S of Matzaco, Mexico（M7.1，2017-09-19T18:14:38Z）\n说明：PAGER 为快速估计，可能随模型与数据更新而变化；适合作为新闻叙事与背景约束的官方基准之一。",
+      "event": {
+        "title": "M 7.1 - 1 km S of Matzaco, Mexico",
+        "place": "1 km S of Matzaco, Mexico",
+        "time_utc": "2017-09-19T18:14:38Z",
+        "magnitude": 7.1,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us2000ar20",
+        "detail_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us2000ar20&format=geojson"
+      },
+      "pager": {
+        "alertlevel": "",
+        "estimated_fatalities": null,
+        "estimated_economic_losses": null,
+        "exposures": null,
+        "source": "usgs_pager_product"
+      },
+      "has_pager": true,
+      "query": {
+        "format": "geojson",
+        "latitude": 18.55,
+        "longitude": -98.49,
+        "maxradiuskm": 150.0,
+        "starttime": "2017-09-19T00:00:00Z",
+        "endtime": "2017-09-22T23:59:59Z",
+        "orderby": "magnitude",
+        "limit": 25,
+        "minmagnitude": 6.6
+      },
+      "source": "usgs_event_api",
+      "domestic_china": false
+    },
+    "tri": {
+      "ok": false,
+      "disabled": true,
+      "ablation": "tri_checker",
+      "text": "消融条件：未执行三方对齐与置信度评估。",
+      "error": "ablation_disabled"
+    }
+  }
+}

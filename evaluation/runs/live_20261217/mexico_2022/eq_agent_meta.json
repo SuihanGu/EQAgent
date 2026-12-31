@@ -1,0 +1,254 @@
+{
+  "ran_at": "2026-12-30T10:11:54",
+  "elapsed_s": 117.89,
+  "raw": {
+    "ablation": {
+      "disabled_sources": [],
+      "use_tri_checker": false
+    },
+    "region": {
+      "is_domestic_china": false,
+      "reason": "wiki_mode=global"
+    },
+    "wiki": {
+      "ok": true,
+      "scope": "country_matched",
+      "source_title": "USGS ComCat (local)",
+      "text": "数据源：USGS ComCat（本地缓存）\n范围模式：country_matched\n2022-09-19 18:05:08 | M7.6 | 35 km SSW of Aguililla, Mexico\n2003-01-22 02:06:34 | M7.6 | 16 km SSW of Cuyutlán, Mexico\n1985-09-21 01:37:13 | M7.6 | 7 km N of Pantla, Mexico\n1979-03-14 11:07:16 | M7.6 | 12 km SSE of Vallecitos de Zaragoza, Mexico\n1957-07-28 08:40:12 | M7.6 | 8 km ENE of Apantla, Mexico\n1941-04-15 19:09:56 | M7.6 | 21 km ESE of Coalcomán de Vázquez Pallares, Mexico\n1931-01-15 01:50:48 | M7.6 | 5 km SSW of San Miguel Suchixtepec, Mexico\n1911-06-07 11:02:49 | M7.6 | 19 km W of Arteaga, Mexico",
+      "rows": [
+        {
+          "date": "2022-09-19 18:05:08",
+          "magnitude": 7.6,
+          "deaths": "—",
+          "location": "35 km SSW of Aguililla, Mexico",
+          "notes_excerpt": "mww · 深度 26.943km"
+        },
+        {
+          "date": "2003-01-22 02:06:34",
+          "magnitude": 7.6,
+          "deaths": "—",
+          "location": "16 km SSW of Cuyutlán, Mexico",
+          "notes_excerpt": "mwb · 深度 24km"
+        },
+        {
+          "date": "1985-09-21 01:37:13",
+          "magnitude": 7.6,
+          "deaths": "—",
+          "location": "7 km N of Pantla, Mexico",
+          "notes_excerpt": "mw · 深度 30.8km"
+        },
+        {
+          "date": "1979-03-14 11:07:16",
+          "magnitude": 7.6,
+          "deaths": "—",
+          "location": "12 km SSE of Vallecitos de Zaragoza, Mexico",
+          "notes_excerpt": "ms · 深度 49km"
+        },
+        {
+          "date": "1957-07-28 08:40:12",
+          "magnitude": 7.6,
+          "deaths": "—",
+          "location": "8 km ENE of Apantla, Mexico",
+          "notes_excerpt": "mw · 深度 37.8km"
+        },
+        {
+          "date": "1941-04-15 19:09:56",
+          "magnitude": 7.6,
+          "deaths": "—",
+          "location": "21 km ESE of Coalcomán de Vázquez Pallares, Mexico",
+          "notes_excerpt": "mw · 深度 30km"
+        },
+        {
+          "date": "1931-01-15 01:50:48",
+          "magnitude": 7.6,
+          "deaths": "—",
+          "location": "5 km SSW of San Miguel Suchixtepec, Mexico",
+          "notes_excerpt": "mw · 深度 35km"
+        },
+        {
+          "date": "1911-06-07 11:02:49",
+          "magnitude": 7.6,
+          "deaths": "—",
+          "location": "19 km W of Arteaga, Mexico",
+          "notes_excerpt": "mw · 深度 30km"
+        }
+      ],
+      "llm_notes": null
+    },
+    "building": {
+      "ok": true,
+      "text": "OpenStreetMap 建筑要素（way/relation，center+tags）共 268 个，查询圆半径内 building=* 标签占比见下。\nbuilding 标签 Top：yes 268（100.0%）\n说明：OSM 为众包数据，覆盖与标签完整度因地而异；宜与新闻报道中的破坏描述对照叙事一致性，而非直接等同工程调查。",
+      "n": 268,
+      "counts": {
+        "yes": 268
+      },
+      "percentages": {
+        "yes": 100.0
+      },
+      "building_tag_top": [
+        [
+          "yes",
+          268
+        ]
+      ],
+      "building_material_top": [],
+      "building_levels_tagged": 0,
+      "building_levels_mean": null,
+      "bbox": {
+        "south": 18.234774774774774,
+        "west": -103.19744286079933,
+        "north": 18.685225225225228,
+        "east": -102.72255713920066
+      },
+      "overpass_url": "https://overpass-api.de/api/interpreter",
+      "overpass_tried": [
+        {
+          "url": "https://overpass.openstreetmap.fr/api/interpreter",
+          "attempt": 0,
+          "ok": false,
+          "error": "HTTPSConnectionPool(host='overpass.openstreetmap.fr', port=443): Max retries exceeded with url: /api/interpreter (Caused by ConnectTimeoutError(<HTTPSConnection(host='overpass.openstreetmap.fr', port=443) at 0x1a08d2e7830>, 'Connection to overpass.openstreetmap.fr timed out. (connect timeout=240)'))"
+        },
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "attempt": 0,
+          "ok": true
+        }
+      ],
+      "source": "openstreetmap_overpass",
+      "selected_source": "osm",
+      "local_fallback_note": "本地 CSV 无覆盖，已自动使用 OSM（半径 25.0 km）"
+    },
+    "news": {
+      "ok": true,
+      "text": "- Very strong M7.6 earthquake hits Colima-Michoacan bordered region, hazardous tsunami waves possible, Mexico - The Watchers [相关度 14]\n  # Very strong M7.6 earthquake hits Colima-Michoacan bordered region, hazardous tsunami waves possible, Mexico The epicenter was located about 37.2 km (23.1 miles) SE of Aquila (population 1 740), 46.7 km (29 miles) SSW of Coalcomán de Vázquez Pallares (population 10 784), 90 km (\n  https://watchers.news/2022/09/19/very-strong-m7-6-earthquake-hits-colima-michoacan-bordered-region-hazardous-tsunami-waves-possible-mexico\n- A magnitude 7.6 earthquake in Mexico kills at least 1, triggers tsunami warning : NPR [相关度 14]\n  # A 7.6 magnitude earthquake shakes Mexico on the anniversary of two previous quakes People gather outside after a magnitude 7.6 earthquake was felt in Mexico City on Monday, Sept. 19. The quake hit at 1:05 p.m. local time, according to the U.S. Geologic Survey, which said the qu\n  https://www.npr.org/2022/09/19/1123941244/mexico-earthquake-michoacan-colima-damage\n- Earthquake rocks Mexico on ‘cursed’ anniversary | Earthquakes News | Al Jazeera [相关度 14]\n  # Earthquake rocks Mexico on ‘cursed’ anniversary Earthquake hits western Mexico on the anniversary of two previous quakes that left the country reeling in 1985 and 2017. People attending an event to honor the children who died in the Enrique Rebsamen school during an earthquake\n  https://www.aljazeera.com/news/2022/9/19/at-least-one-dead-as-powerful-earthquake-rocks-mexico\n- Terremoto de magnitude 7,6 atinge o México; há risco de tsunami | G1 [相关度 14]\n  Pular para o conteúdo # Terremoto de magnitude 7,6 atinge o México; há risco de tsunami ## Na Cidade do México, que fica a aproximadamente 440 km do epicentro, prédios tremeram e as pessoas correram para as ruas. Por g1 Terremoto atinge o México Terremoto atinge o México\n  https://g1.globo.com/mundo/noticia/2022/09/19/terremoto-de-magnitude-75-atinge-o-mexico.ghtml\n- 7.6 Mexico earthquake: A look at destruction, shaking caused by deadly quake near Michoacán | ABC7 [相关度 13]\n  # 7.6 Mexico earthquake: A look at destruction, shaking caused by deadly quake near Michoacán / ABC7 We're getting a look at some of the damage after a large earthquake shook parts of Mexico on the anniversary of two other major quakes. The magnitude 7.6 quake hit Monday and kill\n  https://www.youtube.com/watch?v=teHp4687NhA\n- USGS Earthquakes on X: \"A M7.6 earthquake occurred in Mexico today at 1:05 pm local time near the Colima-Michoacan border re…\" [相关度 13]\n  # USGS Earthquakes on X: \"A M7.6 earthquake occurred in Mexico today at 1:05 pm local time near the Colima-Michoacan border re…\" A M7.6 earthquake occurred in Mexico today at 1:05 pm local time near the Colima-Michoacan border region. Today, September 19th, is also the anniversa\n  https://x.com/USGS_Quakes/status/1571958520668364800\n- 7.6-magnitude earthquake shakes Mexico on anniversary of 2 deadly quakes; at least 1 person dead [相关度 10]\n  The Associated Press MEXICO CITY — A magnitude 7.6 earthquake shook Mexico’s central Pacific coast on Monday, killing at least one person and setting off a seismic alarm in the rattled capital on the anniversary of two earlier devastating quakes. There were no immediate reports\n  https://www.nbcnews.com/news/world/76-magnitude-earthquake-shakes-mexicos-pacific-coast-anniversary-2-dea-rcna48421\n- Mexico earthquake: 1 killed after 7.6-magnitude quake strikes near Pacific coast in the state of Michoacan, officials say - ABC7 Los Angeles [相关度 10]\n  # At least 1 dead after 7.6-magnitude earthquake strikes Mexico's Pacific coast, officials say Alarms for the new quake came less than an hour after a quake alarms warbled in a nationwide earthquake simulation. At least 1 dead after 7.6-magnitude earthquake strikes Mexico KABC l\n  https://abc7.com/post/mexico-earthquake-la-placita-de-morelos-us-geological-survey/12240790",
+      "raw": {
+        "query": "墨西哥米却肯州 M7.6 earthquake 2022 Mexico Michoacan earthquake M7.6 tsunami casualties",
+        "follow_up_questions": null,
+        "answer": null,
+        "images": [],
+        "results": [
+          {
+            "url": "https://watchers.news/2022/09/19/very-strong-m7-6-earthquake-hits-colima-michoacan-bordered-region-hazardous-tsunami-waves-possible-mexico",
+            "title": "Very strong M7.6 earthquake hits Colima-Michoacan bordered region, hazardous tsunami waves possible, Mexico - The Watchers",
+            "content": "# Very strong M7.6 earthquake hits Colima-Michoacan bordered region, hazardous tsunami waves possible, Mexico\nThe epicenter was located about 37.2 km (23.1 miles) SE of Aquila (population 1 740), 46.7 km (29 miles) SSW of Coalcomán de Vázquez Pallares (population 10 784), 90 km (55.9 miles) SE of Tecoman (population 85 689) and 110.3 km (68.5 miles) SSE of Colima (population 137 383), Mexico.\n\n66 000 people are estimated to have felt very strong shaking, 756 000 strong, and 1 699 000 moderate.\n\nBased on the preliminary earthquake parameters, hazardous tsunami waves are possible for coasts located within 300 km (186 miles) of the earthquake epicenter, PTWC said.\n\nLandslides triggered by this earthquake are estimated to be significant in number and (or) spatial extent.\n\nLiquefaction triggered is estimated to be limited.\n\nm7-6 mexico earthquake september 19 2022 bg\n\nImage credit: TW/SAM, Google [...] \n\nm7-6 mexico earthquake september 19 2022 bgz\n\nImage credit: TW/SAM, Google\n\nThe USGS issued a Yellow alert for shaking-related fatalities and economic losses. Some casualties and damage are possible and the impact should be relatively localized. Past yellow alerts have required a local or regional level response.\n\nOverall, the population in this region resides in structures that are a mix of vulnerable and earthquake-resistant construction. The predominant vulnerable building types are mud wall and adobe block with concrete bond beam construction.\n\nRecent earthquakes in this area have caused secondary hazards such as tsunamis and landslides that might have contributed to losses. [...] Two people died in Manzanillo – one was crushed by the facade of a department store while another was found dead at a mall. One person was injured by the falling glass at one of the hospitals, the government said.\n\nVideos on social media showed the roof of the mall collapsed into the top floor, a gym, as people yelled for help, Reuters reported.\n\nAuthorities also reported damage to several hospitals in the western state of Michoacan near the epicenter.\n\nThe quake hit on the anniversary of Mexico’s deadliest recorded earthquake-M8.1 on September 19, 1985-when more than 10 000 people lost their lives.\n\nInterestingly, it also came exactly five years after M7.1 earthquake killed 370 people and caused extensive damage across the center and south of the country in 2017.",
+            "score": 0.7481534925194364,
+            "raw_content": null,
+            "id": "205382-01",
+            "_relevance_score": 14
+          },
+          {
+            "url": "https://www.npr.org/2022/09/19/1123941244/mexico-earthquake-michoacan-colima-damage",
+            "title": "A magnitude 7.6 earthquake in Mexico kills at least 1, triggers tsunami warning : NPR",
+            "content": "# A 7.6 magnitude earthquake shakes Mexico on the anniversary of two previous quakes\nPeople gather outside after a magnitude 7.6 earthquake was felt in Mexico City on Monday, Sept. 19. The quake hit at 1:05 p.m. local time, according to the U.S. Geologic Survey, which said the quake was centered near the boundary of Colima and Michoacan states. Fernando Llano/AP hide caption\n\nPeople gather outside after a magnitude 7.6 earthquake was felt in Mexico City on Monday, Sept. 19. The quake hit at 1:05 p.m. local time, according to the U.S. Geologic Survey, which said the quake was centered near the boundary of Colima and Michoacan states.\n\nFernando Llano/AP [...] \n\nMEXICO CITY — A magnitude 7.6 earthquake shook Mexico's central Pacific coast on Monday, killing at least one person and setting off a seismic alarm in the rattled capital on the anniversary of two earlier devastating quakes.\n\nThere were at least some early reports of damage to buildings from the quake, which hit at 1:05 p.m. local time, according to the U.S. Geologic Survey, which had initially put the magnitude at 7.5.\n\nIt said the quake was centered 37 kilometers (23 miles) southeast of Aquila near the boundary of Colima and Michoacan states and at a depth of 15.1 kilometers (9.4 miles). [...] President Andrés Manuel López Obrador said via Twitter that the secretary of the navy told him one person was killed in the port city of Manzanillo, Colima when a wall at a mall collapsed.\n\nIn Coalcoman, Michoacan, near the quake's epicenter, buildings were damaged, but there were not immediate reports of injuries.\n\n\"It started slowly and then was really strong and continued and continued until it started to relent,\" said 16-year-old Carla Cárdenas, a resident of Coalcoman. Cárdenas ran out of her family's hotel and waited with neighbors.\n\nShe said the hotel and some homes along the street displayed cracks in walls and segments of facades and roofs had broken off.",
+            "score": 0.7124382433895255,
+            "raw_content": null,
+            "id": "e38488-04",
+            "_relevance_score": 14
+          },
+          {
+            "url": "https://www.aljazeera.com/news/2022/9/19/at-least-one-dead-as-powerful-earthquake-rocks-mexico",
+            "title": "Earthquake rocks Mexico on ‘cursed’ anniversary | Earthquakes News | Al Jazeera",
+            "content": "# Earthquake rocks Mexico on ‘cursed’ anniversary\nEarthquake hits western Mexico on the anniversary of two previous quakes that left the country reeling in 1985 and 2017.\n\nPeople attending an event to honor the children who died in the Enrique Rebsamen school during an earthquake in 2017, react as another earthquake is felt in Mexico City\n\nA powerful magnitude 7.6 earthquake has struck western Mexico, killing at least one person and causing panic in the country’s capital on the anniversary of two previous quakes.\n\nThe earthquake hit shortly after 1pm local time (16:00 GMT) on Monday and was centred in the border area between the states of Michoacan and Colima at a depth of about 15km (9 miles), according to the US Geological Survey (USGS).\n\n## Recommended Stories\n\nlist of 3 items [...] The Mexican government said one person was killed in the Pacific port of Manzanillo when a department store roof collapsed on them, while regional officials reported damage to several hospitals in Michoacan, adding that one person was injured by falling glass at one of the hospitals.\n\nMexico City Mayor Claudia Sheinbaum said there were no immediate reports of damage in the capital after the earthquake, which rumbled through Mexico on the same day that major quakes battered the country in 1985 and 2017.\n\nReporting from Mexico City, Al Jazeera’s John Holman said many in Mexico viewed the timing of Monday’s quake as “really bizarre”. [...] \n## Drill turns to reality\n“I thought I would have a heart attack,” said Gabriela Ramirez, 58, one of the many residents across the city who rushed out into the streets.\n\nIn Coalcoman, Michoacan – near the epicentre – pictures seen by the Reuters news agency showed shingles knocked off homes and building walls cracked by the force of the quake.\n\nThe US Pacific Tsunami Warning Center issued warnings for sections of Mexico’s west coast, saying hazardous waves were possible within 300km (186 miles) of the quake’s epicentre.\n\nMexico’s National Civil Defense agency did not put out a similar warning, saying it does not expect to see a variation in sea levels.",
+            "score": 0.5703835629626774,
+            "raw_content": null,
+            "id": "55e282-13",
+            "_relevance_score": 14
+          },
+          {
+            "url": "https://g1.globo.com/mundo/noticia/2022/09/19/terremoto-de-magnitude-75-atinge-o-mexico.ghtml",
+            "title": "Terremoto de magnitude 7,6 atinge o México; há risco de tsunami | G1",
+            "content": "Pular para o conteúdo\n\n  \n\n# Terremoto de magnitude 7,6 atinge o México; há risco de tsunami\n\n## Na Cidade do México, que fica a aproximadamente 440 km do epicentro, prédios tremeram e as pessoas correram para as ruas.\n\nPor g1\n\nTerremoto atinge o México\n\nTerremoto atinge o México\n\nUm terremoto de magnitude 7,6 atingiu a costa oeste do México nesta segunda-feira (19) e danificou prédios, causou cortes de energia e fez com que moradores da Cidade do México tivessem que ir às ruas por segurança.\n\nO Sistema de Alerta de Tsunami dos EUA disse que há possibilidade de um tsunami perto da costa de Michoacán, no Oceano Pacífico, com risco de ondas de 1 a 3 metros de altura.\n* Compartilhe esta reportagem pelo WhatsApp\n* Compartilhe esta reportagem pelo Telegram [...] \n1 de 9 Mulher conforta paciente retirado de hospital após terremoto, na Cidade do México — Foto: Claudia Daut/Reuters\n\nMulher conforta paciente retirado de hospital após terremoto, na Cidade do México — Foto: Claudia Daut/Reuters\n\nO tremor atingiu a costa oeste do país, na região de divisa dos estados de Michoacán e Colima, pouco depois das 13h no horário local (15h em Brasília). O terremoto foi a uma profundidade de cerca de 15 km. O registro foi feito pelo Serviço Geológico dos EUA. O serviço europeu marcou a mesma magnitude.\n\nO presidente Andrés Manuel López Obrador disse em um discurso em vídeo que uma pessoa morreu no porto de Manzanillo, no Pacífico, depois que um muro de uma loja caiu. [...] 2 de 9 Moradores da Cidade do México aguardam do lado de fora de suas casas após alerta de terremoto — Foto: REUTERS/Henry Romero\n\nMoradores da Cidade do México aguardam do lado de fora de suas casas após alerta de terremoto — Foto: REUTERS/Henry Romero\n\n## Terremoto real após simulação\n\nPor coincidência, neste mesmo dia ocorreu uma simulação de terremoto, apenas algumas horas antes do tremor.\n\nEssa simulação estava marcada para esta segunda-feira porque 19 de setembro é o mesmo dia de outros dois grandes terremotos que atingiram o país, sendo um em 1985 e outro em 2017. Milhares de pessoas morreram no terremoto de 1985 e mais de 350 morreram no terremoto de 2017.\n\n3 de 9 Mapa mostra epicentro do terremoto que atingiu a costa oeste do México — Foto: Reprodução/USGS",
+            "score": 0.5646998973972074,
+            "raw_content": null,
+            "id": "8c0a02-15",
+            "_relevance_score": 14
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=teHp4687NhA",
+            "title": "7.6 Mexico earthquake: A look at destruction, shaking caused by deadly quake near Michoacán | ABC7",
+            "content": "# 7.6 Mexico earthquake: A look at destruction, shaking caused by deadly quake near Michoacán / ABC7\nWe're getting a look at some of the damage after a large earthquake shook parts of Mexico on the anniversary of two other major quakes. The magnitude 7.6 quake hit Monday and killed at least one person, setting off alarms in the capital. The quake was centered on Mexico's central Pacific coast near the town of Aquila near the boundary of Colima and Michoacán states.\n\nMORE:\n- Author: ABC7\n- Channel: \n- Published: 2022-09-20\n- View count: 75,576 views [...] \n\n## Transcript\nGETTING A LOOK AT SOME OF THE DAMAGE AFTER A LARGE EARTHQUAKE SHOOK PARTS OF MEXICO ON THE ANNIVERSARY OF TWO OTHER MAJOR QUAKES. THE MAGNITUDE 7.6 QUAKE HIT YESTERDAY KILLED AT LEAST ONE PERSON AND SET OFF ALARMS IN THE CAPITAL. QUAKE WAS CENTERED ON MEXICO'S CENTRAL PACIFIC COAST NEAR THE TOWN OF AKILA. LOS ANGELES WOMAN WAS THERE VISITING FAMILY WHEN THE QUAKE STRUCK, IT STARTS VERY MILDLY, AND THEN YOU START FEELING IN BENA BEYOND YOU FEEL KIND OF LIKE A WHIPLASH WHEN IT'S ABOUT TO END. AND THAT'S THE SCARIEST FEELING OF ALL BECAUSE IT'S LIKE , OH, MY GOD, IS IT? IS IT HAPPENING ALL OVER AGAIN? EARLIER YESTERDAY, THE MEXICAN PRESIDENT HELD A FLAG RAISING CEREMONY HONORING THE VICTIMS OF THE DEADLY EARTHQUAKES THAT OCCURRED ON THAT DATE. SEPTEMBER 19TH IN 1985 AND 2017. [...] SEISMOLOGISTS SAY THIS IS SIMPLY A COINCIDENCE. AND YESTERDAY'S EARTHQUAKE IS ANOTHER GOOD REMINDER THAT NOW IS THE TIME TO PREPARE, FIND ALL THE INFORMATION YOU NEED ABOUT H",
+            "score": 0.5818104296391713,
+            "raw_content": null,
+            "id": "5893fb-12",
+            "_relevance_score": 13
+          },
+          {
+            "url": "https://x.com/USGS_Quakes/status/1571958520668364800",
+            "title": "USGS Earthquakes on X: \"A M7.6 earthquake occurred in Mexico today at 1:05 pm local time near the Colima-Michoacan border re…\"",
+            "score": 0.5687762497791138,
+            "content": "# USGS Earthquakes on X: \"A M7.6 earthquake occurred in Mexico today at 1:05 pm local time near the Colima-Michoacan border re…\"\n\nA M7.6 earthquake occurred in Mexico today at 1:05 pm local time near the Colima-Michoacan border region. Today, September 19th, is also the anniversary of two other large earthquakes that occurred in Mexico – a M8.0 in 1985 and a M7.1 in 2017.\n\n[Image 1: Alt text: ShakeMap of the 2022-09-19 M7.6 earthquake near the Colima-Michoacan border region in Mexico showing ground motion and shaking intensity.]\n- Author: @USGS_Quakes (USGS Earthquakes)\n- Posted: 2022-09-19T20:24:51+00:00\n- Likes: 439\n- Reposts: 229\n- Replies: 18\n- Quotes: 36\n- Bookmarks: 12\n> Quoting @USGS_Quakes (USGS Earthquakes):\n>\n> Notable quake, preliminary info: M 7.6 - 37 km SE of Aquila, Mexico [...] \n\n# People\n- @USGS_Quakes (USGS Earthquakes) — The magnitude of USGS knowledge, strong. Our intensity, felt globally. Follow for EQ science, news, events & answers. Not staffed 24/7.",
+            "raw_content": null,
+            "id": "6e47fe-14",
+            "_relevance_score": 13
+          },
+          {
+            "url": "https://www.nbcnews.com/news/world/76-magnitude-earthquake-shakes-mexicos-pacific-coast-anniversary-2-dea-rcna48421",
+            "title": "7.6-magnitude earthquake shakes Mexico on anniversary of 2 deadly quakes; at least 1 person dead",
+            "score": 0.6992903249101835,
+            "content": "The Associated Press\n\nMEXICO CITY — A magnitude 7.6 earthquake shook Mexico’s central Pacific coast on Monday, killing at least one person and setting off a seismic alarm in the rattled capital on the anniversary of two earlier devastating quakes.\n\nThere were no immediate reports of significant damage from the quake that hit at 1:05 p.m. local time, according to the U.S. Geologic Survey, which had initially put the magnitude at 7.5.\n\nIt said the quake was centered 23 miles southeast of Aquila near the boundary of Colima and Michoacan states and at a depth of 9.4 miles.\n\nImage: People remain in the street after an earthquake in Mexico City on September 19, 2022. [...] President Andrés Manuel López Obrador said via Twitter that the secretary of the navy told him one person was killed in the port city of Manzanillo, Colima when a wall at a mall collapsed.\n\nMichoacan’s Public Security Department said there were no immediate reports of significant damage in that state beyond some cracks in buildings in the town of Coalcoman.\n\nMexico’s National Civil Defense agency said that based on historic data of tsunamis in Mexico, variations of as much as 32 inches were possible in coastal water levels near the epicenter. The U.S. Tsunami Warning Center said that hazardous tsunami waves were possible for coasts within 186 miles of the epicenter. [...] \n\n# !\n",
+            "raw_content": null,
+            "id": "4fec2d-05",
+            "_relevance_score": 10
+          },
+          {
+            "url": "https://abc7.com/post/mexico-earthquake-la-placita-de-morelos-us-geological-survey/12240790",
+            "title": "Mexico earthquake: 1 killed after 7.6-magnitude quake strikes near Pacific coast in the state of Michoacan, officials say - ABC7 Los Angeles",
+            "content": "# At least 1 dead after 7.6-magnitude earthquake strikes Mexico's Pacific coast, officials say\nAlarms for the new quake came less than an hour after a quake alarms warbled in a nationwide earthquake simulation.\n\nAt least 1 dead after 7.6-magnitude earthquake strikes Mexico\nKABC logo\n\nMEXICO CITY (KABC) -- A magnitude 7.6 earthquake shook Mexico's central Pacific coast on Monday, killing at least one person and setting off a seismic alarm in the rattled capital on the anniversary of two earlier devastating quakes.\n\nThe quake hit around 11:05 a.m. at a depth of about nine miles, according to the U.S. Geologic Survey, which initially put the magnitude at 7.5. The quake was centered about 23 miles southeast of Aquila near the boundary of Colima and Michoacán states. [...] The shaking set off an earthquake alarm in the capital. Alarms for the new quake came less than an hour after a quake alarms warbled in a nationwide earthquake simulation marking major quakes that struck on the same date in 1985 and 2017.\n\nEarthquake expert and seismologist Dr. Lucy Jones discuses massive Mexico earthquake\n\nPresident Andrés Manuel López Obrador said via Twitter that the secretary of the navy told him one person was killed in the port city of Manzanillo, Colima when a wall fell inside a store.\n\nIn Coalcoman, Michoacan, near the quake's epicenter, buildings were damaged, but there were not immediate reports of injuries.\n\nA woman visiting Mexico from Los Angeles spoke with Eyewitness News about her experience, calling it frightening. [...] \"In the hotel, the roof of the parking area boomed and fell to the ground, and there are cracks in the walls on the second floor,\" Cárdenas said.\n\nShe said the town's hospital was seriously damaged, but she had so far not heard of anyone injured.\n\nMexico's National Civil Defense agency said that based on historic data of tsunamis in Mexico, variations of as much as 32 inches were possible in coastal water levels near the epicenter. The U.S. Tsunami Warning Center said that hazardous tsunami waves were possible for coasts within 186 miles of the epicenter.\n\nMexico City Mayor Claudia Sheinbaum tweeted that there were no reports of damage in the capital",
+            "score": 0.6725973092943304,
+            "raw_content": null,
+            "id": "5508a6-07",
+            "_relevance_score": 10
+          }
+        ],
+        "response_time": 2.28,
+        "request_id": "00f416b8-5ede-4761-911f-3a6a50422ae3"
+      },
+      "query_used": "墨西哥米却肯州 M7.6 earthquake 2022 Mexico Michoacan earthquake M7.6 tsunami casualties",
+      "topic": "general",
+      "relevance_note": "（已按事件相关度过滤：16 → 8 条）",
+      "filtered_count": 8,
+      "raw_count": 16,
+      "china_domestic": false
+    },
+    "pager": {
+      "ok": true,
+      "text": "USGS/PAGER（官方快速评估）摘录：M 7.6 - 35 km SSW of Aguililla, Mexico（M7.6，2022-09-19T18:05:08Z）\n- PAGER 警报等级（alertlevel）：yellow\n说明：PAGER 为快速估计，可能随模型与数据更新而变化；适合作为新闻叙事与背景约束的官方基准之一。",
+      "event": {
+        "title": "M 7.6 - 35 km SSW of Aguililla, Mexico",
+        "place": "35 km SSW of Aguililla, Mexico",
+        "time_utc": "2022-09-19T18:05:08Z",
+        "magnitude": 7.6,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000i9bw",
+        "detail_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000i9bw&format=geojson"
+      },
+      "pager": {
+        "alertlevel": "yellow",
+        "estimated_fatalities": null,
+        "estimated_economic_losses": null,
+        "exposures": null,
+        "source": "usgs_pager_product"
+      },
+      "has_pager": true,
+      "query": {
+        "format": "geojson",
+        "latitude": 18.46,
+        "longitude": -102.96,
+        "maxradiuskm": 150.0,
+        "starttime": "2022-09-19T00:00:00Z",
+        "endtime": "2022-09-22T23:59:59Z",
+        "orderby": "magnitude",
+        "limit": 25,
+        "minmagnitude": 7.1
+      },
+      "source": "usgs_event_api",
+      "domestic_china": false
+    },
+    "tri": {
+      "ok": false,
+      "disabled": true,
+      "ablation": "tri_checker",
+      "text": "消融条件：未执行三方对齐与置信度评估。",
+      "error": "ablation_disabled"
+    }
+  }
+}

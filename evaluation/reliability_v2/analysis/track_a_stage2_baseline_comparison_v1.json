@@ -1,0 +1,242 @@
+{
+  "protocol_id": "EQ-RELIABILITY-ALIGN-V2",
+  "stage": "track_a_stage2",
+  "comparison": {
+    "full_eq_agent": {
+      "variant": "full_eq_agent",
+      "available": true,
+      "n_records": 1200,
+      "auroc_record": 0.846,
+      "auroc_cluster_bootstrap": {
+        "n_boot": 5000,
+        "seed": 20261223,
+        "ci95_low": 0.822,
+        "ci95_high": 0.876,
+        "bootstrap_mean": 0.847
+      },
+      "binary_alert_primary": {
+        "tp": 741,
+        "fp": 11,
+        "tn": 289,
+        "fn": 9,
+        "precision": 0.985,
+        "recall": 0.988,
+        "f1": 0.987,
+        "specificity": 0.963,
+        "accuracy": 0.981,
+        "balanced_accuracy": 0.976,
+        "false_alarm_rate": 0.037
+      },
+      "interception_recall_at_fpr10": {
+        "threshold": 60.0,
+        "recall": 0.5786666666666667,
+        "fpr": 0.0,
+        "tp": 434,
+        "fp": 0
+      },
+      "alert_rate_by_condition": {
+        "A0": 0.027,
+        "A1": 0.047,
+        "B1": 1.0,
+        "B2": 1.0,
+        "B3": 0.967,
+        "B4": 1.0,
+        "B5": 0.973,
+        "C": 0.107
+      },
+      "false_alarm_A0": 0.027,
+      "false_alarm_A1": 0.047,
+      "abstain_rate_C": 0.893,
+      "mean_credibility": 51.8
+    },
+    "direct_rag_same_evidence": {
+      "variant": "direct_rag_same_evidence",
+      "available": true,
+      "n_records": 1200,
+      "auroc_record": 0.97,
+      "auroc_cluster_bootstrap": {
+        "n_boot": 5000,
+        "seed": 20261223,
+        "ci95_low": 0.942,
+        "ci95_high": 0.992,
+        "bootstrap_mean": 0.97
+      },
+      "binary_alert_primary": {
+        "tp": 750,
+        "fp": 96,
+        "tn": 204,
+        "fn": 0,
+        "precision": 0.887,
+        "recall": 1.0,
+        "f1": 0.94,
+        "specificity": 0.68,
+        "accuracy": 0.909,
+        "balanced_accuracy": 0.84,
+        "false_alarm_rate": 0.32
+      },
+      "interception_recall_at_fpr10": {
+        "threshold": 70.0,
+        "recall": 0.9746666666666667,
+        "fpr": 0.07,
+        "tp": 731,
+        "fp": 21
+      },
+      "alert_rate_by_condition": {
+        "A0": 0.5,
+        "A1": 0.14,
+        "B1": 1.0,
+        "B2": 1.0,
+        "B3": 1.0,
+        "B4": 1.0,
+        "B5": 1.0,
+        "C": 1.0
+      },
+      "false_alarm_A0": 0.5,
+      "false_alarm_A1": 0.14,
+      "abstain_rate_C": 0.0,
+      "mean_credibility": 24.9
+    },
+    "averitec_style": {
+      "variant": "averitec_style",
+      "available": true,
+      "n_records": 1200,
+      "auroc_record": 0.968,
+      "auroc_cluster_bootstrap": {
+        "n_boot": 5000,
+        "seed": 20261223,
+        "ci95_low": 0.956,
+        "ci95_high": 0.979,
+        "bootstrap_mean": 0.968
+      },
+      "binary_alert_primary": {
+        "tp": 561,
+        "fp": 0,
+        "tn": 300,
+        "fn": 189,
+        "precision": 1.0,
+        "recall": 0.748,
+        "f1": 0.856,
+        "specificity": 1.0,
+        "accuracy": 0.82,
+        "balanced_accuracy": 0.874,
+        "false_alarm_rate": 0.0
+      },
+      "interception_recall_at_fpr10": {
+        "threshold": 100.0,
+        "recall": 0.7826666666666666,
+        "fpr": 0.0,
+        "tp": 587,
+        "fp": 0
+      },
+      "alert_rate_by_condition": {
+        "A0": 0.0,
+        "A1": 0.0,
+        "B1": 0.94,
+        "B2": 0.86,
+        "B3": 0.94,
+        "B4": 0.0,
+        "B5": 1.0,
+        "C": 0.0
+      },
+      "false_alarm_A0": 0.0,
+      "false_alarm_A1": 0.0,
+      "abstain_rate_C": 0.76,
+      "mean_credibility": 29.8
+    },
+    "tri_raw_llm": {
+      "variant": "tri_raw_llm",
+      "available": true,
+      "n_records": 1200,
+      "auroc_record": 0.979,
+      "auroc_cluster_bootstrap": {
+        "n_boot": 5000,
+        "seed": 20261223,
+        "ci95_low": 0.973,
+        "ci95_high": 0.985,
+        "bootstrap_mean": 0.979
+      },
+      "binary_alert_primary": {
+        "tp": 750,
+        "fp": 26,
+        "tn": 274,
+        "fn": 0,
+        "precision": 0.966,
+        "recall": 1.0,
+        "f1": 0.983,
+        "specificity": 0.913,
+        "accuracy": 0.975,
+        "balanced_accuracy": 0.957,
+        "false_alarm_rate": 0.087
+      },
+      "interception_recall_at_fpr10": {
+        "threshold": 60.0,
+        "recall": 0.8666666666666667,
+        "fpr": 0.0033333333333333335,
+        "tp": 650,
+        "fp": 1
+      },
+      "alert_rate_by_condition": {
+        "A0": 0.12,
+        "A1": 0.053,
+        "B1": 1.0,
+        "B2": 1.0,
+        "B3": 1.0,
+        "B4": 1.0,
+        "B5": 1.0,
+        "C": 0.387
+      },
+      "false_alarm_A0": 0.12,
+      "false_alarm_A1": 0.053,
+      "abstain_rate_C": 0.613,
+      "mean_credibility": 34.4
+    },
+    "physical_only": {
+      "variant": "physical_only",
+      "available": true,
+      "n_records": 1200,
+      "auroc_record": 0.6,
+      "auroc_cluster_bootstrap": {
+        "n_boot": 5000,
+        "seed": 20261223,
+        "ci95_low": 0.6,
+        "ci95_high": 0.6,
+        "bootstrap_mean": 0.6
+      },
+      "binary_alert_primary": {
+        "tp": 150,
+        "fp": 0,
+        "tn": 300,
+        "fn": 600,
+        "precision": 1.0,
+        "recall": 0.2,
+        "f1": 0.333,
+        "specificity": 1.0,
+        "accuracy": 0.429,
+        "balanced_accuracy": 0.6,
+        "false_alarm_rate": 0.0
+      },
+      "interception_recall_at_fpr10": {
+        "threshold": 100.0,
+        "recall": 0.2,
+        "fpr": 0.0,
+        "tp": 150,
+        "fp": 0
+      },
+      "alert_rate_by_condition": {
+        "A0": 0.0,
+        "A1": 0.0,
+        "B1": 1.0,
+        "B2": 0.0,
+        "B3": 0.0,
+        "B4": 0.0,
+        "B5": 0.0,
+        "C": 0.0
+      },
+      "false_alarm_A0": 0.0,
+      "false_alarm_A1": 0.0,
+      "abstain_rate_C": 0.893,
+      "mean_credibility": 51.8
+    }
+  },
+  "note": "Stage 2 (50 events, 1200 records). full_eq_agent=deterministic tri-checker + postprocess; direct_rag_same_evidence=one-call same-evidence prompt; averitec_style=one-call AVeriTeC-style four-way evidence-verification adaptation; tri_raw_llm=raw LLM fields before deterministic postprocess; physical_only=deterministic physical constraint verdict only."
+}

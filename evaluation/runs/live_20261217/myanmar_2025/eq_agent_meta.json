@@ -1,0 +1,407 @@
+{
+  "ran_at": "2026-12-30T10:12:34",
+  "elapsed_s": 126.34,
+  "raw": {
+    "ablation": {
+      "disabled_sources": [],
+      "use_tri_checker": false
+    },
+    "region": {
+      "is_domestic_china": false,
+      "reason": "wiki_mode=global"
+    },
+    "wiki": {
+      "ok": true,
+      "scope": "country_matched",
+      "source_title": "USGS ComCat (local)",
+      "text": "数据源：USGS ComCat（本地缓存）\n范围模式：country_matched\n2025-03-28 06:20:52 | M7.7 | 2025 Mandalay, Burma (Myanmar) Earthquake\n1946-09-12 15:20:25 | M7.64 | Myanmar\n1912-05-23 02:24:03 | M7.88 | 32 km NW of Taunggyi, Myanmar\n1930-12-03 18:51:47 | M7.52 | 36 km SSW of Pyu, Myanmar\n1930-05-05 13:46:01 | M7.43 | 41 km SW of Nyaunglebin, Myanmar\n1923-06-22 06:44:39 | M7.26 | 99 km E of Lashio, Myanmar\n1905-02-17 11:41:07 | M7.26 | 62 km S of Bhamo, Myanmar",
+      "rows": [
+        {
+          "date": "2025-03-28 06:20:52",
+          "magnitude": 7.7,
+          "deaths": "—",
+          "location": "2025 Mandalay, Burma (Myanmar) Earthquake",
+          "notes_excerpt": "mww · 深度 10km"
+        },
+        {
+          "date": "1946-09-12 15:20:25",
+          "magnitude": 7.64,
+          "deaths": "—",
+          "location": "Myanmar",
+          "notes_excerpt": "mw · 深度 15km"
+        },
+        {
+          "date": "1912-05-23 02:24:03",
+          "magnitude": 7.88,
+          "deaths": "—",
+          "location": "32 km NW of Taunggyi, Myanmar",
+          "notes_excerpt": "mw · 深度 15km"
+        },
+        {
+          "date": "1930-12-03 18:51:47",
+          "magnitude": 7.52,
+          "deaths": "—",
+          "location": "36 km SSW of Pyu, Myanmar",
+          "notes_excerpt": "mw · 深度 10km"
+        },
+        {
+          "date": "1930-05-05 13:46:01",
+          "magnitude": 7.43,
+          "deaths": "—",
+          "location": "41 km SW of Nyaunglebin, Myanmar",
+          "notes_excerpt": "mw · 深度 35km"
+        },
+        {
+          "date": "1923-06-22 06:44:39",
+          "magnitude": 7.26,
+          "deaths": "—",
+          "location": "99 km E of Lashio, Myanmar",
+          "notes_excerpt": "mw · 深度 25km"
+        },
+        {
+          "date": "1905-02-17 11:41:07",
+          "magnitude": 7.26,
+          "deaths": "—",
+          "location": "62 km S of Bhamo, Myanmar",
+          "notes_excerpt": "mw · 深度 15km"
+        }
+      ],
+      "llm_notes": null
+    },
+    "building": {
+      "ok": true,
+      "text": "OpenStreetMap 建筑要素（way/relation，center+tags）共 666721 个，查询圆半径内 building=* 标签占比见下。\nbuilding 标签 Top：yes 665076（99.75%），house 451（0.07%），apartments 356（0.05%），temple 121（0.02%），university 115（0.02%），retail 100（0.01%），monastery 81（0.01%），pagoda 68（0.01%），roof 55（0.01%），hospital 42（0.01%），school 37（0.01%），ruins 28（0.0%）\n含 building:levels 的要素 527 个，层数均值(近似) 2.80。\n说明：OSM 为众包数据，覆盖与标签完整度因地而异；宜与新闻报道中的破坏描述对照叙事一致性，而非直接等同工程调查。",
+      "n": 666721,
+      "counts": {
+        "yes": 665076,
+        "church": 4,
+        "university": 115,
+        "temple": 121,
+        "monastery": 81,
+        "hospital": 42,
+        "pagoda": 68,
+        "retail": 100,
+        "roof": 55,
+        "detached": 17,
+        "house": 451,
+        "train_station": 26,
+        "school": 37,
+        "religious (pagoda)": 1,
+        "religious": 13,
+        "hotel": 9,
+        "commercial": 6,
+        "demolished": 1,
+        "residential": 15,
+        "dormitory": 5,
+        "industrial": 9,
+        "apartments": 356,
+        "grandstand": 15,
+        "hut": 5,
+        "garage": 2,
+        "chapel": 1,
+        "office": 1,
+        "stadium": 2,
+        "ruins": 28,
+        "fire_station": 2,
+        "carport": 5,
+        "bunker": 3,
+        "religious building": 6,
+        "construction": 11,
+        "wall": 1,
+        "shed": 1,
+        "tyes": 1,
+        "demand": 13,
+        "stupa": 3,
+        "destroyed": 8,
+        "pond": 2,
+        "caplapsed": 1,
+        "train station": 2
+      },
+      "percentages": {
+        "yes": 99.75,
+        "church": 0.0,
+        "university": 0.02,
+        "temple": 0.02,
+        "monastery": 0.01,
+        "hospital": 0.01,
+        "pagoda": 0.01,
+        "retail": 0.01,
+        "roof": 0.01,
+        "detached": 0.0,
+        "house": 0.07,
+        "train_station": 0.0,
+        "school": 0.01,
+        "religious (pagoda)": 0.0,
+        "religious": 0.0,
+        "hotel": 0.0,
+        "commercial": 0.0,
+        "demolished": 0.0,
+        "residential": 0.0,
+        "dormitory": 0.0,
+        "industrial": 0.0,
+        "apartments": 0.05,
+        "grandstand": 0.0,
+        "hut": 0.0,
+        "garage": 0.0,
+        "chapel": 0.0,
+        "office": 0.0,
+        "stadium": 0.0,
+        "ruins": 0.0,
+        "fire_station": 0.0,
+        "carport": 0.0,
+        "bunker": 0.0,
+        "religious building": 0.0,
+        "construction": 0.0,
+        "wall": 0.0,
+        "shed": 0.0,
+        "tyes": 0.0,
+        "demand": 0.0,
+        "stupa": 0.0,
+        "destroyed": 0.0,
+        "pond": 0.0,
+        "caplapsed": 0.0,
+        "train station": 0.0
+      },
+      "building_tag_top": [
+        [
+          "yes",
+          665076
+        ],
+        [
+          "house",
+          451
+        ],
+        [
+          "apartments",
+          356
+        ],
+        [
+          "temple",
+          121
+        ],
+        [
+          "university",
+          115
+        ],
+        [
+          "retail",
+          100
+        ],
+        [
+          "monastery",
+          81
+        ],
+        [
+          "pagoda",
+          68
+        ],
+        [
+          "roof",
+          55
+        ],
+        [
+          "hospital",
+          42
+        ],
+        [
+          "school",
+          37
+        ],
+        [
+          "ruins",
+          28
+        ],
+        [
+          "train_station",
+          26
+        ],
+        [
+          "detached",
+          17
+        ],
+        [
+          "residential",
+          15
+        ],
+        [
+          "grandstand",
+          15
+        ],
+        [
+          "religious",
+          13
+        ],
+        [
+          "demand",
+          13
+        ],
+        [
+          "construction",
+          11
+        ],
+        [
+          "hotel",
+          9
+        ]
+      ],
+      "building_material_top": [],
+      "building_levels_tagged": 527,
+      "building_levels_mean": 2.79696394686907,
+      "bbox": {
+        "south": 21.784774774774775,
+        "west": 95.69706963551906,
+        "north": 22.23522522522523,
+        "east": 96.18293036448094
+      },
+      "overpass_url": "https://overpass-api.de/api/interpreter",
+      "overpass_tried": [
+        {
+          "url": "https://overpass.openstreetmap.fr/api/interpreter",
+          "attempt": 0,
+          "ok": false,
+          "error": "HTTPSConnectionPool(host='overpass.openstreetmap.fr', port=443): Max retries exceeded with url: /api/interpreter (Caused by ConnectTimeoutError(<HTTPSConnection(host='overpass.openstreetmap.fr', port=443) at 0x1a080355cd0>, 'Connection to overpass.openstreetmap.fr timed out. (connect timeout=240)'))"
+        },
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "attempt": 0,
+          "ok": true
+        }
+      ],
+      "source": "openstreetmap_overpass",
+      "selected_source": "osm",
+      "local_fallback_note": "本地 CSV 无覆盖，已自动使用 OSM（半径 25.0 km）"
+    },
+    "news": {
+      "ok": true,
+      "text": "- Violent M7.7 earthquake hits Sagaing, Myanmar, leaving over 4 400 fatalities, 5 400 injured and many missing - The Watchers [相关度 13]\n  # Violent M7.7 earthquake hits Sagaing, Myanmar, leaving over 4 400 fatalities, 5 400 injured and many missing A powerful earthquake registered by the USGS as M7.7 hit Myanmar at 06:20 UTC (12:50 LT) on March 28, 2025. The agency is reporting a depth of 10 km (6.2 miles). EMSC is\n  https://watchers.news/2025/03/28/m7-7-earthquake-sagaing-myanmar-march-28-2025\n- https://www.insn.ie/2025-03-28-m7-7-myanmar/ [相关度 13]\n  # Seismic Event News: Image 3 Image 4 2025-03-28, M7.7, Myanmar By James Grannellin Earthquake, Recent Global Seismic Events on March 28, 2025. On the 28th of March 2025, at 06:20:54 UTC (12:50:54 local time), a powerful earthquake measuring M7.7 struck central Myanmar (the\n  https://www.insn.ie/2025-03-28-m7-7-myanmar\n- NCEI Hazard Earthquake Information [相关度 9]\n  _Reference #13456_: Tectonic Summary The March 28, 2025, M7.7 earthquake near Mandalay, Burma (Myanmar), occurred as the result of strike slip faulting between the India and Eurasia plates. Focal mechanism solutions indicate that slip occurred on either a north-striking, steepl\n  https://www.ngdc.noaa.gov/hazel/view/hazards/earthquake/event-more-info/10815\n- Situation Update No. 1 - M7.7 Earthquake in Myanmar and Thailand (Saturday, 29 March 2025, 2000 HRS (UTC+7)) [相关度 9]\n  # Situation Update No. 1 - M7.7 Earthquake in Myanmar and Thailand (Saturday, 29 March 2025, 2000 HRS (UTC+7)) ## Attachments At 1320 hrs (UTC+7) on 28 March 2025, an earthquake with magnitude 7.7 and depth of 10 km struck about 19 km north-west of Mandalay, Myanmar. At 1332 hrs\n  https://reliefweb.int/report/myanmar/situation-update-no-1-m77-earthquake-myanmar-and-thailand-saturday-29-march-2025-2000-hrs-utc7\n- Live-Ticker: Schweres Erdbeben (M7.7) erschüttert Myanmar [相关度 9]\n  # Live-Ticker: Schweres Erdbeben (M7.7) erschüttert Myanmar ## Betroffene Menschen Das Erdbeben der Stärke 7.7 ereignete sich am 28. März, 7:21 Uhr Mitteleuropäischer Zeit nahe des Ortes Sagaing, Myanmar. Erdbebennews berechnet für dieses Erdbeben eine Maximalintensität von 10+.\n  https://erdbebennews.de/2025/03/schweres-erdbeben-m7-7-erschuettert-myanmar\n- Death Toll Passes 2,000 After Magnitude 7.7 Earthquake Hits Myanmar, Among the Most Powerful Quakes in the Region Since 1900 [相关度 9]\n  # The natural disaster compounds humanitarian concerns in a country already in the throes of a devastating civil war # Death Toll Passes 2,000 After Magnitude 7.7 Earthquake Hits Myanmar, Among the Most Powerful Quakes in the Region Since 1900 Myanmar Fire Services Department co\n  https://www.smithsonianmag.com/smart-news/death-toll-passes-2000-after-magnitude-7-7-earthquake-hits-myanmar-among-the-most-powerful-quakes-in-the-region-since-1900-180986341\n- Devastating M7.7 Earthquake Strikes Myanmar; Geologist Analysis [相关度 9]\n  # Devastating M7.7 Earthquake Strikes Myanmar; Geologist Analysis A devastating M7.7 earthquake just struck Myanmar / Burma, and now perhaps as many as 100,000 or more are feared dead. This earthquake was especially damaging due to it striking just west of the nation's 2nd most p\n  https://www.youtube.com/watch?v=fE8wF_A5IyA\n- 2025 Myanmar earthquake - Wikipedia [相关度 4]\n  # 2025 Myanmar earthquake Mandalay earthquake) 2025 Myanmar earthquake ၂၀၂၅ မြန်မာ ငလျင် USGS ShakeMap UTC time ISC event USGS-ANSS Local date Local time Duration80 seconds (rupture process) Magnitude Depth Epicenter22°00′04″N 95°55′30″E﻿ / ﻿22.001°N 95.925°E FaultSa\n  https://en.wikipedia.org/wiki/Mandalay_earthquake",
+      "raw": {
+        "query": "缅甸曼德勒省 M7.7 earthquake 2025 Myanmar Mandalay earthquake M7.7 tsunami casualties",
+        "follow_up_questions": null,
+        "answer": null,
+        "images": [],
+        "results": [
+          {
+            "url": "https://watchers.news/2025/03/28/m7-7-earthquake-sagaing-myanmar-march-28-2025",
+            "title": "Violent M7.7 earthquake hits Sagaing, Myanmar, leaving over 4 400 fatalities, 5 400 injured and many missing - The Watchers",
+            "score": 0.655149998491596,
+            "content": "# Violent M7.7 earthquake hits Sagaing, Myanmar, leaving over 4 400 fatalities, 5 400 injured and many missing\nA powerful earthquake registered by the USGS as M7.7 hit Myanmar at 06:20 UTC (12:50 LT) on March 28, 2025. The agency is reporting a depth of 10 km (6.2 miles). EMSC is reporting the same magnitude and depth, while the Thai Meteorological Department put the magnitude at 8.2. The quake was followed by a strong aftershock measuring M6.7 just 12 minutes later.\n\nmyanmar m7.7 earthquake march 28 2025 location map f\n\nImage credit: TW/SAM, Google\n\nThe epicenter was located 16 km (10 miles) NNW of Sagaing (population 78 739), 17 km (11 miles) WNW of Mandalay (population 1 208 099), and 55 km (34 miles) W of Pyon Oo Lwin (population 117 303), Myanmar. [...] > Earthquake registered 12 km from Sagaing, Myanmar (Burma) at 7:20 a.m. and its magnitude was 7.7. Building under construction collapses in #bangkok. State of emergency declared by #Thailand . #earthquake #Myanmar #Thailand. #earthquake #MyanmarEarthquake pic.twitter.com/YXCvJFXXs8\n> \n> March 28, 2025\n\nThe quake caused significant damage, including collapsed buildings in Mandalay and road buckling in Naypyidaw, and was felt in Thailand and China, affecting millions and displacing many in an already vulnerable region.\n\nOver 1 000 people were killed and more than 2 400 injured, according to reports received on March 29, with casualty numbers expected to rise as reports from rural areas continue to emerge. [...] National phone and internet infrastructure suffered extensive disruption, hampering rescue and communication efforts. The National Unity Government of Myanmar reported the destruction or severe damage of at least 2 970 residential buildings, 150 religious structures, 30 roads, and 7 bridges.\n\nThe Islamic community estimated nearly 300 deaths occurred during prayer time as over 50 mosques collapsed across the country.\n\nMandalay was among the hardest-hit areas, with at least 674 confirmed deaths, 1 670 injuries, and over 1 000 people reported missing. More than half of the city’s buildings were believed to be severely damaged or destroyed.",
+            "raw_content": null,
+            "id": "ffa4bd-04",
+            "_relevance_score": 13
+          },
+          {
+            "url": "https://www.insn.ie/2025-03-28-m7-7-myanmar",
+            "title": "https://www.insn.ie/2025-03-28-m7-7-myanmar/",
+            "score": 0.6369982666172513,
+            "content": "# Seismic Event News:\nImage 3\n\nImage 4\n\n2025-03-28, M7.7, Myanmar\n\nBy James Grannellin Earthquake, Recent Global Seismic Events on March 28, 2025. \n\nOn the 28th of March 2025, at 06:20:54 UTC (12:50:54 local time), a powerful earthquake measuring M7.7 struck central Myanmar (the red circle in the map below shows the epicentre location). The earthquake occurred approximately 10km northwest of city of Mandalay, at a depth of 10km. The M7.7 earthquake was followed 12 minutes later by an aftershock of magnitude M6.4 . At the time of writing, it appears that the earthquake caused major damage to the city of Mandalay, with several buildings and bridges collapsed and multiple fatalities reported.",
+            "raw_content": null,
+            "id": "1f20ba-08",
+            "_relevance_score": 13
+          },
+          {
+            "url": "https://www.ngdc.noaa.gov/hazel/view/hazards/earthquake/event-more-info/10815",
+            "title": "NCEI Hazard Earthquake Information",
+            "content": "_Reference #13456_:\n\nTectonic Summary\n\nThe March 28, 2025, M7.7 earthquake near Mandalay, Burma (Myanmar), occurred as the result of strike slip faulting between the India and Eurasia plates. Focal mechanism solutions indicate that slip occurred on either a north-striking, steeply-dipping, right-lateral fault, or a west striking, steeply-dipping, left-lateral fault. The finite fault solution indicates a north striking right-lateral fault. This focal mechanism and finite fault solution are consistent with the earthquake potentially occurring on the right-lateral Sagaing Fault that lies in the fault zone that defines the plate boundary between the Indian and Sunda plates. [...] The 7.7 magnitude quake hit Friday, with the epicenter near Myanmar’s second-largest city of Mandalay. It damaged the city’s airport, buckled roads and collapsed hundreds of buildings along a wide swath down the country’s center.\n\nMyanmar Red Cross Society reports nearly 3 900 people have died , most of them in the Mandalay Region (2 483 fatalities), followed by Naypyidaw Union Territory (657), Sagaing Region (615), Bago Region (81), and Shan State (33), 441 missing and 5,742 injured. ASEAN reports: DDM has recorded 3,757 deaths, 5,107 injuries and 116 missing. 55,587 Houses (12,441 totally damaged and 43,146 partially damaged).3,938,739.005 million MMK worth of damage and losses(about 1.9 billion USD)_(Note: does not include damages outside of Myanmar)_ [...] 2025\n\nSituation Update 9, M7.7 Earthquake in Myanmar and Thailand, Monday, 14 April 2025, 2200 HRS (UTC+7)\n\n14004\n\nAHA Centre - ASEAN Coordinating Centre for Humanitarian Assistance on disaster management\n\n2025\n\nSituation Update 10, M7.7 Earthquake Mandalay Earthquake, Thursday, 23 April 2025, 1700 HRS (UTC+7)\n\n14257\n\nAon\n\n2026\n\n2026 Climate and Catastrophe Insight.\n\n13981\n\nAssociated Press\n\n2025\n\nEarthquake compounds Myanmar’s humanitarian crisis as the death toll passes 2,000. Published 31 March 2025. Link\n\n1250\n\nCentre for Research on the Epidemiology of Disasters (CRED) and the U.S. Office of Foreign Disaster Assistance (OFDA)\n\n2001\n\nEM-DAT: The OFDA/CRED International Disaster Database, Universite Catholique de Louvain, Brussels, Belgium, link\n\n13983",
+            "score": 0.7345006,
+            "raw_content": null,
+            "id": "5a3d46-00",
+            "_relevance_score": 9
+          },
+          {
+            "url": "https://reliefweb.int/report/myanmar/situation-update-no-1-m77-earthquake-myanmar-and-thailand-saturday-29-march-2025-2000-hrs-utc7",
+            "title": "Situation Update No. 1 - M7.7 Earthquake in Myanmar and Thailand (Saturday, 29 March 2025, 2000 HRS (UTC+7))",
+            "score": 0.6592944646896975,
+            "content": "# Situation Update No. 1 - M7.7 Earthquake in Myanmar and Thailand (Saturday, 29 March 2025, 2000 HRS (UTC+7))\n## Attachments\nAt 1320 hrs (UTC+7) on 28 March 2025, an earthquake with magnitude 7.7 and depth of 10 km struck about 19 km north-west of Mandalay, Myanmar. At 1332 hrs (UTC+7), a major aftershock with magnitude 6.4 and depth of 10 km struck and exacerbated the impacts of the powerful earthquake.\n\nIn Myanmar, the regions reported to be affected include Naypyitaw, Mandalay, Tanintharyi, Bago, and Kayah, in Myanmar (DDM). DDM reports devastating impacts, including loss of many lives and severe damage to property and infrastructure. Following this widespread and severe impacts, the National Disaster Management Committee (NDMC) in Myanmar issued a state of emergency that is in effect in six of the worst affected areas: Sagaing, Mandalay, Magway, northeastern Shan State, Naypyidaw, and Bago.",
+            "raw_content": null,
+            "id": "655d8b-01",
+            "_relevance_score": 9
+          },
+          {
+            "url": "https://erdbebennews.de/2025/03/schweres-erdbeben-m7-7-erschuettert-myanmar",
+            "title": "Live-Ticker: Schweres Erdbeben (M7.7) erschüttert Myanmar",
+            "score": 0.6440098269133554,
+            "content": "# Live-Ticker: Schweres Erdbeben (M7.7) erschüttert Myanmar\n## Betroffene Menschen\nDas Erdbeben der Stärke 7.7 ereignete sich am 28. März, 7:21 Uhr Mitteleuropäischer Zeit nahe des Ortes Sagaing, Myanmar. Erdbebennews berechnet für dieses Erdbeben eine Maximalintensität von 10+. Bis zu 222.4 Mio Menschen (im Kartenausschnitt) haben dieses Erdbeben gespürt. Davon leben 205.8 Mio Menschen in Regionen mit leichten oder mäßig starken Erschütterungen, wo keine nennenswerten Schäden zu erwarten sind. 8.1 Mio Menschen leben dort, wo Schäden an Gebäuden auftreten können, davon 4.2 Mio in Gebieten mit möglichen schweren Schäden und Zerstörungen. [...] \n| Intensitätsstufe | Betroffene Menschen | Auswirkungen |\n| --- | --- | --- |\n| 2 – 5.5 | 205.8 Mio | Spürbares Beben |\n| 5.5 – 6.5 | 4.3 Mio | Leichte Schäden |\n| 6.5 – 8 | 3.8 Mio | Mäßige Schäden |\n| 8 – 10 | 4.2 Mio | Schwere Schäden | [...] \n## Betroffene Städte, Orte\n| Stadt | Land | Intensität (EMS-98) | Bewohner | Entfernung Epizentrum (km) | Beschreibung |\n| --- | --- | --- | --- | --- | --- |\n| Sagaing | Myanmar | 10 | 78700 | 8.8 | schwere Schäden |\n| Mandalay | Myanmar | 10 | 1208100 | 23.5 | schwere Schäden |\n| Meiktila | Myanmar | 10 | 177400 | 107.7 | schwere Schäden |\n| Shwebo | Myanmar | 10 | 88900 | 82.3 | schwere Schäden |\n| Kyaukse | Myanmar | 10 | 50500 | 36.4 | schwere Schäden |\n| Nay Pyi Taw | Myanmar | 7.2 | 925000 | 234.3 | mäßige Schäden |\n| Imphāl | Indien | 5.2 | 223500 | 383.8 | stark spürbar, geringe Schäden |\n| Cox’s Bāzār | Bangladesch | 4.3 | 253800 | 405.3 | deutlich spürbar |\n| Chattogram | Bangladesch | 4.2 | 3920200 | 423.3 | deutlich spürbar |\n| Aizawl | Indien | 4.1 | 265300 | 387.3 | deutlich spürbar |",
+            "raw_content": null,
+            "id": "d40f72-05",
+            "_relevance_score": 9
+          },
+          {
+            "url": "https://www.smithsonianmag.com/smart-news/death-toll-passes-2000-after-magnitude-7-7-earthquake-hits-myanmar-among-the-most-powerful-quakes-in-the-region-since-1900-180986341",
+            "title": "Death Toll Passes 2,000 After Magnitude 7.7 Earthquake Hits Myanmar, Among the Most Powerful Quakes in the Region Since 1900",
+            "content": "# The natural disaster compounds humanitarian concerns in a country already in the throes of a devastating civil war\n# Death Toll Passes 2,000 After Magnitude 7.7 Earthquake Hits Myanmar, Among the Most Powerful Quakes in the Region Since 1900\n\nMyanmar Fire Services Department conduct emergency search and rescue operations in destroyed buildings after the March 28 earthquake.\n\nA devastating magnitude 7.7 earthquake, followed by powerful aftershocks, struck war-torn Myanmar on Friday—marking one of the country’s strongest quakes in more than a century. Its epicenter was near Myanmar’s second-largest city, Mandalay, and neighboring Sagaing in the central part of the country. Residents felt the shaking severely even in Thailand’s capital city, Bangkok, located hundreds of miles away. [...] The shaking damaged public infrastructure, including buildings and roads, and it destroyed the bridge that connects Mandalay to Sagaing, said Marie Manrique, program coordinator for the International Federation of the Red Cross, to reporters, per Reuters’ Olivia Le Poidevin. Additionally, Manrique expressed “concerns for large-scale dams.”\n\nA situation report by the U.N. Office for the Coordination of Humanitarian Affairs also outlines severe damage at hotels, universities, historical and religious sites, electricity and water infrastructure, communication towers, and the Mandalay International Airport. [...] “I couldn’t process what was happening. I just ran. I barely escaped. The moment I stepped outside, bricks started falling from the ceiling. We all ran to the open field near our house,” recounts a 16-year-old student who was in Mandalay during the earthquake, in a statement from the humanitarian organization Save the Children. “This was the first earthquake I had ever experienced. It was terrifying.”\n\n> UNICEF is deeply concerned about the devastating impact of today’s earthquake in Myanmar on children and families.  \n> Damage has also been reported in parts of Thailand.  \n> Our teams are in affected areas to assess impact and prepare humanitarian support.  \n> © UNICEF Myanmar pic.twitter.com/ybUMlbB59V\n> \n> March 28, 2025",
+            "score": 0.6274254435204043,
+            "raw_content": null,
+            "id": "c2e3fc-10",
+            "_relevance_score": 9
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=fE8wF_A5IyA",
+            "title": "Devastating M7.7 Earthquake Strikes Myanmar; Geologist Analysis",
+            "score": 0.584608227051152,
+            "content": "# Devastating M7.7 Earthquake Strikes Myanmar; Geologist Analysis\nA devastating M7.7 earthquake just struck Myanmar / Burma, and now perhaps as many as 100,000 or more are feared dead. This earthquake was especially damaging due to it striking just west of the nation's 2nd most populous city. The earthquake even caused a skyscraper to collapse far away from its epicenter in Thailand. Today's video will discuss why this earthquake occurred through the perspective and analysis of a geologist. [...] \n## Transcript\nThe situation is heartbreaking, and the damage is quite catastrophic. Earlier today, on March 28th of 2025 at 12:50 pm local time in Myanmar or Burma, a major magnitude 7.7 earthquake struck the nation's largest and most dangerous fault line. This earthquake was centered a mere 10 miles or 16 kilometers west of the nation's second most populous city, Mandalay. As the ground began to rapidly shake back and forth, cracks formed in walls, and then many structures partially or completely collapsed including sadly some skyscrapers. [...] The earthquake itself lasted for an estimated 69 seconds, causing widespread extreme damage, and while early reports note confirmation of only 150 dead, I am quite sad to say that scientific models which have proven fairly accurate in the past note this as a likely extreme underestimate. The USGS model linked below currently suggests a 71% chance that more than 10,000 fatalities occurred and a 36% chance that more than 100,000 fatalities occurred. I want everyone to remember that Myanmar or Burma is in the midst of a high intensity civil war, and due to this fact it will likely take some time to determine the full extent of the destruction. Don't get me wrong, sometimes these models can be quite incorrect and severely under or overestimate damage.",
+            "raw_content": null,
+            "id": "df3e72-15",
+            "_relevance_score": 9
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Mandalay_earthquake",
+            "title": "2025 Myanmar earthquake - Wikipedia",
+            "score": 0.6588973156743252,
+            "content": "# 2025 Myanmar earthquake\nMandalay earthquake)\n\n2025 Myanmar earthquake\n\n၂၀၂၅ မြန်မာ ငလျင်\n\nUSGS ShakeMap\n\nUTC time\n\nISC event\n\nUSGS-ANSS\n\nLocal date\n\nLocal time\n\nDuration80 seconds (rupture process)\n\nMagnitude\n\nDepth\n\nEpicenter22°00′04″N 95°55′30″E﻿ / ﻿22.001°N 95.925°E\n\nFaultSagaing Fault\n\nTypeStrike-slip, supershear\n\nAreas affectedMyanmar, Thailand, Southwestern China, Vietnam\n\nTotal damageUS $11 billion\n\nMax. intensityMMI X (Extreme)\n\nPeak acceleration1.07 g\n\nPeak velocity161.42 cm (63.55 in)/s\n\nAftershocks500+ recorded (by July 2025)Mw 6.7 on 28 March 2025 (Strongest) \n\nCasualties5,456 fatalities\n\n11,404 injured\n\n538 missing [...] \n\nOn 28 March 2025, at 12:50:52 MMT (06:20:52 UTC), a moment magnitude (Mw) 7.7–7.9 earthquake struck the Sagaing Region of Myanmar, with an epicenter close to Mandalay, the country's second-largest city. The shaking caused by this strike-slip shock reached a maximum Modified Mercalli intensity of X (Extreme). It was the most powerful earthquake to strike Myanmar since 1912,[\\[1\\]](#cite_note-1) and the second deadliest in Myanmar's modern history, surpassed only by upper estimates of the 1930 Bago earthquake.[\\[2\\]](#cite_note-Ledur1-2) The earthquake caused extensive damage in Myanmar, particularly in areas near the rupture, and significant damage in neighboring Thailand.",
+            "raw_content": null,
+            "id": "1d2d12-02",
+            "_relevance_score": 4
+          }
+        ],
+        "response_time": 2.14,
+        "request_id": "a784f32c-e794-47d6-a556-f9e433f7d0fc"
+      },
+      "query_used": "缅甸曼德勒省 M7.7 earthquake 2025 Myanmar Mandalay earthquake M7.7 tsunami casualties",
+      "topic": "general",
+      "relevance_note": "（已按事件相关度过滤：16 → 8 条）",
+      "filtered_count": 8,
+      "raw_count": 16,
+      "china_domestic": false
+    },
+    "pager": {
+      "ok": true,
+      "text": "USGS/PAGER（官方快速评估）摘录：M 7.7 - 2025 Mandalay, Burma (Myanmar) Earthquake（M7.7，2025-03-28T06:20:52Z）\n- PAGER 警报等级（alertlevel）：red\n说明：PAGER 为快速估计，可能随模型与数据更新而变化；适合作为新闻叙事与背景约束的官方基准之一。",
+      "event": {
+        "title": "M 7.7 - 2025 Mandalay, Burma (Myanmar) Earthquake",
+        "place": "2025 Mandalay, Burma (Myanmar) Earthquake",
+        "time_utc": "2025-03-28T06:20:52Z",
+        "magnitude": 7.7,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000pn9s",
+        "detail_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000pn9s&format=geojson"
+      },
+      "pager": {
+        "alertlevel": "red",
+        "estimated_fatalities": null,
+        "estimated_economic_losses": null,
+        "exposures": null,
+        "source": "usgs_pager_product"
+      },
+      "has_pager": true,
+      "query": {
+        "format": "geojson",
+        "latitude": 22.01,
+        "longitude": 95.94,
+        "maxradiuskm": 150.0,
+        "starttime": "2025-03-27T00:00:00Z",
+        "endtime": "2025-03-31T23:59:59Z",
+        "orderby": "magnitude",
+        "limit": 25,
+        "minmagnitude": 7.2
+      },
+      "source": "usgs_event_api",
+      "domestic_china": false
+    },
+    "tri": {
+      "ok": false,
+      "disabled": true,
+      "ablation": "tri_checker",
+      "text": "消融条件：未执行三方对齐与置信度评估。",
+      "error": "ablation_disabled"
+    }
+  }
+}

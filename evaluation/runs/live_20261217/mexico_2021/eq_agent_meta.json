@@ -1,0 +1,417 @@
+{
+  "ran_at": "2026-12-30T10:11:00",
+  "elapsed_s": 170.64,
+  "raw": {
+    "ablation": {
+      "disabled_sources": [],
+      "use_tri_checker": false
+    },
+    "region": {
+      "is_domestic_china": false,
+      "reason": "wiki_mode=global"
+    },
+    "wiki": {
+      "ok": true,
+      "scope": "country_matched",
+      "source_title": "USGS ComCat (local)",
+      "text": "数据源：USGS ComCat（本地缓存）\n范围模式：country_matched\n2021-09-08 01:47:47 | M7.0 | Acapulco, Mexico\n2012-04-12 07:15:48 | M7.0 | 69 km ENE of San Luis, Mexico\n1999-06-15 20:42:05 | M7.0 | 1 km SE of Texcala, Mexico\n1986-04-30 07:07:18 | M7.0 | 41 km SSW of Aguililla, Mexico\n1982-06-07 10:59:40 | M7.0 | 5 km NNW of San Juan Bautista Lo de Soto, Mexico\n1962-05-11 14:11:54 | M7.0 | 1 km SSW of Ejido Nuevo, Mexico\n1922-06-12 04:47:43 | M7.0 | 111 km SSW of Altata, Mexico\n1916-06-02 13:59:25 | M7.0 | 7 km N of Jesús Carranza, Mexico",
+      "rows": [
+        {
+          "date": "2021-09-08 01:47:47",
+          "magnitude": 7.0,
+          "deaths": "—",
+          "location": "Acapulco, Mexico",
+          "notes_excerpt": "mww · 深度 20km"
+        },
+        {
+          "date": "2012-04-12 07:15:48",
+          "magnitude": 7.0,
+          "deaths": "—",
+          "location": "69 km ENE of San Luis, Mexico",
+          "notes_excerpt": "mww · 深度 13km"
+        },
+        {
+          "date": "1999-06-15 20:42:05",
+          "magnitude": 7.0,
+          "deaths": "—",
+          "location": "1 km SE of Texcala, Mexico",
+          "notes_excerpt": "mwc · 深度 70km"
+        },
+        {
+          "date": "1986-04-30 07:07:18",
+          "magnitude": 7.0,
+          "deaths": "—",
+          "location": "41 km SSW of Aguililla, Mexico",
+          "notes_excerpt": "mw · 深度 26.5km"
+        },
+        {
+          "date": "1982-06-07 10:59:40",
+          "magnitude": 7.0,
+          "deaths": "—",
+          "location": "5 km NNW of San Juan Bautista Lo de Soto, Mexico",
+          "notes_excerpt": "ms · 深度 33.8km"
+        },
+        {
+          "date": "1962-05-11 14:11:54",
+          "magnitude": 7.0,
+          "deaths": "—",
+          "location": "1 km SSW of Ejido Nuevo, Mexico",
+          "notes_excerpt": "mw · 深度 25km"
+        },
+        {
+          "date": "1922-06-12 04:47:43",
+          "magnitude": 7.0,
+          "deaths": "—",
+          "location": "111 km SSW of Altata, Mexico",
+          "notes_excerpt": "mw · 深度 10km"
+        },
+        {
+          "date": "1916-06-02 13:59:25",
+          "magnitude": 7.0,
+          "deaths": "—",
+          "location": "7 km N of Jesús Carranza, Mexico",
+          "notes_excerpt": "mB · 深度 100km"
+        }
+      ],
+      "llm_notes": null
+    },
+    "building": {
+      "ok": true,
+      "text": "OpenStreetMap 建筑要素（way/relation，center+tags）共 70763 个，查询圆半径内 building=* 标签占比见下。\nbuilding 标签 Top：yes 64728（91.47%），house 2385（3.37%），school 2280（3.22%），commercial 520（0.73%），apartments 174（0.25%），hospital 133（0.19%），roof 120（0.17%），construction 66（0.09%），ruins 63（0.09%），industrial 52（0.07%），kindergarten 50（0.07%），hotel 27（0.04%）\nbuilding:material Top：plaster(3)\n含 building:levels 的要素 123 个，层数均值(近似) 2.40。\n说明：OSM 为众包数据，覆盖与标签完整度因地而异；宜与新闻报道中的破坏描述对照叙事一致性，而非直接等同工程调查。",
+      "n": 70763,
+      "counts": {
+        "transportation": 1,
+        "yes": 64728,
+        "church": 7,
+        "residential": 19,
+        "school": 2280,
+        "roof": 120,
+        "apartments": 174,
+        "retail": 21,
+        "hospital": 133,
+        "house": 2385,
+        "commercial": 520,
+        "chapel": 3,
+        "cabin": 1,
+        "hotel": 27,
+        "public": 4,
+        "hangar": 6,
+        "tower": 1,
+        "carport": 20,
+        "toilets": 3,
+        "industrial": 52,
+        "parking": 2,
+        "service": 2,
+        "stadium": 1,
+        "construction": 66,
+        "farm_auxiliary": 1,
+        "barn": 2,
+        "warehouse": 5,
+        "clinic": 18,
+        "garage": 6,
+        "clinica": 2,
+        "beach_hut": 12,
+        "detached": 1,
+        "manufacture": 2,
+        "destroyed": 9,
+        "terrace": 2,
+        "shed": 1,
+        "kindergarten": 50,
+        "university": 1,
+        "destroy:building": 10,
+        "v": 1,
+        "ruins": 63,
+        "religious": 1
+      },
+      "percentages": {
+        "transportation": 0.0,
+        "yes": 91.47,
+        "church": 0.01,
+        "residential": 0.03,
+        "school": 3.22,
+        "roof": 0.17,
+        "apartments": 0.25,
+        "retail": 0.03,
+        "hospital": 0.19,
+        "house": 3.37,
+        "commercial": 0.73,
+        "chapel": 0.0,
+        "cabin": 0.0,
+        "hotel": 0.04,
+        "public": 0.01,
+        "hangar": 0.01,
+        "tower": 0.0,
+        "carport": 0.03,
+        "toilets": 0.0,
+        "industrial": 0.07,
+        "parking": 0.0,
+        "service": 0.0,
+        "stadium": 0.0,
+        "construction": 0.09,
+        "farm_auxiliary": 0.0,
+        "barn": 0.0,
+        "warehouse": 0.01,
+        "clinic": 0.03,
+        "garage": 0.01,
+        "clinica": 0.0,
+        "beach_hut": 0.02,
+        "detached": 0.0,
+        "manufacture": 0.0,
+        "destroyed": 0.01,
+        "terrace": 0.0,
+        "shed": 0.0,
+        "kindergarten": 0.07,
+        "university": 0.0,
+        "destroy:building": 0.01,
+        "v": 0.0,
+        "ruins": 0.09,
+        "religious": 0.0
+      },
+      "building_tag_top": [
+        [
+          "yes",
+          64728
+        ],
+        [
+          "house",
+          2385
+        ],
+        [
+          "school",
+          2280
+        ],
+        [
+          "commercial",
+          520
+        ],
+        [
+          "apartments",
+          174
+        ],
+        [
+          "hospital",
+          133
+        ],
+        [
+          "roof",
+          120
+        ],
+        [
+          "construction",
+          66
+        ],
+        [
+          "ruins",
+          63
+        ],
+        [
+          "industrial",
+          52
+        ],
+        [
+          "kindergarten",
+          50
+        ],
+        [
+          "hotel",
+          27
+        ],
+        [
+          "retail",
+          21
+        ],
+        [
+          "carport",
+          20
+        ],
+        [
+          "residential",
+          19
+        ],
+        [
+          "clinic",
+          18
+        ],
+        [
+          "beach_hut",
+          12
+        ],
+        [
+          "destroy:building",
+          10
+        ],
+        [
+          "destroyed",
+          9
+        ],
+        [
+          "church",
+          7
+        ]
+      ],
+      "building_material_top": [
+        [
+          "plaster",
+          3
+        ]
+      ],
+      "building_levels_tagged": 123,
+      "building_levels_mean": 2.3983739837398375,
+      "bbox": {
+        "south": 16.624774774774774,
+        "west": -100.05532861077639,
+        "north": 17.07522522522523,
+        "east": -99.5846713892236
+      },
+      "overpass_url": "https://overpass-api.de/api/interpreter",
+      "overpass_tried": [
+        {
+          "url": "https://overpass.openstreetmap.fr/api/interpreter",
+          "attempt": 0,
+          "ok": false,
+          "error": "HTTPSConnectionPool(host='overpass.openstreetmap.fr', port=443): Max retries exceeded with url: /api/interpreter (Caused by ConnectTimeoutError(<HTTPSConnection(host='overpass.openstreetmap.fr', port=443) at 0x1a085da3ce0>, 'Connection to overpass.openstreetmap.fr timed out. (connect timeout=240)'))"
+        },
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "attempt": 0,
+          "ok": true
+        }
+      ],
+      "source": "openstreetmap_overpass",
+      "selected_source": "osm",
+      "local_fallback_note": "本地 CSV 无覆盖，已自动使用 OSM（半径 25.0 km）"
+    },
+    "news": {
+      "ok": true,
+      "text": "- Damage reported as magnitude 7.0 quake hits Mexico | News | Al Jazeera [相关度 13]\n  caret-right News # Damage reported as magnitude 7.0 quake hits Mexico Seismologists say earthquake was only 7.8 miles (12.5 km) below the surface, which would have amplified shaking effect. Save Share Damage reported as magnitude 7.0 quake hits Mexico on social media share-\n  https://www.aljazeera.com/news/2021/9/8/xx-3\n- Mexico hit by 7.0-magnitude earthquake near Acapulco, killing at least 1 | FOX 5 Atlanta [相关度 10]\n  # Mexico hit by 7.0-magnitude earthquake near Acapulco, killing at least 1 Earthquake hits Acapulco, reaches Mexico City Earthquake hits Acapulco, reaches Mexico City A 7.0 magnitude earthquake rattled the southwest region of Mexico prompting local leaders to appeal for calm in\n  https://www.fox5atlanta.com/news/mexico-hit-by-7-0-magnitude-earthquake-near-acapulco-killing-at-least-1\n- September 8, 2021 M 7.0 Acapulco, Mexico Earthquake – NSF GAGE [相关度 10]\n  # September 8, 2021 M 7.0 Acapulco, Mexico Earthquake ## Event response pages are a service to help coordinate community science after an earthquake or other notable geophysical event by collecting relevant data. Findings and figures are preliminary and subject to revision. At 1\n  https://www.unavco.org/event-response/september-8-2021-m-7-0-acapulco-mexico-earthquake\n- Huge earthquake strikes Mexico, sky lights up red and blue [相关度 10]\n  # Huge earthquake strikes Mexico, sky lights up red and blue Blue and red flashes in the sky in Mexico after major M7.0 earthquake hits the city, looks frightening -- right out of a movie. Facebook IconX IconReddit Icon Comments Email Icon Anthony Garreffa TweakTown Anthony\n  https://www.tweaktown.com/news/81524/huge-earthquake-strikes-mexico-sky-lights-up-red-and-blue/index.html\n- Magnitude 7.0 Earthquake near Acapulco, Mexico | U.S. Geological Survey [相关度 10]\n  # Magnitude 7.0 Earthquake near Acapulco, Mexico ## The USGS has up-to-date details on the September 7, 2021 event Office of CommunicationsSeptember 7, 2021 A magnitude 7.0 earthquake struck Acapulco in Oaxaca, Mexico on September 7, 2021 at about 9:48 pm Eastern Daylight Time (\n  https://www.usgs.gov/news/featured-story/magnitude-70-earthquake-near-acapulco-mexico\n- UPDATE: Magnitude 7.0 Earthquake Rocks Mexican Coast Near Acapulco - CBS San Francisco [相关度 9]\n  Watch CBS News # UPDATE: Magnitude 7.0 Earthquake Rocks Mexican Coast Near Acapulco September 7, 2021 / 11:59 PM PDT / CBS San Francisco MEXICO CITY (AP/CBS SF) -- The U.S. Geological Survey has confirmed a magnitude 7.0 quake on the west coast of Mexico near Acapulco that was\n  https://www.cbsnews.com/sanfrancisco/news/usgs-magnitude-7-earthquake-rocks-acapulco-mexican-coast-city\n- M7.0 Acapulco, Mexico Earthquake Rattles Guerrero State to Mexico City [相关度 9]\n  # ​​​​​​Key Headlines - Significant earthquake (Mw7.0 USGS; M7.1 Mexico SSN) on the Middle America subduction zone near Acapulco, Mexico occurred in the evening of September 7th (20:47 local time): Earthquake epicenter was approximately 21 km (13 mi) from Acapulco, Guerrero, Mexi\n  https://www.guycarp.com/insights/2021/09/m7-0-acapulco-mexico-earthquake-rattles-guerrero-state-to-mexico-city.html\n- Magnitude 6.9 earthquake jolts Mexico, shaking buildings in capital - India Today [相关度 6]\n  # Download App Follow Us On: NewsWorldTsunami alert in Mexico, strong quake shakes buildings in capital | Video # Powerful quake in Mexico triggers Tsunami alert, buildings sway in capital | Video ## A magnitude 7 earthquake has hit Mexico, shaking buildings in the capital cit\n  https://www.indiatoday.in/world/story/earthquake-jolts-mexico-buildings-shake-1850365-2021-09-08",
+      "raw": {
+        "query": "墨西哥格雷罗州阿卡普尔科附近 M7.0 earthquake 2021 Acapulco Mexico earthquake M7.0 tsunami casualties",
+        "follow_up_questions": null,
+        "answer": null,
+        "images": [],
+        "results": [
+          {
+            "url": "https://www.aljazeera.com/news/2021/9/8/xx-3",
+            "title": "Damage reported as magnitude 7.0 quake hits Mexico | News | Al Jazeera",
+            "score": 0.652537636699263,
+            "content": "caret-right\n\nNews\n\n# Damage reported as magnitude 7.0 quake hits Mexico\n\nSeismologists say earthquake was only 7.8 miles (12.5 km) below the surface, which would have amplified shaking effect.\n\nSave\n\nShare Damage reported as magnitude 7.0 quake hits Mexico on social media\n\nshare-nodes\n\nShare\n\nfacebookxwhatsapp-strokecopylink\n\ngoogleAdd Al Jazeera on Googleinfo\n\nView of damaged cars outside a hotel after a quake in Acapulco on Tuesday night \\[Francisco Robles/AFP]\n\nPublished On 8 Sep 20218 Sep 2021\n\nA powerful earthquake has struck southwestern Mexico near the beach resort of Acapulco causing rock falls and damaging buildings, with one person confirmed dead. [...] The US Geological Survey (USGS) said the magnitude 7.0 quake struck 11 miles (17.7km) northeast of the resort of Acapulco, Guerrero on Tuesday night. Mexico’s seismological service measured the tremor at magnitude 7.1.\n\n## Recommended Stories\n\nlist of 3 items\n- list 1 of 3Mexico quake: Two years on, recovery slow but survivors hopeful\n- list 2 of 3Mexico quake one year on: Families still wait for help to rebuild\n- list 3 of 3Mexico quake survivors still live in tents six months on [...] \nend of list\n\nThe quake shook the hillsides around Acapulco, causing trees to fall and throwing large boulders onto the road. Panicked residents rushed outside in the middle of the night.\n\nHector Astudillo, the governor of Guerrero state, which is home to Acapulco, said one person died after they were hit by a post, but there were currently no reports of serious damage.\n\nAcapulco is roughly 230 miles (375 km) southwest of Mexico City.\n\n \n\nMexico City Mayor Claudia Sheinbaum said there were no immediate reports of significant damage in the capital.\n\nIn the Roma Sur district of Mexico City, lights went off and scared residents rushed out, some in their pyjamas, a witness told the Reuters news agency.",
+            "raw_content": null,
+            "id": "3d5f9e-10",
+            "_relevance_score": 13
+          },
+          {
+            "url": "https://www.fox5atlanta.com/news/mexico-hit-by-7-0-magnitude-earthquake-near-acapulco-killing-at-least-1",
+            "title": "Mexico hit by 7.0-magnitude earthquake near Acapulco, killing at least 1 | FOX 5 Atlanta",
+            "score": 0.78099674,
+            "content": "# Mexico hit by 7.0-magnitude earthquake near Acapulco, killing at least 1\nEarthquake hits Acapulco, reaches Mexico City\n\nEarthquake hits Acapulco, reaches Mexico City\n\nA 7.0 magnitude earthquake rattled the southwest region of Mexico prompting local leaders to appeal for calm in communities impacted.\n\nMEXICO CITY - A powerful earthquake struck near the Pacific resort city of Acapulco on Tuesday night, killing at least one person and causing buildings to rock and sway in Mexico City hundreds of kilometers away.\n\nThe U.S. Geological Survey said the quake had a preliminary magnitude of 7 and was centered 17 kilometers northeast of Acapulco.\n\nGuerrero state Gov. Hector Astudillo told Milenio Television late Tuesday night that one person had been killed by a falling post in the town of Coyuca de Benitez near Acapulco. [...] \"We heard loud noise from the building, noise from the windows, things fell inside the house, the power went out,\" said Sergio Flores, an Acapulco resident reached by phone. \"We heard leaking water, the water went out of the pool and you heard people screaming, very nervous people.\"\n\nFlores said all he could do when it started shaking was hug his wife. He saw people leaving hotels around the bay and some running into parking decks to remove their cars, fearing a collapse.\n\n\"We were all worried about some change in the sea, but so far authorities have not said anything about a tsunami alert,\" he said.\n\nTOPSHOT-MEXICO-EARTHQUAKE [...] \n\nTOPSHOT - View of damaged cars outside a hotel after a quake in Acapulco, Guerrero state, Mexico on September 7, 2021. - A 6.9 magnitude earthquake struck Mexico on Tuesday near the Pacific coast, the National Seismological Service said, shaking buil\n\nExpand\n\nAstudillo said the tsunami alert center had not registered any variations in the sea level. The Pacific Tsunami Warning Center later said the threat of potential waves had passed.\n\nThe mayor of Acapulco, Adela Román, said in statement to the television news outlet Milenio that \"there is no really serious situation\" so far and no reports of casualties.",
+            "raw_content": null,
+            "id": "3daaf2-00",
+            "_relevance_score": 10
+          },
+          {
+            "url": "https://www.unavco.org/event-response/september-8-2021-m-7-0-acapulco-mexico-earthquake",
+            "title": "September 8, 2021 M 7.0 Acapulco, Mexico Earthquake – NSF GAGE",
+            "content": "# September 8, 2021 M 7.0 Acapulco, Mexico Earthquake\n## Event response pages are a service to help coordinate community science after an earthquake or other notable geophysical event by collecting relevant data. Findings and figures are preliminary and subject to revision.\n\nAt 1:47:47 (UTC) on September 8, 2021, a magnitude 7.0 earthquake occurred near Acapulco, Mexico. The earthquake is associated with the plate boundary, where the oceanic Cocos plate collides with and subducts beneath Mexico. Slip occurred with a reverse motion and centered at a depth of 20 kilometers, producing a local tsunami warning but no warning for other regions in the Pacific. A small tsunami was measured in Acapulco. For more information, see the USGS Earthquake Hazards Program event page. [...] The event occurred within the footprint of the Network of the Americas (NOTA), a network of continuous GPS/GNSS stations and borehole instruments operated by UNAVCO that monitors plate motion and transient deformation, in addition to other applications. Stations near the event for which UNAVCO provides data were built as part of the TLALOCNet collaboration with Universidad Nacional Autonoma de Mexico (UNAM). As noted in the download list, some stations are currently supported by UNAVCO as part of NOTA, while the remainder are operated by UNAM. [...] \n## Stations Downloaded\n### Did you feel it?\nThe USGS collects information from people who felt an earthquake and creates maps that show what people experienced and the extent of the damage\n\nSubmit a response\n\nOn this page:\n\n## Figures\n\nmap of stations map of stations\n\n## Response Data\n\nPlease contact archive-gps@unavco.org for information on data availability. To request access to these and other RT-GPS stations operated by UNAVCO please send an email request to rtgps@unavco.org.\n\n### NOTA GPS/GNSS Data\n\nGNSS data access tools can be found here. The Event Data Access notebook can be used to locate stations nearest this event.\n\n### Borehole Strain Data\n\nHigh-rate data from borehole strainmeters can be accessed here.",
+            "score": 0.7446762954157418,
+            "raw_content": null,
+            "id": "76d9a8-03",
+            "_relevance_score": 10
+          },
+          {
+            "url": "https://www.tweaktown.com/news/81524/huge-earthquake-strikes-mexico-sky-lights-up-red-and-blue/index.html",
+            "title": "Huge earthquake strikes Mexico, sky lights up red and blue",
+            "score": 0.6506446684985879,
+            "content": "# Huge earthquake strikes Mexico, sky lights up red and blue\nBlue and red flashes in the sky in Mexico after major M7.0 earthquake hits the city, looks frightening -- right out of a movie.\n\nFacebook IconX IconReddit Icon\n\nComments\n\nEmail Icon\n\nAnthony Garreffa\n\nTweakTown\n\nAnthony Garreffa\n\nPublished Sep 8, 2021 9:11 PM CDT  \nUpdated Oct 4, 2021 7:50 PM CDT\n\n45-second read time\n\nAs an Amazon Associate, we earn from qualifying purchases. TweakTown may also earn commissions from other affiliate partners at no extra cost to you.\n\nA rather powerful M7.0 earthquake has hit southwest Mexico, near the beach resort of Acapulco, and lighting up the sky red and blue. Check it out:\n\nGo ad-free with SupporterSee plans and prices\n\n> [...] \n\nThe 7.0 magnitude earthquake struck 2.5 miles (4km) east-northeast of Los Organos de San Agustin about 8 miles from the Pacific Coast beach resort city of Acapulco. There were at least 92 aftershocks recorded and set alarms off in Mexico City before the ground started rumbling.\n\nThe National Oceanic and Atmospheric Administration initially issued a tsunami warning but it was called off in the end. The earthquake saw 1.6 million people plunged into darkness, knocking down electricity throughout Mexico City and through 4 states.\n\nHuge earthquake strikes Mexico, sky lights up red and blue: huge earthquake strikes mexico sky lights up red and blue\n\n2\n\nVIEW GALLERY - 2 IMAGES [...] \n\nSergio Flores, an Acapulco resident told Associated Press by phone: \"We heard loud noise from the building, noise from the windows, things fell inside the house, the power went out. We heard leaking water, the water went out of the pool and you heard people screaming, very nervous people\".\n\nMiraculously, there was only 1 person who died in the earthquake -- where someone was crushed by a post falling down in Coyuca de Benitez nea",
+            "raw_content": null,
+            "id": "1353dc-11",
+            "_relevance_score": 10
+          },
+          {
+            "url": "https://www.usgs.gov/news/featured-story/magnitude-70-earthquake-near-acapulco-mexico",
+            "title": "Magnitude 7.0 Earthquake near Acapulco, Mexico | U.S. Geological Survey",
+            "content": "# Magnitude 7.0 Earthquake near Acapulco, Mexico\n## The USGS has up-to-date details on the September 7, 2021 event\nOffice of CommunicationsSeptember 7, 2021\n\nA magnitude 7.0 earthquake struck Acapulco in Oaxaca, Mexico on September 7, 2021 at about 9:48 pm Eastern Daylight Time (September 8 at 01:48 UTC).\n\nSeismic instruments indicate the earthquake was shallow, originating at a depth of about 12.5 miles beneath the city of Acapulco.\n\nPerceived shaking for the quake was very strong near the epicenter. Moderate shaking was felt in Mexico City. [...] Visit the USGS earthquake event page for more information. The preliminary USGS Prompt Assessment of Global Earthquakes for Response (PAGER) report is Orange for both shaking-related fatalities and economic losses, indicating significant casualties and damage are likely and the disaster is potentially widespread.\n\nThe earthquake resulted from thrust faulting on the subduction zone where the Cocos plate dives down into the mantle beneath the North America plate and Central America. Large earthquakes in the region are common. This earthquake occurred along a segment of the Middle America subduction zone that is thought capable of producing magnitude 8 or greater earthquakes, and that has not hosted an event larger than magnitude 7 since 1911. [...] If you felt this earthquake, report your experience on the “USGS Did You Feel It?” website for this event.\n\nFor information about tsunami watches, warnings or advisories, visit the National Oceanic and Atmospheric Administration (NOAA) tsunami website.\n\nLearn more about the USGS Earthquake Hazards Program.\n\nWe will update this story if more information becomes available.\n\nEarthquake Information/Resources",
+            "score": 0.6418413989322331,
+            "raw_content": null,
+            "id": "83aa6b-13",
+            "_relevance_score": 10
+          },
+          {
+            "url": "https://www.cbsnews.com/sanfrancisco/news/usgs-magnitude-7-earthquake-rocks-acapulco-mexican-coast-city",
+            "title": "UPDATE: Magnitude 7.0 Earthquake Rocks Mexican Coast Near Acapulco - CBS San Francisco",
+            "score": 0.6610490830629626,
+            "content": "Watch CBS News\n\n# UPDATE: Magnitude 7.0 Earthquake Rocks Mexican Coast Near Acapulco\n\nSeptember 7, 2021 / 11:59 PM PDT\n/ CBS San Francisco\n\nMEXICO CITY (AP/CBS SF) -- The U.S. Geological Survey has confirmed a magnitude 7.0 quake on the west coast of Mexico near Acapulco that was reportedly felt as far away as Mexico City.\n\nThe quake was centered about 2 miles 4 ENE of Los Órganos de San Agustín, Mexico, approximately 10 miles northeast of the coastal resort of Acapulco.\n\nMap of 7.0 magnitude quake on Mexican coast \n\nSo far, there have been no reports of damage from the quake zone.\n\nAssociated Press reported the strong earthquake caused buildings to rock and sway in Mexico City. The shaking lasted nearly a minute in some parts of the city Tuesday night. [...] There were no early reports on damage in the city, though Mayor Claudia Sheinbaum told the Canal 40 television station that electricity was knocked out in some neighborhoods.\n\nThe mayor of Acapulco, Adela Román issued a statement to local media saying \"there is no really serious situation\" and there were no reports of deaths or injuries.\n\nMEXICO-EARTHQUAKE \n\n\"There are nervous breakdowns, people are worried because there have been aftershocks,\" said Mayor Román.\n\nShe said there were reports of gas leaks, fallen walls and landslides.\n\n© Copyright 2021 CBS Broadcasting Inc. All Rights Reserved. The Associated Press contributed to this report. [...] \n\n## More from CBS News\n#### CBP agents shoot at pursuit suspect near U.S.–Mexico border\n\n \n\n#### Body of man reported swept into Lake Superior recovered, police say\n\n \n\n#### Voters confront a political earthquake in Texas. Does the GOP's fall signal a new era?\n\n \n\n#### Orange County coastal flood advisory in effect through Tuesday\n\n \n\n#### Former deputy sentenced to nearly 6 years for heroin smuggling attempt\n\n \n\nIn:\n\n© 2021 CBS Broadcasting Inc. All Rights Reserved.",
+            "raw_content": null,
+            "id": "e32a7d-09",
+            "_relevance_score": 9
+          },
+          {
+            "url": "https://www.guycarp.com/insights/2021/09/m7-0-acapulco-mexico-earthquake-rattles-guerrero-state-to-mexico-city.html",
+            "title": "M7.0 Acapulco, Mexico Earthquake Rattles Guerrero State to Mexico City",
+            "score": 0.6472820156670198,
+            "content": "# ​​​​​​Key Headlines\n- Significant earthquake (Mw7.0 USGS; M7.1 Mexico SSN) on the Middle America subduction zone near Acapulco, Mexico occurred in the evening of September 7th (20:47 local time): Earthquake epicenter was approximately 21 km (13 mi) from Acapulco, Guerrero, Mexico. The 20 km depth is consistent with subduction interface events and the earthquake occurred along the Cocos and North America plate boundary. [...] \n# Early Reports of Limited Damage\n- Limited damage reported in Guerrero:Very Strong (MMI VII) shaking was felt in Acapulco and surrounding areas, but early reports of damage seems to be limited according to the governor of Guerrero, Héctor Astudillo, and Mexico's president, Andrés Manuel López Obrador. Acapulco's airport is reported to have suffered damage and was closed following the earthquake. [...] \n- Initial economic losses estimated to be less than 1% of Mexico's GDP: The U.S. Geological Survey's PAGER system provides real-time potential economic and casualty impacts from global earthquakes. PAGER estimates for the M7.0 earthquake were conservative considering the mix of building types and shaking intensities felts in the region. In the first 24 hours following the earthquake, only 1 fatality has been reported. Guerrero's health secretary said they had no hospital admissions due to the earthquake.",
+            "raw_content": null,
+            "id": "dc8dd6-12",
+            "_relevance_score": 9
+          },
+          {
+            "url": "https://www.indiatoday.in/world/story/earthquake-jolts-mexico-buildings-shake-1850365-2021-09-08",
+            "title": "Magnitude 6.9 earthquake jolts Mexico, shaking buildings in capital - India Today",
+            "score": 0.6157013328816167,
+            "content": "# Download App\nFollow Us On:\n\nNewsWorldTsunami alert in Mexico, strong quake shakes buildings in capital | Video\n\n# Powerful quake in Mexico triggers Tsunami alert, buildings sway in capital | Video\n\n## A magnitude 7 earthquake has hit Mexico, shaking buildings in the capital city on Wednesday.\n\nLive TV\n\nShare\n\nAdvertisement\n\nPower flashes seen as strong quake hits Mexico. (Photo: Twitter)\n\nIndia Today Web Desk\n\nNew Delhi,UPDATED: Sep 8, 2021 10:00 IST\n\nA powerful earthquake struck southern Mexico near the resort of Acapulco on Tuesday night, causing buildings to rock and sway in Mexico City nearly 200 miles away. [...] > A M7.0 quake occurred near Acapulco tonight. The location and focal mechanism are consistent with being part of the plate boundary where the Cocos plate is goin under the North American plate. M7 is smaller than many subduction zones, but common in the Mexico subduction zone — Dr. Lucy Jones (@DrLucyJones) September 8, 2021\n\n> advertisement\n>\n> #Breaking: Magnitude 7.4 earthquake in Acapulco, Mexico#BreakingNews #earthquake #Mexico #Acapulco #Usa #Colombia #Haiti #UK #UN #Nato #France #India #Russia #China #Afganistan #Pakistan #Iran pic.twitter.com/3vSy05Z7OQ — The HbK (@The5HbK) September 8, 2021",
+            "raw_content": null,
+            "id": "c090c2-15",
+            "_relevance_score": 6
+          }
+        ],
+        "response_time": 3.69,
+        "request_id": "c6fc8012-40d4-454f-b604-81c14af60b34"
+      },
+      "query_used": "墨西哥格雷罗州阿卡普尔科附近 M7.0 earthquake 2021 Acapulco Mexico earthquake M7.0 tsunami casualties",
+      "topic": "general",
+      "relevance_note": "（已按事件相关度过滤：16 → 8 条）",
+      "filtered_count": 8,
+      "raw_count": 16,
+      "china_domestic": false
+    },
+    "pager": {
+      "ok": true,
+      "text": "USGS/PAGER（官方快速评估）摘录：M 7.0 - Acapulco, Mexico（M7，2021-09-08T01:47:47Z）\n- PAGER 警报等级（alertlevel）：red\n说明：PAGER 为快速估计，可能随模型与数据更新而变化；适合作为新闻叙事与背景约束的官方基准之一。",
+      "event": {
+        "title": "M 7.0 - Acapulco, Mexico",
+        "place": "Acapulco, Mexico",
+        "time_utc": "2021-09-08T01:47:47Z",
+        "magnitude": 7,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000f93v",
+        "detail_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000f93v&format=geojson"
+      },
+      "pager": {
+        "alertlevel": "red",
+        "estimated_fatalities": null,
+        "estimated_economic_losses": null,
+        "exposures": null,
+        "source": "usgs_pager_product"
+      },
+      "has_pager": true,
+      "query": {
+        "format": "geojson",
+        "latitude": 16.85,
+        "longitude": -99.82,
+        "maxradiuskm": 150.0,
+        "starttime": "2021-09-07T00:00:00Z",
+        "endtime": "2021-09-10T23:59:59Z",
+        "orderby": "magnitude",
+        "limit": 25,
+        "minmagnitude": 6.5
+      },
+      "source": "usgs_event_api",
+      "domestic_china": false
+    },
+    "tri": {
+      "ok": false,
+      "disabled": true,
+      "ablation": "tri_checker",
+      "text": "消融条件：未执行三方对齐与置信度评估。",
+      "error": "ablation_disabled"
+    }
+  }
+}
